@@ -14,9 +14,9 @@
 #include <vulkan/vulkan_core.h>
 #include <vulkan/vulkan_raii.hpp>
 
-void AssetTexutureManager::init(const vk::raii::Device& device, const vk::raii::Queue& queue, uint32_t queueFamilyIndex){
+void AssetTexutureManager::init(VmaAllocator allocator,const vk::raii::Device& device, uint32_t queueFamilyIndex){
     descriptorManager.init(device);
-    submitter.init(device, queue);
+    this->allocator = allocator;
     this->device = &device;
 
     vk::CommandPoolCreateInfo poolInfo{};
@@ -54,13 +54,15 @@ void AssetTexutureManager::imageBarrier(vk::raii::CommandBuffer& cmd, vk::Image 
     }
 
 
-uint32_t AssetTexutureManager::StoreTexture(VmaAllocator allocator,Texture& texture){
+void AssetTexutureManager::StoreTexture(Texture& texture,QueueSubmitter& submitter){
     ktxTexture2* ktxTex = texture.ktxTex;
-
+    
     GpuImage image = CreateImage(allocator,ktxTex);
+    
     StagingBuffer staging = createBuffer(allocator, ktxTex);
 
     
+
     const VkImage vkImage = image.get();
     const vk::Buffer vkStaging = staging.stagingBuffer;
     // Regiones = multiples imagenes copia de la textura, las cuales se usan para optimizar, asi colocando texturas de menor resolucion 
@@ -80,6 +82,7 @@ uint32_t AssetTexutureManager::StoreTexture(VmaAllocator allocator,Texture& text
         region.setImageExtent({std::max(1u,ktxTex->baseWidth >> level),std::max(1u, ktxTex->baseHeight >> level),1 });
         regions.push_back(region);
     }
+
     // Subimos el command Buffer al command pool usando el submitter y usando barreras para que no se rompa la sincronizacion
     submitter.submitAndWait(uploadPool, [&] (vk::raii::CommandBuffer& cmd){
         imageBarrier(cmd, vkImage, ktxTex->numLevels, vk::ImageLayout::eUndefined, vk::ImageLayout::eTransferDstOptimal, 
@@ -98,6 +101,7 @@ uint32_t AssetTexutureManager::StoreTexture(VmaAllocator allocator,Texture& text
                      shaderStages,
                      vk::AccessFlagBits2::eShaderSampledRead);
     });
+    
 
     //View
     vk::Format format = static_cast<vk::Format>(ktxTex->vkFormat);
@@ -152,10 +156,6 @@ uint32_t AssetTexutureManager::StoreTexture(VmaAllocator allocator,Texture& text
 
     //Escribimos el descriptor en ese slot
     descriptorManager.storeTexture(index, *slot.view, slot.sampler);
-
-  
-
-    return index;
 }
 
 GpuImage AssetTexutureManager::CreateImage(VmaAllocator allocator,const ktxTexture2* ktxTex){
@@ -172,7 +172,7 @@ GpuImage AssetTexutureManager::CreateImage(VmaAllocator allocator,const ktxTextu
     imageInfo.samples       = VK_SAMPLE_COUNT_1_BIT;
 
     VmaAllocationCreateInfo imgAllocInfo{};
-    imgAllocInfo.usage = VMA_MEMORY_USAGE_GPU_ONLY;
+    imgAllocInfo.usage = VMA_MEMORY_USAGE_AUTO;
 
     GpuImage image = GpuImage(allocator, imageInfo, imgAllocInfo);
 

@@ -23,8 +23,6 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/bits/atomic_wide_counter.h \
   /usr/include/bits/byteswap.h \
   /usr/include/bits/cpu-set.h \
-  /usr/include/bits/dl_find_object.h \
-  /usr/include/bits/dlfcn.h \
   /usr/include/bits/endian.h \
   /usr/include/bits/endianness.h \
   /usr/include/bits/errno.h \
@@ -218,7 +216,6 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/c++/15/cstdint \
   /usr/include/c++/15/cstdio \
   /usr/include/c++/15/cstdlib \
-  /usr/include/c++/15/cstring \
   /usr/include/c++/15/ctime \
   /usr/include/c++/15/cwchar \
   /usr/include/c++/15/cwctype \
@@ -274,7 +271,6 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/c++/15/unordered_map \
   /usr/include/c++/15/utility \
   /usr/include/c++/15/vector \
-  /usr/include/c++/15/version \
   /usr/include/c++/15/x86_64-redhat-linux/bits/atomic_word.h \
   /usr/include/c++/15/x86_64-redhat-linux/bits/c++allocator.h \
   /usr/include/c++/15/x86_64-redhat-linux/bits/c++config.h \
@@ -289,7 +285,6 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/c++/15/x86_64-redhat-linux/bits/os_defines.h \
   /usr/include/c++/15/x86_64-redhat-linux/bits/time_members.h \
   /usr/include/ctype.h \
-  /usr/include/dlfcn.h \
   /usr/include/endian.h \
   /usr/include/errno.h \
   /usr/include/features-time64.h \
@@ -445,35 +440,11 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/stdint.h \
   /usr/include/stdio.h \
   /usr/include/stdlib.h \
-  /usr/include/string.h \
-  /usr/include/strings.h \
   /usr/include/sys/cdefs.h \
   /usr/include/sys/select.h \
   /usr/include/sys/single_threaded.h \
   /usr/include/sys/types.h \
   /usr/include/time.h \
-  /usr/include/vk_video/vulkan_video_codec_av1std.h \
-  /usr/include/vk_video/vulkan_video_codec_av1std_decode.h \
-  /usr/include/vk_video/vulkan_video_codec_av1std_encode.h \
-  /usr/include/vk_video/vulkan_video_codec_h264std.h \
-  /usr/include/vk_video/vulkan_video_codec_h264std_decode.h \
-  /usr/include/vk_video/vulkan_video_codec_h264std_encode.h \
-  /usr/include/vk_video/vulkan_video_codec_h265std.h \
-  /usr/include/vk_video/vulkan_video_codec_h265std_decode.h \
-  /usr/include/vk_video/vulkan_video_codec_h265std_encode.h \
-  /usr/include/vk_video/vulkan_video_codec_vp9std.h \
-  /usr/include/vk_video/vulkan_video_codec_vp9std_decode.h \
-  /usr/include/vk_video/vulkan_video_codecs_common.h \
-  /usr/include/vulkan/vk_platform.h \
-  /usr/include/vulkan/vulkan.h \
-  /usr/include/vulkan/vulkan.hpp \
-  /usr/include/vulkan/vulkan_core.h \
-  /usr/include/vulkan/vulkan_enums.hpp \
-  /usr/include/vulkan/vulkan_funcs.hpp \
-  /usr/include/vulkan/vulkan_handles.hpp \
-  /usr/include/vulkan/vulkan_hpp_macros.hpp \
-  /usr/include/vulkan/vulkan_structs.hpp \
-  /usr/include/vulkan/vulkan_to_string.hpp \
   /usr/include/wchar.h \
   /usr/include/wctype.h \
   /usr/lib/gcc/x86_64-redhat-linux/15/include/float.h \
@@ -531,8 +502,6 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o: /home/martindi
   /usr/include/bits/byteswap.h \
   /usr/include/bits/confname.h \
   /usr/include/bits/cpu-set.h \
-  /usr/include/bits/dl_find_object.h \
-  /usr/include/bits/dlfcn.h \
   /usr/include/bits/endian.h \
   /usr/include/bits/endianness.h \
   /usr/include/bits/environments.h \
@@ -843,7 +812,6 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o: /home/martindi
   /usr/include/c++/15/x86_64-redhat-linux/bits/os_defines.h \
   /usr/include/c++/15/x86_64-redhat-linux/bits/time_members.h \
   /usr/include/ctype.h \
-  /usr/include/dlfcn.h \
   /usr/include/endian.h \
   /usr/include/errno.h \
   /usr/include/features-time64.h \
@@ -1060,28 +1028,6 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o: /home/martindi
   /usr/include/syscall.h \
   /usr/include/time.h \
   /usr/include/unistd.h \
-  /usr/include/vk_video/vulkan_video_codec_av1std.h \
-  /usr/include/vk_video/vulkan_video_codec_av1std_decode.h \
-  /usr/include/vk_video/vulkan_video_codec_av1std_encode.h \
-  /usr/include/vk_video/vulkan_video_codec_h264std.h \
-  /usr/include/vk_video/vulkan_video_codec_h264std_decode.h \
-  /usr/include/vk_video/vulkan_video_codec_h264std_encode.h \
-  /usr/include/vk_video/vulkan_video_codec_h265std.h \
-  /usr/include/vk_video/vulkan_video_codec_h265std_decode.h \
-  /usr/include/vk_video/vulkan_video_codec_h265std_encode.h \
-  /usr/include/vk_video/vulkan_video_codec_vp9std.h \
-  /usr/include/vk_video/vulkan_video_codec_vp9std_decode.h \
-  /usr/include/vk_video/vulkan_video_codecs_common.h \
-  /usr/include/vulkan/vk_platform.h \
-  /usr/include/vulkan/vulkan.h \
-  /usr/include/vulkan/vulkan.hpp \
-  /usr/include/vulkan/vulkan_core.h \
-  /usr/include/vulkan/vulkan_enums.hpp \
-  /usr/include/vulkan/vulkan_funcs.hpp \
-  /usr/include/vulkan/vulkan_handles.hpp \
-  /usr/include/vulkan/vulkan_hpp_macros.hpp \
-  /usr/include/vulkan/vulkan_structs.hpp \
-  /usr/include/vulkan/vulkan_to_string.hpp \
   /usr/include/wchar.h \
   /usr/include/wctype.h \
   /usr/lib/gcc/x86_64-redhat-linux/15/include/float.h \
@@ -1125,7 +1071,6 @@ CMakeFiles/VulkanEngine.dir/src/application_layer/App.cpp.o: /home/martindiaz/Do
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/GltfImporter.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/ResourceManager.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/structTypes.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/Tests/Cube.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/application_layer/App.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Allocator.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/DebugMessenger.hpp \
@@ -1134,11 +1079,14 @@ CMakeFiles/VulkanEngine.dir/src/application_layer/App.cpp.o: /home/martindiaz/Do
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/RenderDevice.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Surface.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/AssetTextureManager.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/DescriptorManager.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuBuffer.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuImage.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/MeshBufferManager.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/PipelineBuilder.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/QueueSubmitter.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/RenderGraph.hpp \
@@ -4051,11 +3999,14 @@ CMakeFiles/VulkanEngine.dir/src/main.cpp.o: /home/martindiaz/Documentos/Proyecto
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/RenderDevice.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Surface.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/AssetTextureManager.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/DescriptorManager.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuBuffer.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuImage.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/MeshBufferManager.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/PipelineBuilder.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/QueueSubmitter.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/RenderGraph.hpp \
@@ -4671,7 +4622,1470 @@ CMakeFiles/VulkanEngine.dir/src/main.cpp.o: /home/martindiaz/Documentos/Proyecto
   /usr/lib/gcc/x86_64-redhat-linux/15/include/stdint.h \
   /usr/lib/gcc/x86_64-redhat-linux/15/include/syslimits.h
 
-CMakeFiles/VulkanEngine.dir/src/rendering_layers/AssetTextureManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/AssetTextureManager.cpp \
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.cpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.hpp \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/bitsperlong.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/asm-generic/int-ll64.h \
+  /usr/include/asm-generic/posix_types.h \
+  /usr/include/asm-generic/types.h \
+  /usr/include/asm/bitsperlong.h \
+  /usr/include/asm/errno.h \
+  /usr/include/asm/posix_types.h \
+  /usr/include/asm/posix_types_64.h \
+  /usr/include/asm/types.h \
+  /usr/include/asm/unistd.h \
+  /usr/include/asm/unistd_64.h \
+  /usr/include/assert.h \
+  /usr/include/bits/atomic_wide_counter.h \
+  /usr/include/bits/byteswap.h \
+  /usr/include/bits/confname.h \
+  /usr/include/bits/cpu-set.h \
+  /usr/include/bits/dl_find_object.h \
+  /usr/include/bits/dlfcn.h \
+  /usr/include/bits/endian.h \
+  /usr/include/bits/endianness.h \
+  /usr/include/bits/environments.h \
+  /usr/include/bits/errno.h \
+  /usr/include/bits/floatn-common.h \
+  /usr/include/bits/floatn.h \
+  /usr/include/bits/getopt_core.h \
+  /usr/include/bits/getopt_posix.h \
+  /usr/include/bits/libc-header-start.h \
+  /usr/include/bits/local_lim.h \
+  /usr/include/bits/locale.h \
+  /usr/include/bits/long-double.h \
+  /usr/include/bits/posix1_lim.h \
+  /usr/include/bits/posix2_lim.h \
+  /usr/include/bits/posix_opt.h \
+  /usr/include/bits/pthread_stack_min-dynamic.h \
+  /usr/include/bits/pthreadtypes-arch.h \
+  /usr/include/bits/pthreadtypes.h \
+  /usr/include/bits/sched.h \
+  /usr/include/bits/select.h \
+  /usr/include/bits/setjmp.h \
+  /usr/include/bits/stdint-intn.h \
+  /usr/include/bits/stdint-least.h \
+  /usr/include/bits/stdint-uintn.h \
+  /usr/include/bits/stdio_lim.h \
+  /usr/include/bits/stdlib-float.h \
+  /usr/include/bits/struct_mutex.h \
+  /usr/include/bits/struct_rwlock.h \
+  /usr/include/bits/syscall.h \
+  /usr/include/bits/thread-shared-types.h \
+  /usr/include/bits/time.h \
+  /usr/include/bits/time64.h \
+  /usr/include/bits/timesize.h \
+  /usr/include/bits/timex.h \
+  /usr/include/bits/types.h \
+  /usr/include/bits/types/FILE.h \
+  /usr/include/bits/types/__FILE.h \
+  /usr/include/bits/types/__fpos64_t.h \
+  /usr/include/bits/types/__fpos_t.h \
+  /usr/include/bits/types/__locale_t.h \
+  /usr/include/bits/types/__mbstate_t.h \
+  /usr/include/bits/types/__sigset_t.h \
+  /usr/include/bits/types/clock_t.h \
+  /usr/include/bits/types/clockid_t.h \
+  /usr/include/bits/types/cookie_io_functions_t.h \
+  /usr/include/bits/types/error_t.h \
+  /usr/include/bits/types/locale_t.h \
+  /usr/include/bits/types/mbstate_t.h \
+  /usr/include/bits/types/sigset_t.h \
+  /usr/include/bits/types/struct_FILE.h \
+  /usr/include/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/bits/types/struct_itimerspec.h \
+  /usr/include/bits/types/struct_sched_param.h \
+  /usr/include/bits/types/struct_timespec.h \
+  /usr/include/bits/types/struct_timeval.h \
+  /usr/include/bits/types/struct_tm.h \
+  /usr/include/bits/types/time_t.h \
+  /usr/include/bits/types/timer_t.h \
+  /usr/include/bits/types/wint_t.h \
+  /usr/include/bits/typesizes.h \
+  /usr/include/bits/uintn-identity.h \
+  /usr/include/bits/uio_lim.h \
+  /usr/include/bits/unistd_ext.h \
+  /usr/include/bits/waitflags.h \
+  /usr/include/bits/waitstatus.h \
+  /usr/include/bits/wchar.h \
+  /usr/include/bits/wctype-wchar.h \
+  /usr/include/bits/wordsize.h \
+  /usr/include/bits/xopen_lim.h \
+  /usr/include/c++/15/algorithm \
+  /usr/include/c++/15/array \
+  /usr/include/c++/15/backward/auto_ptr.h \
+  /usr/include/c++/15/backward/binders.h \
+  /usr/include/c++/15/bit \
+  /usr/include/c++/15/bits/algorithmfwd.h \
+  /usr/include/c++/15/bits/align.h \
+  /usr/include/c++/15/bits/alloc_traits.h \
+  /usr/include/c++/15/bits/allocated_ptr.h \
+  /usr/include/c++/15/bits/allocator.h \
+  /usr/include/c++/15/bits/atomic_base.h \
+  /usr/include/c++/15/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/15/bits/atomic_wait.h \
+  /usr/include/c++/15/bits/basic_ios.h \
+  /usr/include/c++/15/bits/basic_ios.tcc \
+  /usr/include/c++/15/bits/basic_string.h \
+  /usr/include/c++/15/bits/basic_string.tcc \
+  /usr/include/c++/15/bits/char_traits.h \
+  /usr/include/c++/15/bits/charconv.h \
+  /usr/include/c++/15/bits/codecvt.h \
+  /usr/include/c++/15/bits/concept_check.h \
+  /usr/include/c++/15/bits/cpp_type_traits.h \
+  /usr/include/c++/15/bits/cxxabi_forced.h \
+  /usr/include/c++/15/bits/cxxabi_init_exception.h \
+  /usr/include/c++/15/bits/enable_special_members.h \
+  /usr/include/c++/15/bits/exception.h \
+  /usr/include/c++/15/bits/exception_defines.h \
+  /usr/include/c++/15/bits/exception_ptr.h \
+  /usr/include/c++/15/bits/formatfwd.h \
+  /usr/include/c++/15/bits/functexcept.h \
+  /usr/include/c++/15/bits/functional_hash.h \
+  /usr/include/c++/15/bits/hash_bytes.h \
+  /usr/include/c++/15/bits/invoke.h \
+  /usr/include/c++/15/bits/ios_base.h \
+  /usr/include/c++/15/bits/iterator_concepts.h \
+  /usr/include/c++/15/bits/locale_classes.h \
+  /usr/include/c++/15/bits/locale_classes.tcc \
+  /usr/include/c++/15/bits/locale_conv.h \
+  /usr/include/c++/15/bits/locale_facets.h \
+  /usr/include/c++/15/bits/locale_facets.tcc \
+  /usr/include/c++/15/bits/locale_facets_nonio.h \
+  /usr/include/c++/15/bits/locale_facets_nonio.tcc \
+  /usr/include/c++/15/bits/localefwd.h \
+  /usr/include/c++/15/bits/max_size_type.h \
+  /usr/include/c++/15/bits/memory_resource.h \
+  /usr/include/c++/15/bits/memoryfwd.h \
+  /usr/include/c++/15/bits/monostate.h \
+  /usr/include/c++/15/bits/move.h \
+  /usr/include/c++/15/bits/nested_exception.h \
+  /usr/include/c++/15/bits/new_allocator.h \
+  /usr/include/c++/15/bits/ostream.h \
+  /usr/include/c++/15/bits/ostream_insert.h \
+  /usr/include/c++/15/bits/out_ptr.h \
+  /usr/include/c++/15/bits/postypes.h \
+  /usr/include/c++/15/bits/predefined_ops.h \
+  /usr/include/c++/15/bits/ptr_traits.h \
+  /usr/include/c++/15/bits/range_access.h \
+  /usr/include/c++/15/bits/ranges_algo.h \
+  /usr/include/c++/15/bits/ranges_algobase.h \
+  /usr/include/c++/15/bits/ranges_base.h \
+  /usr/include/c++/15/bits/ranges_cmp.h \
+  /usr/include/c++/15/bits/ranges_uninitialized.h \
+  /usr/include/c++/15/bits/ranges_util.h \
+  /usr/include/c++/15/bits/refwrap.h \
+  /usr/include/c++/15/bits/requires_hosted.h \
+  /usr/include/c++/15/bits/shared_ptr.h \
+  /usr/include/c++/15/bits/shared_ptr_atomic.h \
+  /usr/include/c++/15/bits/shared_ptr_base.h \
+  /usr/include/c++/15/bits/std_abs.h \
+  /usr/include/c++/15/bits/std_mutex.h \
+  /usr/include/c++/15/bits/stl_algo.h \
+  /usr/include/c++/15/bits/stl_algobase.h \
+  /usr/include/c++/15/bits/stl_bvector.h \
+  /usr/include/c++/15/bits/stl_construct.h \
+  /usr/include/c++/15/bits/stl_function.h \
+  /usr/include/c++/15/bits/stl_heap.h \
+  /usr/include/c++/15/bits/stl_iterator.h \
+  /usr/include/c++/15/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/15/bits/stl_iterator_base_types.h \
+  /usr/include/c++/15/bits/stl_pair.h \
+  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/15/bits/stl_relops.h \
+  /usr/include/c++/15/bits/stl_tempbuf.h \
+  /usr/include/c++/15/bits/stl_uninitialized.h \
+  /usr/include/c++/15/bits/stl_vector.h \
+  /usr/include/c++/15/bits/streambuf.tcc \
+  /usr/include/c++/15/bits/streambuf_iterator.h \
+  /usr/include/c++/15/bits/string_view.tcc \
+  /usr/include/c++/15/bits/stringfwd.h \
+  /usr/include/c++/15/bits/unicode-data.h \
+  /usr/include/c++/15/bits/unicode.h \
+  /usr/include/c++/15/bits/uniform_int_dist.h \
+  /usr/include/c++/15/bits/unique_ptr.h \
+  /usr/include/c++/15/bits/uses_allocator.h \
+  /usr/include/c++/15/bits/uses_allocator_args.h \
+  /usr/include/c++/15/bits/utility.h \
+  /usr/include/c++/15/bits/vector.tcc \
+  /usr/include/c++/15/bits/version.h \
+  /usr/include/c++/15/cassert \
+  /usr/include/c++/15/cctype \
+  /usr/include/c++/15/cerrno \
+  /usr/include/c++/15/charconv \
+  /usr/include/c++/15/climits \
+  /usr/include/c++/15/clocale \
+  /usr/include/c++/15/compare \
+  /usr/include/c++/15/concepts \
+  /usr/include/c++/15/cstddef \
+  /usr/include/c++/15/cstdint \
+  /usr/include/c++/15/cstdio \
+  /usr/include/c++/15/cstdlib \
+  /usr/include/c++/15/cstring \
+  /usr/include/c++/15/ctime \
+  /usr/include/c++/15/cwchar \
+  /usr/include/c++/15/cwctype \
+  /usr/include/c++/15/debug/assertions.h \
+  /usr/include/c++/15/debug/debug.h \
+  /usr/include/c++/15/exception \
+  /usr/include/c++/15/ext/aligned_buffer.h \
+  /usr/include/c++/15/ext/alloc_traits.h \
+  /usr/include/c++/15/ext/atomicity.h \
+  /usr/include/c++/15/ext/concurrence.h \
+  /usr/include/c++/15/ext/numeric_traits.h \
+  /usr/include/c++/15/ext/string_conversions.h \
+  /usr/include/c++/15/ext/type_traits.h \
+  /usr/include/c++/15/format \
+  /usr/include/c++/15/initializer_list \
+  /usr/include/c++/15/ios \
+  /usr/include/c++/15/iosfwd \
+  /usr/include/c++/15/limits \
+  /usr/include/c++/15/locale \
+  /usr/include/c++/15/memory \
+  /usr/include/c++/15/new \
+  /usr/include/c++/15/numbers \
+  /usr/include/c++/15/optional \
+  /usr/include/c++/15/pstl/execution_defs.h \
+  /usr/include/c++/15/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/15/pstl/glue_memory_defs.h \
+  /usr/include/c++/15/pstl/pstl_config.h \
+  /usr/include/c++/15/span \
+  /usr/include/c++/15/stdexcept \
+  /usr/include/c++/15/streambuf \
+  /usr/include/c++/15/string \
+  /usr/include/c++/15/string_view \
+  /usr/include/c++/15/system_error \
+  /usr/include/c++/15/tuple \
+  /usr/include/c++/15/type_traits \
+  /usr/include/c++/15/typeinfo \
+  /usr/include/c++/15/utility \
+  /usr/include/c++/15/vector \
+  /usr/include/c++/15/version \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/atomic_word.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/c++allocator.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/c++config.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/c++locale.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/cpu_defines.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/ctype_base.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/ctype_inline.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/error_constants.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/gthr-default.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/gthr.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/messages_members.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/os_defines.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/time_members.h \
+  /usr/include/ctype.h \
+  /usr/include/dlfcn.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/gnu/stubs-64.h \
+  /usr/include/gnu/stubs.h \
+  /usr/include/libintl.h \
+  /usr/include/limits.h \
+  /usr/include/linux/close_range.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/linux/posix_types.h \
+  /usr/include/linux/sched/types.h \
+  /usr/include/linux/stddef.h \
+  /usr/include/linux/types.h \
+  /usr/include/locale.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/sys/cdefs.h \
+  /usr/include/sys/select.h \
+  /usr/include/sys/single_threaded.h \
+  /usr/include/sys/syscall.h \
+  /usr/include/sys/types.h \
+  /usr/include/syscall.h \
+  /usr/include/time.h \
+  /usr/include/unistd.h \
+  /usr/include/vk_video/vulkan_video_codec_av1std.h \
+  /usr/include/vk_video/vulkan_video_codec_av1std_decode.h \
+  /usr/include/vk_video/vulkan_video_codec_av1std_encode.h \
+  /usr/include/vk_video/vulkan_video_codec_h264std.h \
+  /usr/include/vk_video/vulkan_video_codec_h264std_decode.h \
+  /usr/include/vk_video/vulkan_video_codec_h264std_encode.h \
+  /usr/include/vk_video/vulkan_video_codec_h265std.h \
+  /usr/include/vk_video/vulkan_video_codec_h265std_decode.h \
+  /usr/include/vk_video/vulkan_video_codec_h265std_encode.h \
+  /usr/include/vk_video/vulkan_video_codec_vp9std.h \
+  /usr/include/vk_video/vulkan_video_codec_vp9std_decode.h \
+  /usr/include/vk_video/vulkan_video_codecs_common.h \
+  /usr/include/vulkan/vk_platform.h \
+  /usr/include/vulkan/vulkan.h \
+  /usr/include/vulkan/vulkan.hpp \
+  /usr/include/vulkan/vulkan_core.h \
+  /usr/include/vulkan/vulkan_enums.hpp \
+  /usr/include/vulkan/vulkan_funcs.hpp \
+  /usr/include/vulkan/vulkan_handles.hpp \
+  /usr/include/vulkan/vulkan_hpp_macros.hpp \
+  /usr/include/vulkan/vulkan_raii.hpp \
+  /usr/include/vulkan/vulkan_structs.hpp \
+  /usr/include/vulkan/vulkan_to_string.hpp \
+  /usr/include/wchar.h \
+  /usr/include/wctype.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/limits.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/stdarg.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/stddef.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/stdint.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/syslimits.h
+
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/external/dfdutils/KHR/khr_df.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/lib/include/ktx.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/vma/include/vk_mem_alloc.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/structTypes.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Allocator.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Instance.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/LogicalDevice.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Surface.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuBuffer.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/QueueSubmitter.hpp \
+  /usr/include/SDL3/SDL.h \
+  /usr/include/SDL3/SDL_assert.h \
+  /usr/include/SDL3/SDL_asyncio.h \
+  /usr/include/SDL3/SDL_atomic.h \
+  /usr/include/SDL3/SDL_audio.h \
+  /usr/include/SDL3/SDL_begin_code.h \
+  /usr/include/SDL3/SDL_bits.h \
+  /usr/include/SDL3/SDL_blendmode.h \
+  /usr/include/SDL3/SDL_camera.h \
+  /usr/include/SDL3/SDL_clipboard.h \
+  /usr/include/SDL3/SDL_close_code.h \
+  /usr/include/SDL3/SDL_cpuinfo.h \
+  /usr/include/SDL3/SDL_dialog.h \
+  /usr/include/SDL3/SDL_dlopennote.h \
+  /usr/include/SDL3/SDL_endian.h \
+  /usr/include/SDL3/SDL_error.h \
+  /usr/include/SDL3/SDL_events.h \
+  /usr/include/SDL3/SDL_filesystem.h \
+  /usr/include/SDL3/SDL_gamepad.h \
+  /usr/include/SDL3/SDL_gpu.h \
+  /usr/include/SDL3/SDL_guid.h \
+  /usr/include/SDL3/SDL_haptic.h \
+  /usr/include/SDL3/SDL_hidapi.h \
+  /usr/include/SDL3/SDL_hints.h \
+  /usr/include/SDL3/SDL_init.h \
+  /usr/include/SDL3/SDL_iostream.h \
+  /usr/include/SDL3/SDL_joystick.h \
+  /usr/include/SDL3/SDL_keyboard.h \
+  /usr/include/SDL3/SDL_keycode.h \
+  /usr/include/SDL3/SDL_loadso.h \
+  /usr/include/SDL3/SDL_locale.h \
+  /usr/include/SDL3/SDL_log.h \
+  /usr/include/SDL3/SDL_messagebox.h \
+  /usr/include/SDL3/SDL_metal.h \
+  /usr/include/SDL3/SDL_misc.h \
+  /usr/include/SDL3/SDL_mouse.h \
+  /usr/include/SDL3/SDL_mutex.h \
+  /usr/include/SDL3/SDL_oldnames.h \
+  /usr/include/SDL3/SDL_pen.h \
+  /usr/include/SDL3/SDL_pixels.h \
+  /usr/include/SDL3/SDL_platform.h \
+  /usr/include/SDL3/SDL_platform_defines.h \
+  /usr/include/SDL3/SDL_power.h \
+  /usr/include/SDL3/SDL_process.h \
+  /usr/include/SDL3/SDL_properties.h \
+  /usr/include/SDL3/SDL_rect.h \
+  /usr/include/SDL3/SDL_render.h \
+  /usr/include/SDL3/SDL_scancode.h \
+  /usr/include/SDL3/SDL_sensor.h \
+  /usr/include/SDL3/SDL_stdinc.h \
+  /usr/include/SDL3/SDL_storage.h \
+  /usr/include/SDL3/SDL_surface.h \
+  /usr/include/SDL3/SDL_system.h \
+  /usr/include/SDL3/SDL_thread.h \
+  /usr/include/SDL3/SDL_time.h \
+  /usr/include/SDL3/SDL_timer.h \
+  /usr/include/SDL3/SDL_touch.h \
+  /usr/include/SDL3/SDL_tray.h \
+  /usr/include/SDL3/SDL_version.h \
+  /usr/include/SDL3/SDL_video.h \
+  /usr/include/SDL3/SDL_vulkan.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/bitsperlong.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/asm-generic/int-ll64.h \
+  /usr/include/asm-generic/posix_types.h \
+  /usr/include/asm-generic/types.h \
+  /usr/include/asm/bitsperlong.h \
+  /usr/include/asm/errno.h \
+  /usr/include/asm/posix_types.h \
+  /usr/include/asm/posix_types_64.h \
+  /usr/include/asm/types.h \
+  /usr/include/asm/unistd.h \
+  /usr/include/asm/unistd_64.h \
+  /usr/include/assert.h \
+  /usr/include/bits/atomic_wide_counter.h \
+  /usr/include/bits/byteswap.h \
+  /usr/include/bits/confname.h \
+  /usr/include/bits/cpu-set.h \
+  /usr/include/bits/dl_find_object.h \
+  /usr/include/bits/dlfcn.h \
+  /usr/include/bits/endian.h \
+  /usr/include/bits/endianness.h \
+  /usr/include/bits/environments.h \
+  /usr/include/bits/errno.h \
+  /usr/include/bits/floatn-common.h \
+  /usr/include/bits/floatn.h \
+  /usr/include/bits/flt-eval-method.h \
+  /usr/include/bits/fp-fast.h \
+  /usr/include/bits/fp-logb.h \
+  /usr/include/bits/getopt_core.h \
+  /usr/include/bits/getopt_posix.h \
+  /usr/include/bits/iscanonical.h \
+  /usr/include/bits/libc-header-start.h \
+  /usr/include/bits/libm-simd-decl-stubs.h \
+  /usr/include/bits/local_lim.h \
+  /usr/include/bits/locale.h \
+  /usr/include/bits/long-double.h \
+  /usr/include/bits/math-vector.h \
+  /usr/include/bits/mathcalls-helper-functions.h \
+  /usr/include/bits/mathcalls-macros.h \
+  /usr/include/bits/mathcalls-narrow.h \
+  /usr/include/bits/mathcalls.h \
+  /usr/include/bits/posix1_lim.h \
+  /usr/include/bits/posix2_lim.h \
+  /usr/include/bits/posix_opt.h \
+  /usr/include/bits/pthread_stack_min-dynamic.h \
+  /usr/include/bits/pthreadtypes-arch.h \
+  /usr/include/bits/pthreadtypes.h \
+  /usr/include/bits/sched.h \
+  /usr/include/bits/select.h \
+  /usr/include/bits/setjmp.h \
+  /usr/include/bits/stdint-intn.h \
+  /usr/include/bits/stdint-least.h \
+  /usr/include/bits/stdint-uintn.h \
+  /usr/include/bits/stdio_lim.h \
+  /usr/include/bits/stdlib-float.h \
+  /usr/include/bits/struct_mutex.h \
+  /usr/include/bits/struct_rwlock.h \
+  /usr/include/bits/syscall.h \
+  /usr/include/bits/thread-shared-types.h \
+  /usr/include/bits/time.h \
+  /usr/include/bits/time64.h \
+  /usr/include/bits/timesize.h \
+  /usr/include/bits/timex.h \
+  /usr/include/bits/types.h \
+  /usr/include/bits/types/FILE.h \
+  /usr/include/bits/types/__FILE.h \
+  /usr/include/bits/types/__fpos64_t.h \
+  /usr/include/bits/types/__fpos_t.h \
+  /usr/include/bits/types/__locale_t.h \
+  /usr/include/bits/types/__mbstate_t.h \
+  /usr/include/bits/types/__sigset_t.h \
+  /usr/include/bits/types/clock_t.h \
+  /usr/include/bits/types/clockid_t.h \
+  /usr/include/bits/types/cookie_io_functions_t.h \
+  /usr/include/bits/types/error_t.h \
+  /usr/include/bits/types/locale_t.h \
+  /usr/include/bits/types/mbstate_t.h \
+  /usr/include/bits/types/sigset_t.h \
+  /usr/include/bits/types/struct_FILE.h \
+  /usr/include/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/bits/types/struct_itimerspec.h \
+  /usr/include/bits/types/struct_sched_param.h \
+  /usr/include/bits/types/struct_timespec.h \
+  /usr/include/bits/types/struct_timeval.h \
+  /usr/include/bits/types/struct_tm.h \
+  /usr/include/bits/types/time_t.h \
+  /usr/include/bits/types/timer_t.h \
+  /usr/include/bits/types/wint_t.h \
+  /usr/include/bits/typesizes.h \
+  /usr/include/bits/uintn-identity.h \
+  /usr/include/bits/uio_lim.h \
+  /usr/include/bits/unistd_ext.h \
+  /usr/include/bits/waitflags.h \
+  /usr/include/bits/waitstatus.h \
+  /usr/include/bits/wchar.h \
+  /usr/include/bits/wctype-wchar.h \
+  /usr/include/bits/wordsize.h \
+  /usr/include/bits/xopen_lim.h \
+  /usr/include/c++/15/algorithm \
+  /usr/include/c++/15/array \
+  /usr/include/c++/15/backward/auto_ptr.h \
+  /usr/include/c++/15/backward/binders.h \
+  /usr/include/c++/15/bit \
+  /usr/include/c++/15/bits/algorithmfwd.h \
+  /usr/include/c++/15/bits/align.h \
+  /usr/include/c++/15/bits/alloc_traits.h \
+  /usr/include/c++/15/bits/allocated_ptr.h \
+  /usr/include/c++/15/bits/allocator.h \
+  /usr/include/c++/15/bits/atomic_base.h \
+  /usr/include/c++/15/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/15/bits/atomic_wait.h \
+  /usr/include/c++/15/bits/basic_ios.h \
+  /usr/include/c++/15/bits/basic_ios.tcc \
+  /usr/include/c++/15/bits/basic_string.h \
+  /usr/include/c++/15/bits/basic_string.tcc \
+  /usr/include/c++/15/bits/char_traits.h \
+  /usr/include/c++/15/bits/charconv.h \
+  /usr/include/c++/15/bits/chrono.h \
+  /usr/include/c++/15/bits/codecvt.h \
+  /usr/include/c++/15/bits/concept_check.h \
+  /usr/include/c++/15/bits/cpp_type_traits.h \
+  /usr/include/c++/15/bits/cxxabi_forced.h \
+  /usr/include/c++/15/bits/cxxabi_init_exception.h \
+  /usr/include/c++/15/bits/enable_special_members.h \
+  /usr/include/c++/15/bits/exception.h \
+  /usr/include/c++/15/bits/exception_defines.h \
+  /usr/include/c++/15/bits/exception_ptr.h \
+  /usr/include/c++/15/bits/formatfwd.h \
+  /usr/include/c++/15/bits/fs_dir.h \
+  /usr/include/c++/15/bits/fs_fwd.h \
+  /usr/include/c++/15/bits/fs_ops.h \
+  /usr/include/c++/15/bits/fs_path.h \
+  /usr/include/c++/15/bits/functexcept.h \
+  /usr/include/c++/15/bits/functional_hash.h \
+  /usr/include/c++/15/bits/hash_bytes.h \
+  /usr/include/c++/15/bits/invoke.h \
+  /usr/include/c++/15/bits/ios_base.h \
+  /usr/include/c++/15/bits/istream.tcc \
+  /usr/include/c++/15/bits/iterator_concepts.h \
+  /usr/include/c++/15/bits/locale_classes.h \
+  /usr/include/c++/15/bits/locale_classes.tcc \
+  /usr/include/c++/15/bits/locale_conv.h \
+  /usr/include/c++/15/bits/locale_facets.h \
+  /usr/include/c++/15/bits/locale_facets.tcc \
+  /usr/include/c++/15/bits/locale_facets_nonio.h \
+  /usr/include/c++/15/bits/locale_facets_nonio.tcc \
+  /usr/include/c++/15/bits/localefwd.h \
+  /usr/include/c++/15/bits/max_size_type.h \
+  /usr/include/c++/15/bits/memory_resource.h \
+  /usr/include/c++/15/bits/memoryfwd.h \
+  /usr/include/c++/15/bits/monostate.h \
+  /usr/include/c++/15/bits/move.h \
+  /usr/include/c++/15/bits/nested_exception.h \
+  /usr/include/c++/15/bits/new_allocator.h \
+  /usr/include/c++/15/bits/ostream.h \
+  /usr/include/c++/15/bits/ostream.tcc \
+  /usr/include/c++/15/bits/ostream_insert.h \
+  /usr/include/c++/15/bits/out_ptr.h \
+  /usr/include/c++/15/bits/parse_numbers.h \
+  /usr/include/c++/15/bits/postypes.h \
+  /usr/include/c++/15/bits/predefined_ops.h \
+  /usr/include/c++/15/bits/ptr_traits.h \
+  /usr/include/c++/15/bits/quoted_string.h \
+  /usr/include/c++/15/bits/range_access.h \
+  /usr/include/c++/15/bits/ranges_algo.h \
+  /usr/include/c++/15/bits/ranges_algobase.h \
+  /usr/include/c++/15/bits/ranges_base.h \
+  /usr/include/c++/15/bits/ranges_cmp.h \
+  /usr/include/c++/15/bits/ranges_uninitialized.h \
+  /usr/include/c++/15/bits/ranges_util.h \
+  /usr/include/c++/15/bits/refwrap.h \
+  /usr/include/c++/15/bits/requires_hosted.h \
+  /usr/include/c++/15/bits/shared_ptr.h \
+  /usr/include/c++/15/bits/shared_ptr_atomic.h \
+  /usr/include/c++/15/bits/shared_ptr_base.h \
+  /usr/include/c++/15/bits/specfun.h \
+  /usr/include/c++/15/bits/sstream.tcc \
+  /usr/include/c++/15/bits/std_abs.h \
+  /usr/include/c++/15/bits/std_mutex.h \
+  /usr/include/c++/15/bits/stl_algo.h \
+  /usr/include/c++/15/bits/stl_algobase.h \
+  /usr/include/c++/15/bits/stl_bvector.h \
+  /usr/include/c++/15/bits/stl_construct.h \
+  /usr/include/c++/15/bits/stl_function.h \
+  /usr/include/c++/15/bits/stl_heap.h \
+  /usr/include/c++/15/bits/stl_iterator.h \
+  /usr/include/c++/15/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/15/bits/stl_iterator_base_types.h \
+  /usr/include/c++/15/bits/stl_pair.h \
+  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/15/bits/stl_relops.h \
+  /usr/include/c++/15/bits/stl_tempbuf.h \
+  /usr/include/c++/15/bits/stl_uninitialized.h \
+  /usr/include/c++/15/bits/stl_vector.h \
+  /usr/include/c++/15/bits/streambuf.tcc \
+  /usr/include/c++/15/bits/streambuf_iterator.h \
+  /usr/include/c++/15/bits/string_view.tcc \
+  /usr/include/c++/15/bits/stringfwd.h \
+  /usr/include/c++/15/bits/unicode-data.h \
+  /usr/include/c++/15/bits/unicode.h \
+  /usr/include/c++/15/bits/uniform_int_dist.h \
+  /usr/include/c++/15/bits/unique_lock.h \
+  /usr/include/c++/15/bits/unique_ptr.h \
+  /usr/include/c++/15/bits/uses_allocator.h \
+  /usr/include/c++/15/bits/uses_allocator_args.h \
+  /usr/include/c++/15/bits/utility.h \
+  /usr/include/c++/15/bits/vector.tcc \
+  /usr/include/c++/15/bits/version.h \
+  /usr/include/c++/15/cassert \
+  /usr/include/c++/15/cctype \
+  /usr/include/c++/15/cerrno \
+  /usr/include/c++/15/cfloat \
+  /usr/include/c++/15/charconv \
+  /usr/include/c++/15/climits \
+  /usr/include/c++/15/clocale \
+  /usr/include/c++/15/cmath \
+  /usr/include/c++/15/codecvt \
+  /usr/include/c++/15/compare \
+  /usr/include/c++/15/concepts \
+  /usr/include/c++/15/cstddef \
+  /usr/include/c++/15/cstdint \
+  /usr/include/c++/15/cstdio \
+  /usr/include/c++/15/cstdlib \
+  /usr/include/c++/15/cstring \
+  /usr/include/c++/15/ctime \
+  /usr/include/c++/15/cwchar \
+  /usr/include/c++/15/cwctype \
+  /usr/include/c++/15/debug/assertions.h \
+  /usr/include/c++/15/debug/debug.h \
+  /usr/include/c++/15/exception \
+  /usr/include/c++/15/ext/aligned_buffer.h \
+  /usr/include/c++/15/ext/alloc_traits.h \
+  /usr/include/c++/15/ext/atomicity.h \
+  /usr/include/c++/15/ext/concurrence.h \
+  /usr/include/c++/15/ext/numeric_traits.h \
+  /usr/include/c++/15/ext/string_conversions.h \
+  /usr/include/c++/15/ext/type_traits.h \
+  /usr/include/c++/15/filesystem \
+  /usr/include/c++/15/format \
+  /usr/include/c++/15/initializer_list \
+  /usr/include/c++/15/iomanip \
+  /usr/include/c++/15/ios \
+  /usr/include/c++/15/iosfwd \
+  /usr/include/c++/15/istream \
+  /usr/include/c++/15/limits \
+  /usr/include/c++/15/locale \
+  /usr/include/c++/15/memory \
+  /usr/include/c++/15/mutex \
+  /usr/include/c++/15/new \
+  /usr/include/c++/15/numbers \
+  /usr/include/c++/15/optional \
+  /usr/include/c++/15/ostream \
+  /usr/include/c++/15/pstl/execution_defs.h \
+  /usr/include/c++/15/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/15/pstl/glue_memory_defs.h \
+  /usr/include/c++/15/pstl/pstl_config.h \
+  /usr/include/c++/15/ratio \
+  /usr/include/c++/15/span \
+  /usr/include/c++/15/sstream \
+  /usr/include/c++/15/stdexcept \
+  /usr/include/c++/15/streambuf \
+  /usr/include/c++/15/string \
+  /usr/include/c++/15/string_view \
+  /usr/include/c++/15/system_error \
+  /usr/include/c++/15/tr1/bessel_function.tcc \
+  /usr/include/c++/15/tr1/beta_function.tcc \
+  /usr/include/c++/15/tr1/ell_integral.tcc \
+  /usr/include/c++/15/tr1/exp_integral.tcc \
+  /usr/include/c++/15/tr1/gamma.tcc \
+  /usr/include/c++/15/tr1/hypergeometric.tcc \
+  /usr/include/c++/15/tr1/legendre_function.tcc \
+  /usr/include/c++/15/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/15/tr1/poly_hermite.tcc \
+  /usr/include/c++/15/tr1/poly_laguerre.tcc \
+  /usr/include/c++/15/tr1/riemann_zeta.tcc \
+  /usr/include/c++/15/tr1/special_function_util.h \
+  /usr/include/c++/15/tuple \
+  /usr/include/c++/15/type_traits \
+  /usr/include/c++/15/typeinfo \
+  /usr/include/c++/15/utility \
+  /usr/include/c++/15/vector \
+  /usr/include/c++/15/version \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/atomic_word.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/c++allocator.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/c++config.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/c++locale.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/cpu_defines.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/ctype_base.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/ctype_inline.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/error_constants.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/gthr-default.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/gthr.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/messages_members.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/os_defines.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/time_members.h \
+  /usr/include/ctype.h \
+  /usr/include/dlfcn.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/glm/common.hpp \
+  /usr/include/glm/detail/_fixes.hpp \
+  /usr/include/glm/detail/_vectorize.hpp \
+  /usr/include/glm/detail/compute_common.hpp \
+  /usr/include/glm/detail/compute_vector_relational.hpp \
+  /usr/include/glm/detail/func_common.inl \
+  /usr/include/glm/detail/func_exponential.inl \
+  /usr/include/glm/detail/func_geometric.inl \
+  /usr/include/glm/detail/func_integer.inl \
+  /usr/include/glm/detail/func_matrix.inl \
+  /usr/include/glm/detail/func_packing.inl \
+  /usr/include/glm/detail/func_trigonometric.inl \
+  /usr/include/glm/detail/func_vector_relational.inl \
+  /usr/include/glm/detail/qualifier.hpp \
+  /usr/include/glm/detail/setup.hpp \
+  /usr/include/glm/detail/type_half.hpp \
+  /usr/include/glm/detail/type_half.inl \
+  /usr/include/glm/detail/type_mat2x2.hpp \
+  /usr/include/glm/detail/type_mat2x2.inl \
+  /usr/include/glm/detail/type_mat2x3.hpp \
+  /usr/include/glm/detail/type_mat2x3.inl \
+  /usr/include/glm/detail/type_mat2x4.hpp \
+  /usr/include/glm/detail/type_mat2x4.inl \
+  /usr/include/glm/detail/type_mat3x2.hpp \
+  /usr/include/glm/detail/type_mat3x2.inl \
+  /usr/include/glm/detail/type_mat3x3.hpp \
+  /usr/include/glm/detail/type_mat3x3.inl \
+  /usr/include/glm/detail/type_mat3x4.hpp \
+  /usr/include/glm/detail/type_mat3x4.inl \
+  /usr/include/glm/detail/type_mat4x2.hpp \
+  /usr/include/glm/detail/type_mat4x2.inl \
+  /usr/include/glm/detail/type_mat4x3.hpp \
+  /usr/include/glm/detail/type_mat4x3.inl \
+  /usr/include/glm/detail/type_mat4x4.hpp \
+  /usr/include/glm/detail/type_mat4x4.inl \
+  /usr/include/glm/detail/type_vec1.hpp \
+  /usr/include/glm/detail/type_vec1.inl \
+  /usr/include/glm/detail/type_vec2.hpp \
+  /usr/include/glm/detail/type_vec2.inl \
+  /usr/include/glm/detail/type_vec3.hpp \
+  /usr/include/glm/detail/type_vec3.inl \
+  /usr/include/glm/detail/type_vec4.hpp \
+  /usr/include/glm/detail/type_vec4.inl \
+  /usr/include/glm/exponential.hpp \
+  /usr/include/glm/ext/matrix_double2x2.hpp \
+  /usr/include/glm/ext/matrix_double2x2_precision.hpp \
+  /usr/include/glm/ext/matrix_double2x3.hpp \
+  /usr/include/glm/ext/matrix_double2x3_precision.hpp \
+  /usr/include/glm/ext/matrix_double2x4.hpp \
+  /usr/include/glm/ext/matrix_double2x4_precision.hpp \
+  /usr/include/glm/ext/matrix_double3x2.hpp \
+  /usr/include/glm/ext/matrix_double3x2_precision.hpp \
+  /usr/include/glm/ext/matrix_double3x3.hpp \
+  /usr/include/glm/ext/matrix_double3x3_precision.hpp \
+  /usr/include/glm/ext/matrix_double3x4.hpp \
+  /usr/include/glm/ext/matrix_double3x4_precision.hpp \
+  /usr/include/glm/ext/matrix_double4x2.hpp \
+  /usr/include/glm/ext/matrix_double4x2_precision.hpp \
+  /usr/include/glm/ext/matrix_double4x3.hpp \
+  /usr/include/glm/ext/matrix_double4x3_precision.hpp \
+  /usr/include/glm/ext/matrix_double4x4.hpp \
+  /usr/include/glm/ext/matrix_double4x4_precision.hpp \
+  /usr/include/glm/ext/matrix_float2x2.hpp \
+  /usr/include/glm/ext/matrix_float2x2_precision.hpp \
+  /usr/include/glm/ext/matrix_float2x3.hpp \
+  /usr/include/glm/ext/matrix_float2x3_precision.hpp \
+  /usr/include/glm/ext/matrix_float2x4.hpp \
+  /usr/include/glm/ext/matrix_float2x4_precision.hpp \
+  /usr/include/glm/ext/matrix_float3x2.hpp \
+  /usr/include/glm/ext/matrix_float3x2_precision.hpp \
+  /usr/include/glm/ext/matrix_float3x3.hpp \
+  /usr/include/glm/ext/matrix_float3x3_precision.hpp \
+  /usr/include/glm/ext/matrix_float3x4.hpp \
+  /usr/include/glm/ext/matrix_float3x4_precision.hpp \
+  /usr/include/glm/ext/matrix_float4x2.hpp \
+  /usr/include/glm/ext/matrix_float4x2_precision.hpp \
+  /usr/include/glm/ext/matrix_float4x3.hpp \
+  /usr/include/glm/ext/matrix_float4x3_precision.hpp \
+  /usr/include/glm/ext/matrix_float4x4.hpp \
+  /usr/include/glm/ext/matrix_float4x4_precision.hpp \
+  /usr/include/glm/ext/scalar_int_sized.hpp \
+  /usr/include/glm/ext/scalar_uint_sized.hpp \
+  /usr/include/glm/ext/vector_bool2.hpp \
+  /usr/include/glm/ext/vector_bool2_precision.hpp \
+  /usr/include/glm/ext/vector_bool3.hpp \
+  /usr/include/glm/ext/vector_bool3_precision.hpp \
+  /usr/include/glm/ext/vector_bool4.hpp \
+  /usr/include/glm/ext/vector_bool4_precision.hpp \
+  /usr/include/glm/ext/vector_double2.hpp \
+  /usr/include/glm/ext/vector_double2_precision.hpp \
+  /usr/include/glm/ext/vector_double3.hpp \
+  /usr/include/glm/ext/vector_double3_precision.hpp \
+  /usr/include/glm/ext/vector_double4.hpp \
+  /usr/include/glm/ext/vector_double4_precision.hpp \
+  /usr/include/glm/ext/vector_float2.hpp \
+  /usr/include/glm/ext/vector_float2_precision.hpp \
+  /usr/include/glm/ext/vector_float3.hpp \
+  /usr/include/glm/ext/vector_float3_precision.hpp \
+  /usr/include/glm/ext/vector_float4.hpp \
+  /usr/include/glm/ext/vector_float4_precision.hpp \
+  /usr/include/glm/ext/vector_int2.hpp \
+  /usr/include/glm/ext/vector_int2_sized.hpp \
+  /usr/include/glm/ext/vector_int3.hpp \
+  /usr/include/glm/ext/vector_int3_sized.hpp \
+  /usr/include/glm/ext/vector_int4.hpp \
+  /usr/include/glm/ext/vector_int4_sized.hpp \
+  /usr/include/glm/ext/vector_uint2.hpp \
+  /usr/include/glm/ext/vector_uint2_sized.hpp \
+  /usr/include/glm/ext/vector_uint3.hpp \
+  /usr/include/glm/ext/vector_uint3_sized.hpp \
+  /usr/include/glm/ext/vector_uint4.hpp \
+  /usr/include/glm/ext/vector_uint4_sized.hpp \
+  /usr/include/glm/fwd.hpp \
+  /usr/include/glm/geometric.hpp \
+  /usr/include/glm/glm.hpp \
+  /usr/include/glm/integer.hpp \
+  /usr/include/glm/mat2x2.hpp \
+  /usr/include/glm/mat2x3.hpp \
+  /usr/include/glm/mat2x4.hpp \
+  /usr/include/glm/mat3x2.hpp \
+  /usr/include/glm/mat3x3.hpp \
+  /usr/include/glm/mat3x4.hpp \
+  /usr/include/glm/mat4x2.hpp \
+  /usr/include/glm/mat4x3.hpp \
+  /usr/include/glm/mat4x4.hpp \
+  /usr/include/glm/matrix.hpp \
+  /usr/include/glm/packing.hpp \
+  /usr/include/glm/simd/platform.h \
+  /usr/include/glm/trigonometric.hpp \
+  /usr/include/glm/vec2.hpp \
+  /usr/include/glm/vec3.hpp \
+  /usr/include/glm/vec4.hpp \
+  /usr/include/glm/vector_relational.hpp \
+  /usr/include/gnu/stubs-64.h \
+  /usr/include/gnu/stubs.h \
+  /usr/include/libintl.h \
+  /usr/include/limits.h \
+  /usr/include/linux/close_range.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/linux/posix_types.h \
+  /usr/include/linux/sched/types.h \
+  /usr/include/linux/stddef.h \
+  /usr/include/linux/types.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/sys/cdefs.h \
+  /usr/include/sys/select.h \
+  /usr/include/sys/single_threaded.h \
+  /usr/include/sys/syscall.h \
+  /usr/include/sys/types.h \
+  /usr/include/syscall.h \
+  /usr/include/time.h \
+  /usr/include/unistd.h \
+  /usr/include/vk_video/vulkan_video_codec_av1std.h \
+  /usr/include/vk_video/vulkan_video_codec_av1std_decode.h \
+  /usr/include/vk_video/vulkan_video_codec_av1std_encode.h \
+  /usr/include/vk_video/vulkan_video_codec_h264std.h \
+  /usr/include/vk_video/vulkan_video_codec_h264std_decode.h \
+  /usr/include/vk_video/vulkan_video_codec_h264std_encode.h \
+  /usr/include/vk_video/vulkan_video_codec_h265std.h \
+  /usr/include/vk_video/vulkan_video_codec_h265std_decode.h \
+  /usr/include/vk_video/vulkan_video_codec_h265std_encode.h \
+  /usr/include/vk_video/vulkan_video_codec_vp9std.h \
+  /usr/include/vk_video/vulkan_video_codec_vp9std_decode.h \
+  /usr/include/vk_video/vulkan_video_codecs_common.h \
+  /usr/include/vulkan/vk_platform.h \
+  /usr/include/vulkan/vulkan.h \
+  /usr/include/vulkan/vulkan.hpp \
+  /usr/include/vulkan/vulkan_core.h \
+  /usr/include/vulkan/vulkan_enums.hpp \
+  /usr/include/vulkan/vulkan_funcs.hpp \
+  /usr/include/vulkan/vulkan_handles.hpp \
+  /usr/include/vulkan/vulkan_hpp_macros.hpp \
+  /usr/include/vulkan/vulkan_raii.hpp \
+  /usr/include/vulkan/vulkan_structs.hpp \
+  /usr/include/vulkan/vulkan_to_string.hpp \
+  /usr/include/wchar.h \
+  /usr/include/wctype.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/float.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/limits.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/stdarg.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/stdbool.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/stddef.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/stdint.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/syslimits.h
+
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.cpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/external/dfdutils/KHR/khr_df.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/lib/include/ktx.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/vma/include/vk_mem_alloc.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/structTypes.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Allocator.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Instance.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/LogicalDevice.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Surface.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuBuffer.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/QueueSubmitter.hpp \
+  /usr/include/SDL3/SDL.h \
+  /usr/include/SDL3/SDL_assert.h \
+  /usr/include/SDL3/SDL_asyncio.h \
+  /usr/include/SDL3/SDL_atomic.h \
+  /usr/include/SDL3/SDL_audio.h \
+  /usr/include/SDL3/SDL_begin_code.h \
+  /usr/include/SDL3/SDL_bits.h \
+  /usr/include/SDL3/SDL_blendmode.h \
+  /usr/include/SDL3/SDL_camera.h \
+  /usr/include/SDL3/SDL_clipboard.h \
+  /usr/include/SDL3/SDL_close_code.h \
+  /usr/include/SDL3/SDL_cpuinfo.h \
+  /usr/include/SDL3/SDL_dialog.h \
+  /usr/include/SDL3/SDL_dlopennote.h \
+  /usr/include/SDL3/SDL_endian.h \
+  /usr/include/SDL3/SDL_error.h \
+  /usr/include/SDL3/SDL_events.h \
+  /usr/include/SDL3/SDL_filesystem.h \
+  /usr/include/SDL3/SDL_gamepad.h \
+  /usr/include/SDL3/SDL_gpu.h \
+  /usr/include/SDL3/SDL_guid.h \
+  /usr/include/SDL3/SDL_haptic.h \
+  /usr/include/SDL3/SDL_hidapi.h \
+  /usr/include/SDL3/SDL_hints.h \
+  /usr/include/SDL3/SDL_init.h \
+  /usr/include/SDL3/SDL_iostream.h \
+  /usr/include/SDL3/SDL_joystick.h \
+  /usr/include/SDL3/SDL_keyboard.h \
+  /usr/include/SDL3/SDL_keycode.h \
+  /usr/include/SDL3/SDL_loadso.h \
+  /usr/include/SDL3/SDL_locale.h \
+  /usr/include/SDL3/SDL_log.h \
+  /usr/include/SDL3/SDL_messagebox.h \
+  /usr/include/SDL3/SDL_metal.h \
+  /usr/include/SDL3/SDL_misc.h \
+  /usr/include/SDL3/SDL_mouse.h \
+  /usr/include/SDL3/SDL_mutex.h \
+  /usr/include/SDL3/SDL_oldnames.h \
+  /usr/include/SDL3/SDL_pen.h \
+  /usr/include/SDL3/SDL_pixels.h \
+  /usr/include/SDL3/SDL_platform.h \
+  /usr/include/SDL3/SDL_platform_defines.h \
+  /usr/include/SDL3/SDL_power.h \
+  /usr/include/SDL3/SDL_process.h \
+  /usr/include/SDL3/SDL_properties.h \
+  /usr/include/SDL3/SDL_rect.h \
+  /usr/include/SDL3/SDL_render.h \
+  /usr/include/SDL3/SDL_scancode.h \
+  /usr/include/SDL3/SDL_sensor.h \
+  /usr/include/SDL3/SDL_stdinc.h \
+  /usr/include/SDL3/SDL_storage.h \
+  /usr/include/SDL3/SDL_surface.h \
+  /usr/include/SDL3/SDL_system.h \
+  /usr/include/SDL3/SDL_thread.h \
+  /usr/include/SDL3/SDL_time.h \
+  /usr/include/SDL3/SDL_timer.h \
+  /usr/include/SDL3/SDL_touch.h \
+  /usr/include/SDL3/SDL_tray.h \
+  /usr/include/SDL3/SDL_version.h \
+  /usr/include/SDL3/SDL_video.h \
+  /usr/include/SDL3/SDL_vulkan.h \
+  /usr/include/alloca.h \
+  /usr/include/asm-generic/bitsperlong.h \
+  /usr/include/asm-generic/errno-base.h \
+  /usr/include/asm-generic/errno.h \
+  /usr/include/asm-generic/int-ll64.h \
+  /usr/include/asm-generic/posix_types.h \
+  /usr/include/asm-generic/types.h \
+  /usr/include/asm/bitsperlong.h \
+  /usr/include/asm/errno.h \
+  /usr/include/asm/posix_types.h \
+  /usr/include/asm/posix_types_64.h \
+  /usr/include/asm/types.h \
+  /usr/include/asm/unistd.h \
+  /usr/include/asm/unistd_64.h \
+  /usr/include/assert.h \
+  /usr/include/bits/atomic_wide_counter.h \
+  /usr/include/bits/byteswap.h \
+  /usr/include/bits/confname.h \
+  /usr/include/bits/cpu-set.h \
+  /usr/include/bits/dl_find_object.h \
+  /usr/include/bits/dlfcn.h \
+  /usr/include/bits/endian.h \
+  /usr/include/bits/endianness.h \
+  /usr/include/bits/environments.h \
+  /usr/include/bits/errno.h \
+  /usr/include/bits/floatn-common.h \
+  /usr/include/bits/floatn.h \
+  /usr/include/bits/flt-eval-method.h \
+  /usr/include/bits/fp-fast.h \
+  /usr/include/bits/fp-logb.h \
+  /usr/include/bits/getopt_core.h \
+  /usr/include/bits/getopt_posix.h \
+  /usr/include/bits/iscanonical.h \
+  /usr/include/bits/libc-header-start.h \
+  /usr/include/bits/libm-simd-decl-stubs.h \
+  /usr/include/bits/local_lim.h \
+  /usr/include/bits/locale.h \
+  /usr/include/bits/long-double.h \
+  /usr/include/bits/math-vector.h \
+  /usr/include/bits/mathcalls-helper-functions.h \
+  /usr/include/bits/mathcalls-macros.h \
+  /usr/include/bits/mathcalls-narrow.h \
+  /usr/include/bits/mathcalls.h \
+  /usr/include/bits/posix1_lim.h \
+  /usr/include/bits/posix2_lim.h \
+  /usr/include/bits/posix_opt.h \
+  /usr/include/bits/pthread_stack_min-dynamic.h \
+  /usr/include/bits/pthreadtypes-arch.h \
+  /usr/include/bits/pthreadtypes.h \
+  /usr/include/bits/sched.h \
+  /usr/include/bits/select.h \
+  /usr/include/bits/setjmp.h \
+  /usr/include/bits/stdint-intn.h \
+  /usr/include/bits/stdint-least.h \
+  /usr/include/bits/stdint-uintn.h \
+  /usr/include/bits/stdio_lim.h \
+  /usr/include/bits/stdlib-float.h \
+  /usr/include/bits/struct_mutex.h \
+  /usr/include/bits/struct_rwlock.h \
+  /usr/include/bits/syscall.h \
+  /usr/include/bits/thread-shared-types.h \
+  /usr/include/bits/time.h \
+  /usr/include/bits/time64.h \
+  /usr/include/bits/timesize.h \
+  /usr/include/bits/timex.h \
+  /usr/include/bits/types.h \
+  /usr/include/bits/types/FILE.h \
+  /usr/include/bits/types/__FILE.h \
+  /usr/include/bits/types/__fpos64_t.h \
+  /usr/include/bits/types/__fpos_t.h \
+  /usr/include/bits/types/__locale_t.h \
+  /usr/include/bits/types/__mbstate_t.h \
+  /usr/include/bits/types/__sigset_t.h \
+  /usr/include/bits/types/clock_t.h \
+  /usr/include/bits/types/clockid_t.h \
+  /usr/include/bits/types/cookie_io_functions_t.h \
+  /usr/include/bits/types/error_t.h \
+  /usr/include/bits/types/locale_t.h \
+  /usr/include/bits/types/mbstate_t.h \
+  /usr/include/bits/types/sigset_t.h \
+  /usr/include/bits/types/struct_FILE.h \
+  /usr/include/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/bits/types/struct_itimerspec.h \
+  /usr/include/bits/types/struct_sched_param.h \
+  /usr/include/bits/types/struct_timespec.h \
+  /usr/include/bits/types/struct_timeval.h \
+  /usr/include/bits/types/struct_tm.h \
+  /usr/include/bits/types/time_t.h \
+  /usr/include/bits/types/timer_t.h \
+  /usr/include/bits/types/wint_t.h \
+  /usr/include/bits/typesizes.h \
+  /usr/include/bits/uintn-identity.h \
+  /usr/include/bits/uio_lim.h \
+  /usr/include/bits/unistd_ext.h \
+  /usr/include/bits/waitflags.h \
+  /usr/include/bits/waitstatus.h \
+  /usr/include/bits/wchar.h \
+  /usr/include/bits/wctype-wchar.h \
+  /usr/include/bits/wordsize.h \
+  /usr/include/bits/xopen_lim.h \
+  /usr/include/c++/15/algorithm \
+  /usr/include/c++/15/array \
+  /usr/include/c++/15/backward/auto_ptr.h \
+  /usr/include/c++/15/backward/binders.h \
+  /usr/include/c++/15/bit \
+  /usr/include/c++/15/bits/algorithmfwd.h \
+  /usr/include/c++/15/bits/align.h \
+  /usr/include/c++/15/bits/alloc_traits.h \
+  /usr/include/c++/15/bits/allocated_ptr.h \
+  /usr/include/c++/15/bits/allocator.h \
+  /usr/include/c++/15/bits/atomic_base.h \
+  /usr/include/c++/15/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/15/bits/atomic_wait.h \
+  /usr/include/c++/15/bits/basic_ios.h \
+  /usr/include/c++/15/bits/basic_ios.tcc \
+  /usr/include/c++/15/bits/basic_string.h \
+  /usr/include/c++/15/bits/basic_string.tcc \
+  /usr/include/c++/15/bits/char_traits.h \
+  /usr/include/c++/15/bits/charconv.h \
+  /usr/include/c++/15/bits/chrono.h \
+  /usr/include/c++/15/bits/codecvt.h \
+  /usr/include/c++/15/bits/concept_check.h \
+  /usr/include/c++/15/bits/cpp_type_traits.h \
+  /usr/include/c++/15/bits/cxxabi_forced.h \
+  /usr/include/c++/15/bits/cxxabi_init_exception.h \
+  /usr/include/c++/15/bits/enable_special_members.h \
+  /usr/include/c++/15/bits/exception.h \
+  /usr/include/c++/15/bits/exception_defines.h \
+  /usr/include/c++/15/bits/exception_ptr.h \
+  /usr/include/c++/15/bits/formatfwd.h \
+  /usr/include/c++/15/bits/fs_dir.h \
+  /usr/include/c++/15/bits/fs_fwd.h \
+  /usr/include/c++/15/bits/fs_ops.h \
+  /usr/include/c++/15/bits/fs_path.h \
+  /usr/include/c++/15/bits/functexcept.h \
+  /usr/include/c++/15/bits/functional_hash.h \
+  /usr/include/c++/15/bits/hash_bytes.h \
+  /usr/include/c++/15/bits/invoke.h \
+  /usr/include/c++/15/bits/ios_base.h \
+  /usr/include/c++/15/bits/istream.tcc \
+  /usr/include/c++/15/bits/iterator_concepts.h \
+  /usr/include/c++/15/bits/locale_classes.h \
+  /usr/include/c++/15/bits/locale_classes.tcc \
+  /usr/include/c++/15/bits/locale_conv.h \
+  /usr/include/c++/15/bits/locale_facets.h \
+  /usr/include/c++/15/bits/locale_facets.tcc \
+  /usr/include/c++/15/bits/locale_facets_nonio.h \
+  /usr/include/c++/15/bits/locale_facets_nonio.tcc \
+  /usr/include/c++/15/bits/localefwd.h \
+  /usr/include/c++/15/bits/max_size_type.h \
+  /usr/include/c++/15/bits/memory_resource.h \
+  /usr/include/c++/15/bits/memoryfwd.h \
+  /usr/include/c++/15/bits/monostate.h \
+  /usr/include/c++/15/bits/move.h \
+  /usr/include/c++/15/bits/nested_exception.h \
+  /usr/include/c++/15/bits/new_allocator.h \
+  /usr/include/c++/15/bits/ostream.h \
+  /usr/include/c++/15/bits/ostream.tcc \
+  /usr/include/c++/15/bits/ostream_insert.h \
+  /usr/include/c++/15/bits/out_ptr.h \
+  /usr/include/c++/15/bits/parse_numbers.h \
+  /usr/include/c++/15/bits/postypes.h \
+  /usr/include/c++/15/bits/predefined_ops.h \
+  /usr/include/c++/15/bits/ptr_traits.h \
+  /usr/include/c++/15/bits/quoted_string.h \
+  /usr/include/c++/15/bits/range_access.h \
+  /usr/include/c++/15/bits/ranges_algo.h \
+  /usr/include/c++/15/bits/ranges_algobase.h \
+  /usr/include/c++/15/bits/ranges_base.h \
+  /usr/include/c++/15/bits/ranges_cmp.h \
+  /usr/include/c++/15/bits/ranges_uninitialized.h \
+  /usr/include/c++/15/bits/ranges_util.h \
+  /usr/include/c++/15/bits/refwrap.h \
+  /usr/include/c++/15/bits/requires_hosted.h \
+  /usr/include/c++/15/bits/shared_ptr.h \
+  /usr/include/c++/15/bits/shared_ptr_atomic.h \
+  /usr/include/c++/15/bits/shared_ptr_base.h \
+  /usr/include/c++/15/bits/specfun.h \
+  /usr/include/c++/15/bits/sstream.tcc \
+  /usr/include/c++/15/bits/std_abs.h \
+  /usr/include/c++/15/bits/std_mutex.h \
+  /usr/include/c++/15/bits/stl_algo.h \
+  /usr/include/c++/15/bits/stl_algobase.h \
+  /usr/include/c++/15/bits/stl_bvector.h \
+  /usr/include/c++/15/bits/stl_construct.h \
+  /usr/include/c++/15/bits/stl_function.h \
+  /usr/include/c++/15/bits/stl_heap.h \
+  /usr/include/c++/15/bits/stl_iterator.h \
+  /usr/include/c++/15/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/15/bits/stl_iterator_base_types.h \
+  /usr/include/c++/15/bits/stl_pair.h \
+  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
+  /usr/include/c++/15/bits/stl_relops.h \
+  /usr/include/c++/15/bits/stl_tempbuf.h \
+  /usr/include/c++/15/bits/stl_uninitialized.h \
+  /usr/include/c++/15/bits/stl_vector.h \
+  /usr/include/c++/15/bits/streambuf.tcc \
+  /usr/include/c++/15/bits/streambuf_iterator.h \
+  /usr/include/c++/15/bits/string_view.tcc \
+  /usr/include/c++/15/bits/stringfwd.h \
+  /usr/include/c++/15/bits/unicode-data.h \
+  /usr/include/c++/15/bits/unicode.h \
+  /usr/include/c++/15/bits/uniform_int_dist.h \
+  /usr/include/c++/15/bits/unique_lock.h \
+  /usr/include/c++/15/bits/unique_ptr.h \
+  /usr/include/c++/15/bits/uses_allocator.h \
+  /usr/include/c++/15/bits/uses_allocator_args.h \
+  /usr/include/c++/15/bits/utility.h \
+  /usr/include/c++/15/bits/vector.tcc \
+  /usr/include/c++/15/bits/version.h \
+  /usr/include/c++/15/cassert \
+  /usr/include/c++/15/cctype \
+  /usr/include/c++/15/cerrno \
+  /usr/include/c++/15/cfloat \
+  /usr/include/c++/15/charconv \
+  /usr/include/c++/15/climits \
+  /usr/include/c++/15/clocale \
+  /usr/include/c++/15/cmath \
+  /usr/include/c++/15/codecvt \
+  /usr/include/c++/15/compare \
+  /usr/include/c++/15/concepts \
+  /usr/include/c++/15/cstddef \
+  /usr/include/c++/15/cstdint \
+  /usr/include/c++/15/cstdio \
+  /usr/include/c++/15/cstdlib \
+  /usr/include/c++/15/cstring \
+  /usr/include/c++/15/ctime \
+  /usr/include/c++/15/cwchar \
+  /usr/include/c++/15/cwctype \
+  /usr/include/c++/15/debug/assertions.h \
+  /usr/include/c++/15/debug/debug.h \
+  /usr/include/c++/15/exception \
+  /usr/include/c++/15/ext/aligned_buffer.h \
+  /usr/include/c++/15/ext/alloc_traits.h \
+  /usr/include/c++/15/ext/atomicity.h \
+  /usr/include/c++/15/ext/concurrence.h \
+  /usr/include/c++/15/ext/numeric_traits.h \
+  /usr/include/c++/15/ext/string_conversions.h \
+  /usr/include/c++/15/ext/type_traits.h \
+  /usr/include/c++/15/filesystem \
+  /usr/include/c++/15/format \
+  /usr/include/c++/15/initializer_list \
+  /usr/include/c++/15/iomanip \
+  /usr/include/c++/15/ios \
+  /usr/include/c++/15/iosfwd \
+  /usr/include/c++/15/istream \
+  /usr/include/c++/15/limits \
+  /usr/include/c++/15/locale \
+  /usr/include/c++/15/memory \
+  /usr/include/c++/15/mutex \
+  /usr/include/c++/15/new \
+  /usr/include/c++/15/numbers \
+  /usr/include/c++/15/optional \
+  /usr/include/c++/15/ostream \
+  /usr/include/c++/15/pstl/execution_defs.h \
+  /usr/include/c++/15/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/15/pstl/glue_memory_defs.h \
+  /usr/include/c++/15/pstl/pstl_config.h \
+  /usr/include/c++/15/ratio \
+  /usr/include/c++/15/span \
+  /usr/include/c++/15/sstream \
+  /usr/include/c++/15/stdexcept \
+  /usr/include/c++/15/streambuf \
+  /usr/include/c++/15/string \
+  /usr/include/c++/15/string_view \
+  /usr/include/c++/15/system_error \
+  /usr/include/c++/15/tr1/bessel_function.tcc \
+  /usr/include/c++/15/tr1/beta_function.tcc \
+  /usr/include/c++/15/tr1/ell_integral.tcc \
+  /usr/include/c++/15/tr1/exp_integral.tcc \
+  /usr/include/c++/15/tr1/gamma.tcc \
+  /usr/include/c++/15/tr1/hypergeometric.tcc \
+  /usr/include/c++/15/tr1/legendre_function.tcc \
+  /usr/include/c++/15/tr1/modified_bessel_func.tcc \
+  /usr/include/c++/15/tr1/poly_hermite.tcc \
+  /usr/include/c++/15/tr1/poly_laguerre.tcc \
+  /usr/include/c++/15/tr1/riemann_zeta.tcc \
+  /usr/include/c++/15/tr1/special_function_util.h \
+  /usr/include/c++/15/tuple \
+  /usr/include/c++/15/type_traits \
+  /usr/include/c++/15/typeinfo \
+  /usr/include/c++/15/utility \
+  /usr/include/c++/15/vector \
+  /usr/include/c++/15/version \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/atomic_word.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/c++allocator.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/c++config.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/c++locale.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/cpu_defines.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/ctype_base.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/ctype_inline.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/error_constants.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/gthr-default.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/gthr.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/messages_members.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/os_defines.h \
+  /usr/include/c++/15/x86_64-redhat-linux/bits/time_members.h \
+  /usr/include/ctype.h \
+  /usr/include/dlfcn.h \
+  /usr/include/endian.h \
+  /usr/include/errno.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/glm/common.hpp \
+  /usr/include/glm/detail/_fixes.hpp \
+  /usr/include/glm/detail/_vectorize.hpp \
+  /usr/include/glm/detail/compute_common.hpp \
+  /usr/include/glm/detail/compute_vector_relational.hpp \
+  /usr/include/glm/detail/func_common.inl \
+  /usr/include/glm/detail/func_exponential.inl \
+  /usr/include/glm/detail/func_geometric.inl \
+  /usr/include/glm/detail/func_integer.inl \
+  /usr/include/glm/detail/func_matrix.inl \
+  /usr/include/glm/detail/func_packing.inl \
+  /usr/include/glm/detail/func_trigonometric.inl \
+  /usr/include/glm/detail/func_vector_relational.inl \
+  /usr/include/glm/detail/qualifier.hpp \
+  /usr/include/glm/detail/setup.hpp \
+  /usr/include/glm/detail/type_half.hpp \
+  /usr/include/glm/detail/type_half.inl \
+  /usr/include/glm/detail/type_mat2x2.hpp \
+  /usr/include/glm/detail/type_mat2x2.inl \
+  /usr/include/glm/detail/type_mat2x3.hpp \
+  /usr/include/glm/detail/type_mat2x3.inl \
+  /usr/include/glm/detail/type_mat2x4.hpp \
+  /usr/include/glm/detail/type_mat2x4.inl \
+  /usr/include/glm/detail/type_mat3x2.hpp \
+  /usr/include/glm/detail/type_mat3x2.inl \
+  /usr/include/glm/detail/type_mat3x3.hpp \
+  /usr/include/glm/detail/type_mat3x3.inl \
+  /usr/include/glm/detail/type_mat3x4.hpp \
+  /usr/include/glm/detail/type_mat3x4.inl \
+  /usr/include/glm/detail/type_mat4x2.hpp \
+  /usr/include/glm/detail/type_mat4x2.inl \
+  /usr/include/glm/detail/type_mat4x3.hpp \
+  /usr/include/glm/detail/type_mat4x3.inl \
+  /usr/include/glm/detail/type_mat4x4.hpp \
+  /usr/include/glm/detail/type_mat4x4.inl \
+  /usr/include/glm/detail/type_vec1.hpp \
+  /usr/include/glm/detail/type_vec1.inl \
+  /usr/include/glm/detail/type_vec2.hpp \
+  /usr/include/glm/detail/type_vec2.inl \
+  /usr/include/glm/detail/type_vec3.hpp \
+  /usr/include/glm/detail/type_vec3.inl \
+  /usr/include/glm/detail/type_vec4.hpp \
+  /usr/include/glm/detail/type_vec4.inl \
+  /usr/include/glm/exponential.hpp \
+  /usr/include/glm/ext/matrix_double2x2.hpp \
+  /usr/include/glm/ext/matrix_double2x2_precision.hpp \
+  /usr/include/glm/ext/matrix_double2x3.hpp \
+  /usr/include/glm/ext/matrix_double2x3_precision.hpp \
+  /usr/include/glm/ext/matrix_double2x4.hpp \
+  /usr/include/glm/ext/matrix_double2x4_precision.hpp \
+  /usr/include/glm/ext/matrix_double3x2.hpp \
+  /usr/include/glm/ext/matrix_double3x2_precision.hpp \
+  /usr/include/glm/ext/matrix_double3x3.hpp \
+  /usr/include/glm/ext/matrix_double3x3_precision.hpp \
+  /usr/include/glm/ext/matrix_double3x4.hpp \
+  /usr/include/glm/ext/matrix_double3x4_precision.hpp \
+  /usr/include/glm/ext/matrix_double4x2.hpp \
+  /usr/include/glm/ext/matrix_double4x2_precision.hpp \
+  /usr/include/glm/ext/matrix_double4x3.hpp \
+  /usr/include/glm/ext/matrix_double4x3_precision.hpp \
+  /usr/include/glm/ext/matrix_double4x4.hpp \
+  /usr/include/glm/ext/matrix_double4x4_precision.hpp \
+  /usr/include/glm/ext/matrix_float2x2.hpp \
+  /usr/include/glm/ext/matrix_float2x2_precision.hpp \
+  /usr/include/glm/ext/matrix_float2x3.hpp \
+  /usr/include/glm/ext/matrix_float2x3_precision.hpp \
+  /usr/include/glm/ext/matrix_float2x4.hpp \
+  /usr/include/glm/ext/matrix_float2x4_precision.hpp \
+  /usr/include/glm/ext/matrix_float3x2.hpp \
+  /usr/include/glm/ext/matrix_float3x2_precision.hpp \
+  /usr/include/glm/ext/matrix_float3x3.hpp \
+  /usr/include/glm/ext/matrix_float3x3_precision.hpp \
+  /usr/include/glm/ext/matrix_float3x4.hpp \
+  /usr/include/glm/ext/matrix_float3x4_precision.hpp \
+  /usr/include/glm/ext/matrix_float4x2.hpp \
+  /usr/include/glm/ext/matrix_float4x2_precision.hpp \
+  /usr/include/glm/ext/matrix_float4x3.hpp \
+  /usr/include/glm/ext/matrix_float4x3_precision.hpp \
+  /usr/include/glm/ext/matrix_float4x4.hpp \
+  /usr/include/glm/ext/matrix_float4x4_precision.hpp \
+  /usr/include/glm/ext/scalar_int_sized.hpp \
+  /usr/include/glm/ext/scalar_uint_sized.hpp \
+  /usr/include/glm/ext/vector_bool2.hpp \
+  /usr/include/glm/ext/vector_bool2_precision.hpp \
+  /usr/include/glm/ext/vector_bool3.hpp \
+  /usr/include/glm/ext/vector_bool3_precision.hpp \
+  /usr/include/glm/ext/vector_bool4.hpp \
+  /usr/include/glm/ext/vector_bool4_precision.hpp \
+  /usr/include/glm/ext/vector_double2.hpp \
+  /usr/include/glm/ext/vector_double2_precision.hpp \
+  /usr/include/glm/ext/vector_double3.hpp \
+  /usr/include/glm/ext/vector_double3_precision.hpp \
+  /usr/include/glm/ext/vector_double4.hpp \
+  /usr/include/glm/ext/vector_double4_precision.hpp \
+  /usr/include/glm/ext/vector_float2.hpp \
+  /usr/include/glm/ext/vector_float2_precision.hpp \
+  /usr/include/glm/ext/vector_float3.hpp \
+  /usr/include/glm/ext/vector_float3_precision.hpp \
+  /usr/include/glm/ext/vector_float4.hpp \
+  /usr/include/glm/ext/vector_float4_precision.hpp \
+  /usr/include/glm/ext/vector_int2.hpp \
+  /usr/include/glm/ext/vector_int2_sized.hpp \
+  /usr/include/glm/ext/vector_int3.hpp \
+  /usr/include/glm/ext/vector_int3_sized.hpp \
+  /usr/include/glm/ext/vector_int4.hpp \
+  /usr/include/glm/ext/vector_int4_sized.hpp \
+  /usr/include/glm/ext/vector_uint2.hpp \
+  /usr/include/glm/ext/vector_uint2_sized.hpp \
+  /usr/include/glm/ext/vector_uint3.hpp \
+  /usr/include/glm/ext/vector_uint3_sized.hpp \
+  /usr/include/glm/ext/vector_uint4.hpp \
+  /usr/include/glm/ext/vector_uint4_sized.hpp \
+  /usr/include/glm/fwd.hpp \
+  /usr/include/glm/geometric.hpp \
+  /usr/include/glm/glm.hpp \
+  /usr/include/glm/integer.hpp \
+  /usr/include/glm/mat2x2.hpp \
+  /usr/include/glm/mat2x3.hpp \
+  /usr/include/glm/mat2x4.hpp \
+  /usr/include/glm/mat3x2.hpp \
+  /usr/include/glm/mat3x3.hpp \
+  /usr/include/glm/mat3x4.hpp \
+  /usr/include/glm/mat4x2.hpp \
+  /usr/include/glm/mat4x3.hpp \
+  /usr/include/glm/mat4x4.hpp \
+  /usr/include/glm/matrix.hpp \
+  /usr/include/glm/packing.hpp \
+  /usr/include/glm/simd/platform.h \
+  /usr/include/glm/trigonometric.hpp \
+  /usr/include/glm/vec2.hpp \
+  /usr/include/glm/vec3.hpp \
+  /usr/include/glm/vec4.hpp \
+  /usr/include/glm/vector_relational.hpp \
+  /usr/include/gnu/stubs-64.h \
+  /usr/include/gnu/stubs.h \
+  /usr/include/libintl.h \
+  /usr/include/limits.h \
+  /usr/include/linux/close_range.h \
+  /usr/include/linux/errno.h \
+  /usr/include/linux/limits.h \
+  /usr/include/linux/posix_types.h \
+  /usr/include/linux/sched/types.h \
+  /usr/include/linux/stddef.h \
+  /usr/include/linux/types.h \
+  /usr/include/locale.h \
+  /usr/include/math.h \
+  /usr/include/pthread.h \
+  /usr/include/sched.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/sys/cdefs.h \
+  /usr/include/sys/select.h \
+  /usr/include/sys/single_threaded.h \
+  /usr/include/sys/syscall.h \
+  /usr/include/sys/types.h \
+  /usr/include/syscall.h \
+  /usr/include/time.h \
+  /usr/include/unistd.h \
+  /usr/include/vk_video/vulkan_video_codec_av1std.h \
+  /usr/include/vk_video/vulkan_video_codec_av1std_decode.h \
+  /usr/include/vk_video/vulkan_video_codec_av1std_encode.h \
+  /usr/include/vk_video/vulkan_video_codec_h264std.h \
+  /usr/include/vk_video/vulkan_video_codec_h264std_decode.h \
+  /usr/include/vk_video/vulkan_video_codec_h264std_encode.h \
+  /usr/include/vk_video/vulkan_video_codec_h265std.h \
+  /usr/include/vk_video/vulkan_video_codec_h265std_decode.h \
+  /usr/include/vk_video/vulkan_video_codec_h265std_encode.h \
+  /usr/include/vk_video/vulkan_video_codec_vp9std.h \
+  /usr/include/vk_video/vulkan_video_codec_vp9std_decode.h \
+  /usr/include/vk_video/vulkan_video_codecs_common.h \
+  /usr/include/vulkan/vk_platform.h \
+  /usr/include/vulkan/vulkan.h \
+  /usr/include/vulkan/vulkan.hpp \
+  /usr/include/vulkan/vulkan_core.h \
+  /usr/include/vulkan/vulkan_enums.hpp \
+  /usr/include/vulkan/vulkan_funcs.hpp \
+  /usr/include/vulkan/vulkan_handles.hpp \
+  /usr/include/vulkan/vulkan_hpp_macros.hpp \
+  /usr/include/vulkan/vulkan_raii.hpp \
+  /usr/include/vulkan/vulkan_structs.hpp \
+  /usr/include/vulkan/vulkan_to_string.hpp \
+  /usr/include/wchar.h \
+  /usr/include/wctype.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/float.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/limits.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/stdarg.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/stdbool.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/stddef.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/stdint.h \
+  /usr/lib/gcc/x86_64-redhat-linux/15/include/syslimits.h
+
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.cpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/external/dfdutils/KHR/khr_df.h \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/external/dfdutils/vulkan/vulkan_core.h \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/lib/include/ktx.h \
@@ -4698,8 +6112,8 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/AssetTextureManager.cpp.o: /hom
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Instance.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/LogicalDevice.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Surface.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/AssetTextureManager.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/DescriptorManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuImage.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/QueueSubmitter.hpp \
   /usr/include/SDL3/SDL.h \
@@ -5286,9 +6700,9 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/AssetTextureManager.cpp.o: /hom
   /usr/lib/gcc/x86_64-redhat-linux/15/include/stdint.h \
   /usr/lib/gcc/x86_64-redhat-linux/15/include/syslimits.h
 
-CMakeFiles/VulkanEngine.dir/src/rendering_layers/DescriptorManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/DescriptorManager.cpp \
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.cpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/external/dfdutils/vulkan/vulkan_core.h \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/DescriptorManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.hpp \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
   /usr/include/asm-generic/errno-base.h \
@@ -5607,328 +7021,9 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/DescriptorManager.cpp.o: /home/
   /usr/lib/gcc/x86_64-redhat-linux/15/include/stdint.h \
   /usr/lib/gcc/x86_64-redhat-linux/15/include/syslimits.h
 
-CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.cpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.hpp \
-  /usr/include/alloca.h \
-  /usr/include/asm-generic/bitsperlong.h \
-  /usr/include/asm-generic/errno-base.h \
-  /usr/include/asm-generic/errno.h \
-  /usr/include/asm-generic/int-ll64.h \
-  /usr/include/asm-generic/posix_types.h \
-  /usr/include/asm-generic/types.h \
-  /usr/include/asm/bitsperlong.h \
-  /usr/include/asm/errno.h \
-  /usr/include/asm/posix_types.h \
-  /usr/include/asm/posix_types_64.h \
-  /usr/include/asm/types.h \
-  /usr/include/asm/unistd.h \
-  /usr/include/asm/unistd_64.h \
-  /usr/include/assert.h \
-  /usr/include/bits/atomic_wide_counter.h \
-  /usr/include/bits/byteswap.h \
-  /usr/include/bits/confname.h \
-  /usr/include/bits/cpu-set.h \
-  /usr/include/bits/dl_find_object.h \
-  /usr/include/bits/dlfcn.h \
-  /usr/include/bits/endian.h \
-  /usr/include/bits/endianness.h \
-  /usr/include/bits/environments.h \
-  /usr/include/bits/errno.h \
-  /usr/include/bits/floatn-common.h \
-  /usr/include/bits/floatn.h \
-  /usr/include/bits/getopt_core.h \
-  /usr/include/bits/getopt_posix.h \
-  /usr/include/bits/libc-header-start.h \
-  /usr/include/bits/local_lim.h \
-  /usr/include/bits/locale.h \
-  /usr/include/bits/long-double.h \
-  /usr/include/bits/posix1_lim.h \
-  /usr/include/bits/posix2_lim.h \
-  /usr/include/bits/posix_opt.h \
-  /usr/include/bits/pthread_stack_min-dynamic.h \
-  /usr/include/bits/pthreadtypes-arch.h \
-  /usr/include/bits/pthreadtypes.h \
-  /usr/include/bits/sched.h \
-  /usr/include/bits/select.h \
-  /usr/include/bits/setjmp.h \
-  /usr/include/bits/stdint-intn.h \
-  /usr/include/bits/stdint-least.h \
-  /usr/include/bits/stdint-uintn.h \
-  /usr/include/bits/stdio_lim.h \
-  /usr/include/bits/stdlib-float.h \
-  /usr/include/bits/struct_mutex.h \
-  /usr/include/bits/struct_rwlock.h \
-  /usr/include/bits/syscall.h \
-  /usr/include/bits/thread-shared-types.h \
-  /usr/include/bits/time.h \
-  /usr/include/bits/time64.h \
-  /usr/include/bits/timesize.h \
-  /usr/include/bits/timex.h \
-  /usr/include/bits/types.h \
-  /usr/include/bits/types/FILE.h \
-  /usr/include/bits/types/__FILE.h \
-  /usr/include/bits/types/__fpos64_t.h \
-  /usr/include/bits/types/__fpos_t.h \
-  /usr/include/bits/types/__locale_t.h \
-  /usr/include/bits/types/__mbstate_t.h \
-  /usr/include/bits/types/__sigset_t.h \
-  /usr/include/bits/types/clock_t.h \
-  /usr/include/bits/types/clockid_t.h \
-  /usr/include/bits/types/cookie_io_functions_t.h \
-  /usr/include/bits/types/error_t.h \
-  /usr/include/bits/types/locale_t.h \
-  /usr/include/bits/types/mbstate_t.h \
-  /usr/include/bits/types/sigset_t.h \
-  /usr/include/bits/types/struct_FILE.h \
-  /usr/include/bits/types/struct___jmp_buf_tag.h \
-  /usr/include/bits/types/struct_itimerspec.h \
-  /usr/include/bits/types/struct_sched_param.h \
-  /usr/include/bits/types/struct_timespec.h \
-  /usr/include/bits/types/struct_timeval.h \
-  /usr/include/bits/types/struct_tm.h \
-  /usr/include/bits/types/time_t.h \
-  /usr/include/bits/types/timer_t.h \
-  /usr/include/bits/types/wint_t.h \
-  /usr/include/bits/typesizes.h \
-  /usr/include/bits/uintn-identity.h \
-  /usr/include/bits/uio_lim.h \
-  /usr/include/bits/unistd_ext.h \
-  /usr/include/bits/waitflags.h \
-  /usr/include/bits/waitstatus.h \
-  /usr/include/bits/wchar.h \
-  /usr/include/bits/wctype-wchar.h \
-  /usr/include/bits/wordsize.h \
-  /usr/include/bits/xopen_lim.h \
-  /usr/include/c++/15/algorithm \
-  /usr/include/c++/15/array \
-  /usr/include/c++/15/backward/auto_ptr.h \
-  /usr/include/c++/15/backward/binders.h \
-  /usr/include/c++/15/bit \
-  /usr/include/c++/15/bits/algorithmfwd.h \
-  /usr/include/c++/15/bits/align.h \
-  /usr/include/c++/15/bits/alloc_traits.h \
-  /usr/include/c++/15/bits/allocated_ptr.h \
-  /usr/include/c++/15/bits/allocator.h \
-  /usr/include/c++/15/bits/atomic_base.h \
-  /usr/include/c++/15/bits/atomic_lockfree_defines.h \
-  /usr/include/c++/15/bits/atomic_wait.h \
-  /usr/include/c++/15/bits/basic_ios.h \
-  /usr/include/c++/15/bits/basic_ios.tcc \
-  /usr/include/c++/15/bits/basic_string.h \
-  /usr/include/c++/15/bits/basic_string.tcc \
-  /usr/include/c++/15/bits/char_traits.h \
-  /usr/include/c++/15/bits/charconv.h \
-  /usr/include/c++/15/bits/codecvt.h \
-  /usr/include/c++/15/bits/concept_check.h \
-  /usr/include/c++/15/bits/cpp_type_traits.h \
-  /usr/include/c++/15/bits/cxxabi_forced.h \
-  /usr/include/c++/15/bits/cxxabi_init_exception.h \
-  /usr/include/c++/15/bits/enable_special_members.h \
-  /usr/include/c++/15/bits/exception.h \
-  /usr/include/c++/15/bits/exception_defines.h \
-  /usr/include/c++/15/bits/exception_ptr.h \
-  /usr/include/c++/15/bits/formatfwd.h \
-  /usr/include/c++/15/bits/functexcept.h \
-  /usr/include/c++/15/bits/functional_hash.h \
-  /usr/include/c++/15/bits/hash_bytes.h \
-  /usr/include/c++/15/bits/invoke.h \
-  /usr/include/c++/15/bits/ios_base.h \
-  /usr/include/c++/15/bits/iterator_concepts.h \
-  /usr/include/c++/15/bits/locale_classes.h \
-  /usr/include/c++/15/bits/locale_classes.tcc \
-  /usr/include/c++/15/bits/locale_conv.h \
-  /usr/include/c++/15/bits/locale_facets.h \
-  /usr/include/c++/15/bits/locale_facets.tcc \
-  /usr/include/c++/15/bits/locale_facets_nonio.h \
-  /usr/include/c++/15/bits/locale_facets_nonio.tcc \
-  /usr/include/c++/15/bits/localefwd.h \
-  /usr/include/c++/15/bits/max_size_type.h \
-  /usr/include/c++/15/bits/memory_resource.h \
-  /usr/include/c++/15/bits/memoryfwd.h \
-  /usr/include/c++/15/bits/monostate.h \
-  /usr/include/c++/15/bits/move.h \
-  /usr/include/c++/15/bits/nested_exception.h \
-  /usr/include/c++/15/bits/new_allocator.h \
-  /usr/include/c++/15/bits/ostream.h \
-  /usr/include/c++/15/bits/ostream_insert.h \
-  /usr/include/c++/15/bits/out_ptr.h \
-  /usr/include/c++/15/bits/postypes.h \
-  /usr/include/c++/15/bits/predefined_ops.h \
-  /usr/include/c++/15/bits/ptr_traits.h \
-  /usr/include/c++/15/bits/range_access.h \
-  /usr/include/c++/15/bits/ranges_algo.h \
-  /usr/include/c++/15/bits/ranges_algobase.h \
-  /usr/include/c++/15/bits/ranges_base.h \
-  /usr/include/c++/15/bits/ranges_cmp.h \
-  /usr/include/c++/15/bits/ranges_uninitialized.h \
-  /usr/include/c++/15/bits/ranges_util.h \
-  /usr/include/c++/15/bits/refwrap.h \
-  /usr/include/c++/15/bits/requires_hosted.h \
-  /usr/include/c++/15/bits/shared_ptr.h \
-  /usr/include/c++/15/bits/shared_ptr_atomic.h \
-  /usr/include/c++/15/bits/shared_ptr_base.h \
-  /usr/include/c++/15/bits/std_abs.h \
-  /usr/include/c++/15/bits/std_mutex.h \
-  /usr/include/c++/15/bits/stl_algo.h \
-  /usr/include/c++/15/bits/stl_algobase.h \
-  /usr/include/c++/15/bits/stl_bvector.h \
-  /usr/include/c++/15/bits/stl_construct.h \
-  /usr/include/c++/15/bits/stl_function.h \
-  /usr/include/c++/15/bits/stl_heap.h \
-  /usr/include/c++/15/bits/stl_iterator.h \
-  /usr/include/c++/15/bits/stl_iterator_base_funcs.h \
-  /usr/include/c++/15/bits/stl_iterator_base_types.h \
-  /usr/include/c++/15/bits/stl_pair.h \
-  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
-  /usr/include/c++/15/bits/stl_relops.h \
-  /usr/include/c++/15/bits/stl_tempbuf.h \
-  /usr/include/c++/15/bits/stl_uninitialized.h \
-  /usr/include/c++/15/bits/stl_vector.h \
-  /usr/include/c++/15/bits/streambuf.tcc \
-  /usr/include/c++/15/bits/streambuf_iterator.h \
-  /usr/include/c++/15/bits/string_view.tcc \
-  /usr/include/c++/15/bits/stringfwd.h \
-  /usr/include/c++/15/bits/unicode-data.h \
-  /usr/include/c++/15/bits/unicode.h \
-  /usr/include/c++/15/bits/uniform_int_dist.h \
-  /usr/include/c++/15/bits/unique_ptr.h \
-  /usr/include/c++/15/bits/uses_allocator.h \
-  /usr/include/c++/15/bits/uses_allocator_args.h \
-  /usr/include/c++/15/bits/utility.h \
-  /usr/include/c++/15/bits/vector.tcc \
-  /usr/include/c++/15/bits/version.h \
-  /usr/include/c++/15/cassert \
-  /usr/include/c++/15/cctype \
-  /usr/include/c++/15/cerrno \
-  /usr/include/c++/15/charconv \
-  /usr/include/c++/15/climits \
-  /usr/include/c++/15/clocale \
-  /usr/include/c++/15/compare \
-  /usr/include/c++/15/concepts \
-  /usr/include/c++/15/cstddef \
-  /usr/include/c++/15/cstdint \
-  /usr/include/c++/15/cstdio \
-  /usr/include/c++/15/cstdlib \
-  /usr/include/c++/15/cstring \
-  /usr/include/c++/15/ctime \
-  /usr/include/c++/15/cwchar \
-  /usr/include/c++/15/cwctype \
-  /usr/include/c++/15/debug/assertions.h \
-  /usr/include/c++/15/debug/debug.h \
-  /usr/include/c++/15/exception \
-  /usr/include/c++/15/ext/aligned_buffer.h \
-  /usr/include/c++/15/ext/alloc_traits.h \
-  /usr/include/c++/15/ext/atomicity.h \
-  /usr/include/c++/15/ext/concurrence.h \
-  /usr/include/c++/15/ext/numeric_traits.h \
-  /usr/include/c++/15/ext/string_conversions.h \
-  /usr/include/c++/15/ext/type_traits.h \
-  /usr/include/c++/15/format \
-  /usr/include/c++/15/initializer_list \
-  /usr/include/c++/15/ios \
-  /usr/include/c++/15/iosfwd \
-  /usr/include/c++/15/limits \
-  /usr/include/c++/15/locale \
-  /usr/include/c++/15/memory \
-  /usr/include/c++/15/new \
-  /usr/include/c++/15/numbers \
-  /usr/include/c++/15/optional \
-  /usr/include/c++/15/pstl/execution_defs.h \
-  /usr/include/c++/15/pstl/glue_algorithm_defs.h \
-  /usr/include/c++/15/pstl/glue_memory_defs.h \
-  /usr/include/c++/15/pstl/pstl_config.h \
-  /usr/include/c++/15/span \
-  /usr/include/c++/15/stdexcept \
-  /usr/include/c++/15/streambuf \
-  /usr/include/c++/15/string \
-  /usr/include/c++/15/string_view \
-  /usr/include/c++/15/system_error \
-  /usr/include/c++/15/tuple \
-  /usr/include/c++/15/type_traits \
-  /usr/include/c++/15/typeinfo \
-  /usr/include/c++/15/utility \
-  /usr/include/c++/15/vector \
-  /usr/include/c++/15/version \
-  /usr/include/c++/15/x86_64-redhat-linux/bits/atomic_word.h \
-  /usr/include/c++/15/x86_64-redhat-linux/bits/c++allocator.h \
-  /usr/include/c++/15/x86_64-redhat-linux/bits/c++config.h \
-  /usr/include/c++/15/x86_64-redhat-linux/bits/c++locale.h \
-  /usr/include/c++/15/x86_64-redhat-linux/bits/cpu_defines.h \
-  /usr/include/c++/15/x86_64-redhat-linux/bits/ctype_base.h \
-  /usr/include/c++/15/x86_64-redhat-linux/bits/ctype_inline.h \
-  /usr/include/c++/15/x86_64-redhat-linux/bits/error_constants.h \
-  /usr/include/c++/15/x86_64-redhat-linux/bits/gthr-default.h \
-  /usr/include/c++/15/x86_64-redhat-linux/bits/gthr.h \
-  /usr/include/c++/15/x86_64-redhat-linux/bits/messages_members.h \
-  /usr/include/c++/15/x86_64-redhat-linux/bits/os_defines.h \
-  /usr/include/c++/15/x86_64-redhat-linux/bits/time_members.h \
-  /usr/include/ctype.h \
-  /usr/include/dlfcn.h \
-  /usr/include/endian.h \
-  /usr/include/errno.h \
-  /usr/include/features-time64.h \
-  /usr/include/features.h \
-  /usr/include/gnu/stubs-64.h \
-  /usr/include/gnu/stubs.h \
-  /usr/include/libintl.h \
-  /usr/include/limits.h \
-  /usr/include/linux/close_range.h \
-  /usr/include/linux/errno.h \
-  /usr/include/linux/limits.h \
-  /usr/include/linux/posix_types.h \
-  /usr/include/linux/sched/types.h \
-  /usr/include/linux/stddef.h \
-  /usr/include/linux/types.h \
-  /usr/include/locale.h \
-  /usr/include/pthread.h \
-  /usr/include/sched.h \
-  /usr/include/stdc-predef.h \
-  /usr/include/stdint.h \
-  /usr/include/stdio.h \
-  /usr/include/stdlib.h \
-  /usr/include/string.h \
-  /usr/include/strings.h \
-  /usr/include/sys/cdefs.h \
-  /usr/include/sys/select.h \
-  /usr/include/sys/single_threaded.h \
-  /usr/include/sys/syscall.h \
-  /usr/include/sys/types.h \
-  /usr/include/syscall.h \
-  /usr/include/time.h \
-  /usr/include/unistd.h \
-  /usr/include/vk_video/vulkan_video_codec_av1std.h \
-  /usr/include/vk_video/vulkan_video_codec_av1std_decode.h \
-  /usr/include/vk_video/vulkan_video_codec_av1std_encode.h \
-  /usr/include/vk_video/vulkan_video_codec_h264std.h \
-  /usr/include/vk_video/vulkan_video_codec_h264std_decode.h \
-  /usr/include/vk_video/vulkan_video_codec_h264std_encode.h \
-  /usr/include/vk_video/vulkan_video_codec_h265std.h \
-  /usr/include/vk_video/vulkan_video_codec_h265std_decode.h \
-  /usr/include/vk_video/vulkan_video_codec_h265std_encode.h \
-  /usr/include/vk_video/vulkan_video_codec_vp9std.h \
-  /usr/include/vk_video/vulkan_video_codec_vp9std_decode.h \
-  /usr/include/vk_video/vulkan_video_codecs_common.h \
-  /usr/include/vulkan/vk_platform.h \
-  /usr/include/vulkan/vulkan.h \
-  /usr/include/vulkan/vulkan.hpp \
-  /usr/include/vulkan/vulkan_core.h \
-  /usr/include/vulkan/vulkan_enums.hpp \
-  /usr/include/vulkan/vulkan_funcs.hpp \
-  /usr/include/vulkan/vulkan_handles.hpp \
-  /usr/include/vulkan/vulkan_hpp_macros.hpp \
-  /usr/include/vulkan/vulkan_raii.hpp \
-  /usr/include/vulkan/vulkan_structs.hpp \
-  /usr/include/vulkan/vulkan_to_string.hpp \
-  /usr/include/wchar.h \
-  /usr/include/wctype.h \
-  /usr/lib/gcc/x86_64-redhat-linux/15/include/limits.h \
-  /usr/lib/gcc/x86_64-redhat-linux/15/include/stdarg.h \
-  /usr/lib/gcc/x86_64-redhat-linux/15/include/stddef.h \
-  /usr/lib/gcc/x86_64-redhat-linux/15/include/stdint.h \
-  /usr/lib/gcc/x86_64-redhat-linux/15/include/syslimits.h
-
-CMakeFiles/VulkanEngine.dir/src/rendering_layers/MeshBufferManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/MeshBufferManager.cpp \
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.cpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/external/dfdutils/KHR/khr_df.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/external/dfdutils/vulkan/vulkan_core.h \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/lib/include/ktx.h \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/vma/include/vk_mem_alloc.h \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/structTypes.hpp \
@@ -5936,7 +7031,13 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/MeshBufferManager.cpp.o: /home/
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Instance.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/LogicalDevice.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Surface.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/MeshBufferManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuBuffer.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuImage.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/QueueSubmitter.hpp \
   /usr/include/SDL3/SDL.h \
   /usr/include/SDL3/SDL_assert.h \
@@ -7229,11 +8330,14 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.o: /home/martindia
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/RenderDevice.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Surface.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/AssetTextureManager.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/DescriptorManager.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuBuffer.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuImage.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/MeshBufferManager.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/PipelineBuilder.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/QueueSubmitter.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/RenderGraph.hpp \
@@ -7825,17 +8929,13 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.o: /home/martindia
   /usr/lib/gcc/x86_64-redhat-linux/15/include/syslimits.h
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/SceneDataManager.cpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/external/dfdutils/KHR/khr_df.h \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/lib/include/ktx.h \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/vma/include/vk_mem_alloc.h \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/structTypes.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Allocator.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Instance.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/LogicalDevice.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Surface.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/MeshBufferManager.hpp \
-  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/QueueSubmitter.hpp \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuBuffer.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/SceneDataManager.hpp \
   /usr/include/SDL3/SDL.h \
   /usr/include/SDL3/SDL_assert.h \
@@ -8017,7 +9117,6 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o: /home/m
   /usr/include/c++/15/bits/basic_string.tcc \
   /usr/include/c++/15/bits/char_traits.h \
   /usr/include/c++/15/bits/charconv.h \
-  /usr/include/c++/15/bits/chrono.h \
   /usr/include/c++/15/bits/codecvt.h \
   /usr/include/c++/15/bits/concept_check.h \
   /usr/include/c++/15/bits/cpp_type_traits.h \
@@ -8028,16 +9127,11 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o: /home/m
   /usr/include/c++/15/bits/exception_defines.h \
   /usr/include/c++/15/bits/exception_ptr.h \
   /usr/include/c++/15/bits/formatfwd.h \
-  /usr/include/c++/15/bits/fs_dir.h \
-  /usr/include/c++/15/bits/fs_fwd.h \
-  /usr/include/c++/15/bits/fs_ops.h \
-  /usr/include/c++/15/bits/fs_path.h \
   /usr/include/c++/15/bits/functexcept.h \
   /usr/include/c++/15/bits/functional_hash.h \
   /usr/include/c++/15/bits/hash_bytes.h \
   /usr/include/c++/15/bits/invoke.h \
   /usr/include/c++/15/bits/ios_base.h \
-  /usr/include/c++/15/bits/istream.tcc \
   /usr/include/c++/15/bits/iterator_concepts.h \
   /usr/include/c++/15/bits/locale_classes.h \
   /usr/include/c++/15/bits/locale_classes.tcc \
@@ -8055,14 +9149,11 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o: /home/m
   /usr/include/c++/15/bits/nested_exception.h \
   /usr/include/c++/15/bits/new_allocator.h \
   /usr/include/c++/15/bits/ostream.h \
-  /usr/include/c++/15/bits/ostream.tcc \
   /usr/include/c++/15/bits/ostream_insert.h \
   /usr/include/c++/15/bits/out_ptr.h \
-  /usr/include/c++/15/bits/parse_numbers.h \
   /usr/include/c++/15/bits/postypes.h \
   /usr/include/c++/15/bits/predefined_ops.h \
   /usr/include/c++/15/bits/ptr_traits.h \
-  /usr/include/c++/15/bits/quoted_string.h \
   /usr/include/c++/15/bits/range_access.h \
   /usr/include/c++/15/bits/ranges_algo.h \
   /usr/include/c++/15/bits/ranges_algobase.h \
@@ -8076,7 +9167,6 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o: /home/m
   /usr/include/c++/15/bits/shared_ptr_atomic.h \
   /usr/include/c++/15/bits/shared_ptr_base.h \
   /usr/include/c++/15/bits/specfun.h \
-  /usr/include/c++/15/bits/sstream.tcc \
   /usr/include/c++/15/bits/std_abs.h \
   /usr/include/c++/15/bits/std_mutex.h \
   /usr/include/c++/15/bits/stl_algo.h \
@@ -8101,7 +9191,6 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o: /home/m
   /usr/include/c++/15/bits/unicode-data.h \
   /usr/include/c++/15/bits/unicode.h \
   /usr/include/c++/15/bits/uniform_int_dist.h \
-  /usr/include/c++/15/bits/unique_lock.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
@@ -8116,7 +9205,6 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o: /home/m
   /usr/include/c++/15/climits \
   /usr/include/c++/15/clocale \
   /usr/include/c++/15/cmath \
-  /usr/include/c++/15/codecvt \
   /usr/include/c++/15/compare \
   /usr/include/c++/15/concepts \
   /usr/include/c++/15/cstddef \
@@ -8137,28 +9225,21 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o: /home/m
   /usr/include/c++/15/ext/numeric_traits.h \
   /usr/include/c++/15/ext/string_conversions.h \
   /usr/include/c++/15/ext/type_traits.h \
-  /usr/include/c++/15/filesystem \
   /usr/include/c++/15/format \
   /usr/include/c++/15/initializer_list \
-  /usr/include/c++/15/iomanip \
   /usr/include/c++/15/ios \
   /usr/include/c++/15/iosfwd \
-  /usr/include/c++/15/istream \
   /usr/include/c++/15/limits \
   /usr/include/c++/15/locale \
   /usr/include/c++/15/memory \
-  /usr/include/c++/15/mutex \
   /usr/include/c++/15/new \
   /usr/include/c++/15/numbers \
   /usr/include/c++/15/optional \
-  /usr/include/c++/15/ostream \
   /usr/include/c++/15/pstl/execution_defs.h \
   /usr/include/c++/15/pstl/glue_algorithm_defs.h \
   /usr/include/c++/15/pstl/glue_memory_defs.h \
   /usr/include/c++/15/pstl/pstl_config.h \
-  /usr/include/c++/15/ratio \
   /usr/include/c++/15/span \
-  /usr/include/c++/15/sstream \
   /usr/include/c++/15/stdexcept \
   /usr/include/c++/15/streambuf \
   /usr/include/c++/15/string \
@@ -8391,7 +9472,6 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o: /home/m
   /usr/lib/gcc/x86_64-redhat-linux/15/include/float.h \
   /usr/lib/gcc/x86_64-redhat-linux/15/include/limits.h \
   /usr/lib/gcc/x86_64-redhat-linux/15/include/stdarg.h \
-  /usr/lib/gcc/x86_64-redhat-linux/15/include/stdbool.h \
   /usr/lib/gcc/x86_64-redhat-linux/15/include/stddef.h \
   /usr/lib/gcc/x86_64-redhat-linux/15/include/stdint.h \
   /usr/lib/gcc/x86_64-redhat-linux/15/include/syslimits.h
@@ -9573,10 +10653,12 @@ VulkanEngine: /lib64/ld-linux-x86-64.so.2 \
   CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.cpp.o \
   CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o \
   CMakeFiles/VulkanEngine.dir/src/main.cpp.o \
-  CMakeFiles/VulkanEngine.dir/src/rendering_layers/AssetTextureManager.cpp.o \
-  CMakeFiles/VulkanEngine.dir/src/rendering_layers/DescriptorManager.cpp.o \
   CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.o \
-  CMakeFiles/VulkanEngine.dir/src/rendering_layers/MeshBufferManager.cpp.o \
+  CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o \
+  CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o \
+  CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o \
+  CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o \
+  CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o \
   CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.o \
   CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.o \
   CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.o \
@@ -9584,15 +10666,13 @@ VulkanEngine: /lib64/ld-linux-x86-64.so.2 \
   CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o \
   CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.o \
   CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o \
-  Debug/libktx.so.5.0.0 \
   libimgui.a \
+  libktx.so.5.0.0 \
   libs/fastgltf/libfastgltf.so.0.9.0 \
   libs/meshoptimizer/libmeshoptimizer.a \
-  libs/spdlog/libspdlogd.so.1.17.0 \
+  libs/spdlog/libspdlog.a \
   libs/tracy/libTracyClient.a
 
-
-libs/spdlog/libspdlogd.so.1.17.0:
 
 CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o:
 
@@ -9600,7 +10680,7 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.o:
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.o:
 
-CMakeFiles/VulkanEngine.dir/src/rendering_layers/DescriptorManager.cpp.o:
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o:
 
 CMakeFiles/VulkanEngine.dir/src/main.cpp.o:
 
@@ -9634,9 +10714,11 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/RenderGraph.cpp:
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.cpp:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.cpp:
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/AssetTextureManager.cpp:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.cpp:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.cpp:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/main.cpp:
 
@@ -9649,6 +10731,26 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o:
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/DebugMessenger.cpp:
 
 /usr/include/c++/15/cinttypes:
+
+/usr/include/vulkan/vulkan_to_string.hpp:
+
+/usr/include/vulkan/vulkan_structs.hpp:
+
+/usr/include/vulkan/vulkan_funcs.hpp:
+
+/usr/include/vulkan/vulkan_enums.hpp:
+
+/usr/include/vulkan/vulkan.hpp:
+
+/usr/include/vk_video/vulkan_video_codecs_common.h:
+
+/usr/include/vk_video/vulkan_video_codec_h264std_encode.h:
+
+/usr/include/vk_video/vulkan_video_codec_av1std_decode.h:
+
+/usr/include/vk_video/vulkan_video_codec_av1std.h:
+
+/usr/include/bits/dl_find_object.h:
 
 /usr/include/SDL3/SDL_video.h:
 
@@ -9692,6 +10794,12 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cp
 
 /usr/include/SDL3/SDL_guid.h:
 
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/scene_management_layer/Camera.cpp:
+
+/usr/include/vk_video/vulkan_video_codec_av1std_encode.h:
+
+/usr/include/SDL3/SDL_filesystem.h:
+
 /usr/include/SDL3/SDL_endian.h:
 
 /usr/include/SDL3/SDL_cpuinfo.h:
@@ -9730,13 +10838,15 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.o:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/PipelineBuilder.hpp:
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/MeshBufferManager.hpp:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuBuffer.hpp:
 
-CMakeFiles/VulkanEngine.dir/src/rendering_layers/AssetTextureManager.cpp.o:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.hpp:
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/DescriptorManager.hpp:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.hpp:
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/AssetTextureManager.hpp:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.hpp:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.hpp:
 
 /usr/include/SDL3/SDL_keyboard.h:
 
@@ -9766,11 +10876,21 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/AssetTextureManager.cpp.o:
 
 /usr/include/sys/syscall.h:
 
+/usr/include/strings.h:
+
+/usr/include/c++/15/bits/stl_tree.h:
+
+/usr/include/string.h:
+
 /usr/include/semaphore.h:
 
 /usr/include/linux/close_range.h:
 
 /usr/include/glm/gtc/vec1.hpp:
+
+/usr/include/vulkan/vulkan_core.h:
+
+/usr/include/glm/gtc/type_ptr.hpp:
 
 /usr/include/glm/gtc/quaternion.inl:
 
@@ -9816,49 +10936,9 @@ libimgui.a:
 
 /usr/include/glm/ext/quaternion_double_precision.hpp:
 
-/usr/include/SDL3/SDL_power.h:
+/usr/include/glm/detail/type_mat2x2.inl:
 
-/usr/include/glm/ext/quaternion_double.hpp:
-
-/usr/include/glm/ext/quaternion_common.inl:
-
-/usr/include/glm/ext/quaternion_common.hpp:
-
-/usr/include/glm/ext/matrix_transform.hpp:
-
-/usr/include/glm/ext/matrix_projection.hpp:
-
-/usr/include/glm/ext/matrix_clip_space.inl:
-
-/usr/include/glm/ext/matrix_clip_space.hpp:
-
-/usr/include/glm/detail/type_quat.hpp:
-
-/usr/include/c++/15/x86_64-redhat-linux/bits/c++io.h:
-
-/usr/include/c++/15/x86_64-redhat-linux/bits/basic_file.h:
-
-/usr/include/inttypes.h:
-
-/usr/include/c++/15/stop_token:
-
-/usr/include/c++/15/stdfloat:
-
-/usr/include/c++/15/shared_mutex:
-
-/usr/include/c++/15/bits/stl_multimap.h:
-
-/usr/include/SDL3/SDL_stdinc.h:
-
-/usr/include/c++/15/semaphore:
-
-/usr/include/c++/15/memory_resource:
-
-/usr/include/c++/15/memory:
-
-/usr/include/c++/15/iterator:
-
-/usr/include/c++/15/functional:
+/usr/include/glm/ext/vector_bool3.hpp:
 
 /usr/include/c++/15/tr1/bessel_function.tcc:
 
@@ -9870,9 +10950,9 @@ libimgui.a:
 
 /usr/include/c++/15/ratio:
 
-/usr/include/c++/15/atomic:
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o:
 
-/usr/include/glm/detail/type_mat2x2.inl:
+/usr/include/c++/15/atomic:
 
 /usr/include/c++/15/pstl/execution_defs.h:
 
@@ -9880,9 +10960,11 @@ libimgui.a:
 
 /usr/include/glm/detail/compute_common.hpp:
 
-/usr/include/strings.h:
-
 /usr/include/c++/15/bits/predefined_ops.h:
+
+/usr/include/vk_video/vulkan_video_codec_h264std.h:
+
+/usr/include/c++/15/new:
 
 /usr/include/linux/errno.h:
 
@@ -9900,7 +10982,19 @@ libimgui.a:
 
 /usr/include/bits/floatn-common.h:
 
+libs/fastgltf/libfastgltf.so.0.9.0:
+
+/usr/include/vk_video/vulkan_video_codec_h265std.h:
+
+/usr/include/SDL3/SDL_storage.h:
+
+/usr/include/c++/15/bits/exception_ptr.h:
+
 /usr/include/c++/15/ext/alloc_traits.h:
+
+/usr/include/vk_video/vulkan_video_codec_h264std_decode.h:
+
+/usr/include/glm/ext/vector_uint2.hpp:
 
 /usr/include/c++/15/condition_variable:
 
@@ -9911,12 +11005,6 @@ libimgui.a:
 /usr/include/bits/getopt_core.h:
 
 /usr/include/c++/15/ctime:
-
-/usr/include/c++/15/cstring:
-
-/usr/include/glm/ext/quaternion_float_precision.hpp:
-
-/usr/include/glm/detail/type_vec4.inl:
 
 /usr/include/c++/15/cmath:
 
@@ -9936,6 +11024,8 @@ libimgui.a:
 
 /usr/include/c++/15/x86_64-redhat-linux/bits/os_defines.h:
 
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o:
+
 /usr/include/c++/15/bits/stl_tempbuf.h:
 
 /usr/include/glm/detail/type_half.inl:
@@ -9948,6 +11038,12 @@ libs/tracy/libTracyClient.a:
 
 /usr/include/c++/15/bits/stl_pair.h:
 
+/lib64/libvulkan.so:
+
+/usr/include/bits/dlfcn.h:
+
+/usr/include/glm/detail/_vectorize.hpp:
+
 /usr/include/c++/15/bits/stl_iterator_base_types.h:
 
 /usr/include/c++/15/bits/stl_construct.h:
@@ -9959,12 +11055,6 @@ libs/tracy/libTracyClient.a:
 /usr/include/glm/ext/matrix_float3x3_precision.hpp:
 
 /usr/include/c++/15/bits/stl_algobase.h:
-
-/usr/include/glm/detail/type_quat.inl:
-
-/usr/include/glm/ext/vector_int4.hpp:
-
-/usr/include/c++/15/compare:
 
 /usr/include/c++/15/bits/cxxabi_forced.h:
 
@@ -10042,9 +11132,9 @@ libs/tracy/libTracyClient.a:
 
 /usr/include/c++/15/bits/ios_base.h:
 
-/usr/include/vulkan/vulkan_structs.hpp:
-
 /usr/include/glm/ext/matrix_double2x2.hpp:
+
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o:
 
 /usr/include/c++/15/bits/locale_classes.tcc:
 
@@ -10061,18 +11151,6 @@ libs/tracy/libTracyClient.a:
 /usr/lib64/libdl.a:
 
 /usr/include/c++/15/bits/functional_hash.h:
-
-/usr/include/c++/15/bits/iterator_concepts.h:
-
-/usr/include/vk_video/vulkan_video_codec_av1std_decode.h:
-
-/usr/include/c++/15/bits/stringfwd.h:
-
-/usr/include/glm/ext/matrix_transform.inl:
-
-/usr/include/c++/15/iomanip:
-
-/usr/include/c++/15/bits/shared_ptr.h:
 
 /usr/include/c++/15/cwchar:
 
@@ -10120,12 +11198,6 @@ libs/tracy/libTracyClient.a:
 
 /usr/include/bits/wchar.h:
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/SceneDataManager.hpp:
-
-/usr/include/c++/15/mutex:
-
-/usr/include/bits/waitstatus.h:
-
 /usr/include/c++/15/clocale:
 
 /usr/include/glm/detail/type_mat3x4.inl:
@@ -10139,6 +11211,8 @@ libs/tracy/libTracyClient.a:
 /usr/include/glm/detail/type_vec3.hpp:
 
 /usr/include/c++/15/bits/std_thread.h:
+
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o:
 
 /usr/include/bits/select.h:
 
@@ -10178,8 +11252,6 @@ libs/tracy/libTracyClient.a:
 
 /usr/include/glm/mat3x2.hpp:
 
-Debug/libktx.so.5.0.0:
-
 /usr/include/wchar.h:
 
 /usr/include/bits/fp-fast.h:
@@ -10192,9 +11264,9 @@ Debug/libktx.so.5.0.0:
 
 /usr/include/c++/15/bits/align.h:
 
-/usr/include/c++/15/bits/concept_check.h:
-
 /usr/include/bits/uio_lim.h:
+
+/usr/include/c++/15/bits/concept_check.h:
 
 /usr/include/glm/ext/matrix_double4x2.hpp:
 
@@ -10208,11 +11280,15 @@ Debug/libktx.so.5.0.0:
 
 /usr/include/bits/long-double.h:
 
+/usr/include/c++/15/bits/iterator_concepts.h:
+
 /usr/include/asm-generic/posix_types.h:
 
 /usr/include/c++/15/bits/allocator.h:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/structTypes.hpp:
+
+/usr/include/c++/15/x86_64-redhat-linux/bits/c++io.h:
 
 /usr/include/SDL3/SDL_sensor.h:
 
@@ -10228,7 +11304,21 @@ Debug/libktx.so.5.0.0:
 
 /usr/include/asm-generic/errno.h:
 
+/usr/include/SDL3/SDL_locale.h:
+
+/usr/include/glm/mat2x4.hpp:
+
+/usr/include/asm-generic/types.h:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/ShaderLoader.cpp:
+
+/usr/include/asm-generic/bitsperlong.h:
+
+/usr/include/asm-generic/errno-base.h:
+
 /usr/include/bits/posix2_lim.h:
+
+/usr/include/c++/15/memory_resource:
 
 /usr/include/c++/15/bits/version.h:
 
@@ -10272,6 +11362,16 @@ Debug/libktx.so.5.0.0:
 
 /usr/include/c++/15/bits/fstream.tcc:
 
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.cpp:
+
+/usr/include/vk_video/vulkan_video_codec_vp9std.h:
+
+/usr/include/bits/mathcalls-macros.h:
+
+/usr/include/vulkan/vulkan.h:
+
+/usr/include/asm-generic/int-ll64.h:
+
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o:
 
 /usr/include/SDL3/SDL_clipboard.h:
@@ -10282,11 +11382,13 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o:
 
 /usr/include/bits/types/mbstate_t.h:
 
+/usr/include/glm/ext/matrix_float2x3_precision.hpp:
+
+/usr/include/c++/15/tr1/exp_integral.tcc:
+
 /usr/include/c++/15/bits/streambuf_iterator.h:
 
 /usr/include/bits/types.h:
-
-/usr/include/bits/dl_find_object.h:
 
 /usr/include/glm/detail/type_mat2x2.hpp:
 
@@ -10303,6 +11405,16 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o:
 /usr/include/errno.h:
 
 /usr/include/bits/getopt_posix.h:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.cpp:
+
+/usr/include/bits/stdlib-float.h:
+
+/usr/include/c++/15/x86_64-redhat-linux/bits/gthr-default.h:
+
+/usr/include/c++/15/bits/requires_hosted.h:
+
+/usr/include/bits/time64.h:
 
 /usr/include/bits/byteswap.h:
 
@@ -10336,12 +11448,6 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o:
 
 /usr/include/bits/cpu-set.h:
 
-/lib64/libvulkan.so:
-
-/usr/include/glm/detail/_vectorize.hpp:
-
-/usr/include/bits/dlfcn.h:
-
 /usr/include/vulkan/vulkan_hpp_macros.hpp:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetManager.hpp:
@@ -10366,17 +11472,13 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 
 /usr/include/glm/ext/vector_double2_precision.hpp:
 
-/usr/include/asm-generic/errno-base.h:
+/usr/include/glm/detail/type_mat3x2.hpp:
 
-/usr/include/SDL3/SDL_locale.h:
+/usr/include/bits/libm-simd-decl-stubs.h:
 
-/usr/include/glm/mat2x4.hpp:
+/usr/include/bits/endianness.h:
 
-/usr/include/asm-generic/types.h:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/ShaderLoader.cpp:
-
-/usr/include/asm-generic/bitsperlong.h:
+/usr/include/c++/15/stdfloat:
 
 /usr/include/bits/locale.h:
 
@@ -10414,29 +11516,15 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 
 /usr/include/c++/15/bits/streambuf.tcc:
 
-/usr/include/glm/detail/type_mat3x2.hpp:
-
-/usr/include/bits/libm-simd-decl-stubs.h:
-
-/usr/include/bits/endianness.h:
-
-/usr/include/c++/15/thread:
-
-/usr/include/libintl.h:
-
-/usr/include/bits/stdlib-float.h:
-
-/usr/include/c++/15/x86_64-redhat-linux/bits/gthr-default.h:
-
-/usr/include/c++/15/bits/requires_hosted.h:
-
-/usr/include/bits/time64.h:
-
 /usr/include/bits/errno.h:
 
 /usr/include/bits/timex.h:
 
 /usr/include/bits/flt-eval-method.h:
+
+/usr/include/vk_video/vulkan_video_codec_h265std_decode.h:
+
+/usr/include/bits/types/FILE.h:
 
 /usr/lib64/crti.o:
 
@@ -10476,15 +11564,7 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 
 /usr/include/bits/types/sigset_t.h:
 
-/usr/include/c++/15/variant:
-
-/usr/include/c++/15/bits/basic_ios.h:
-
 /usr/include/c++/15/bits/locale_conv.h:
-
-/usr/include/c++/15/new:
-
-/usr/include/vk_video/vulkan_video_codec_h264std.h:
 
 /usr/include/bits/semaphore.h:
 
@@ -10556,9 +11636,13 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 
 /usr/include/c++/15/bits/alloc_traits.h:
 
+libktx.so.5.0.0:
+
 /usr/include/SDL3/SDL_bits.h:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/log_msg_buffer.h:
+
+/usr/include/c++/15/bits/stringfwd.h:
 
 /usr/include/c++/15/bits/algorithmfwd.h:
 
@@ -10571,12 +11655,6 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 /usr/include/bits/mathcalls-narrow.h:
 
 /usr/include/c++/15/bits/formatfwd.h:
-
-/usr/include/glm/ext/vector_bool3.hpp:
-
-/usr/include/glm/ext/matrix_float2x3_precision.hpp:
-
-/usr/include/c++/15/tr1/exp_integral.tcc:
 
 /usr/include/c++/15/tr1/legendre_function.tcc:
 
@@ -10600,27 +11678,15 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 
 /usr/include/c++/15/chrono:
 
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp:
+
 /usr/include/c++/15/utility:
 
 /usr/include/c++/15/vector:
 
-/usr/include/glm/ext/scalar_constants.inl:
-
-/usr/include/c++/15/pstl/glue_memory_defs.h:
-
-/usr/include/glm/ext/vector_uint3_sized.hpp:
-
-/usr/include/glm/ext/vector_bool4.hpp:
-
-/usr/include/c++/15/tr1/special_function_util.h:
-
-/usr/include/glm/ext/matrix_float3x2.hpp:
-
-/usr/include/glm/detail/type_float.hpp:
-
-/usr/include/c++/15/x86_64-redhat-linux/bits/atomic_word.h:
-
 /usr/include/glm/ext/matrix_double4x4_precision.hpp:
+
+/usr/include/glm/ext/quaternion_common.inl:
 
 /usr/include/c++/15/stdlib.h:
 
@@ -10642,6 +11708,12 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 
 /usr/include/stdint.h:
 
+/usr/include/glm/ext/vector_int4.hpp:
+
+/usr/include/c++/15/compare:
+
+/usr/include/glm/detail/type_quat.inl:
+
 /usr/include/glm/gtc/type_ptr.inl:
 
 /usr/include/c++/15/bits/unique_ptr.h:
@@ -10658,6 +11730,8 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 
 /usr/include/glm/detail/_fixes.hpp:
 
+/usr/include/c++/15/memory:
+
 /usr/include/glm/detail/func_geometric.inl:
 
 /usr/include/glm/detail/func_integer.inl:
@@ -10669,8 +11743,6 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 /usr/include/stdlib.h:
 
 /usr/include/glm/detail/func_matrix.inl:
-
-/usr/include/vulkan/vulkan.hpp:
 
 /usr/include/glm/detail/func_vector_relational.inl:
 
@@ -10686,6 +11758,8 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 
 /usr/include/glm/detail/setup.hpp:
 
+/usr/include/glm/ext/matrix_clip_space.inl:
+
 /usr/include/c++/15/x86_64-redhat-linux/bits/c++allocator.h:
 
 /usr/include/glm/detail/type_half.hpp:
@@ -10695,6 +11769,8 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/LogicalDevice.hpp:
 
 /usr/include/glm/detail/type_vec2.hpp:
+
+libs/spdlog/libspdlog.a:
 
 /usr/include/glm/detail/type_mat2x4.hpp:
 
@@ -10736,13 +11812,15 @@ libs/meshoptimizer/libmeshoptimizer.a:
 
 /usr/include/glm/detail/type_mat4x4.hpp:
 
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.hpp:
+
 /usr/include/c++/15/bits/unique_lock.h:
 
 /usr/include/glm/detail/type_mat4x4.inl:
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/fastgltf/include/fastgltf/types.hpp:
-
 /usr/include/c++/15/tr1/poly_laguerre.tcc:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/fastgltf/include/fastgltf/types.hpp:
 
 /usr/include/glm/detail/type_vec2.inl:
 
@@ -10754,13 +11832,17 @@ libs/meshoptimizer/libmeshoptimizer.a:
 
 /usr/include/locale.h:
 
+/usr/include/glm/ext/quaternion_float_precision.hpp:
+
+/usr/include/glm/detail/type_vec4.inl:
+
+/usr/include/c++/15/cstring:
+
 /usr/include/glm/ext/matrix_double2x3.hpp:
 
 /usr/include/bits/math-vector.h:
 
 /usr/include/glm/ext/matrix_double2x4.hpp:
-
-/usr/include/vulkan/vulkan_to_string.hpp:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/periodic_worker.h:
 
@@ -10790,8 +11872,6 @@ CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o:
 
 /usr/include/glm/ext/matrix_double4x3_precision.hpp:
 
-CMakeFiles/VulkanEngine.dir/src/rendering_layers/MeshBufferManager.cpp.o:
-
 /usr/include/c++/15/bits/ranges_uninitialized.h:
 
 /usr/include/glm/ext/matrix_float2x2.hpp:
@@ -10816,7 +11896,19 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/MeshBufferManager.cpp.o:
 
 /usr/include/glm/ext/matrix_float2x4_precision.hpp:
 
+/usr/include/glm/ext/vector_bool4.hpp:
+
+/usr/include/c++/15/tr1/special_function_util.h:
+
+/usr/include/glm/ext/matrix_float3x2.hpp:
+
 /usr/include/glm/ext/matrix_float3x3.hpp:
+
+/usr/include/c++/15/iomanip:
+
+/usr/include/c++/15/bits/shared_ptr.h:
+
+/usr/include/glm/ext/matrix_transform.inl:
 
 /usr/include/bits/types/struct___jmp_buf_tag.h:
 
@@ -10860,13 +11952,13 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o:
 
 /usr/include/glm/ext/vector_double3_precision.hpp:
 
+/usr/include/glm/ext/quaternion_common.hpp:
+
 /usr/include/glm/ext/vector_double4_precision.hpp:
 
 /usr/include/vulkan/vk_platform.h:
 
 /usr/include/glm/ext/vector_float2.hpp:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/Tests/Cube.hpp:
 
 /usr/include/glm/ext/vector_float2_precision.hpp:
 
@@ -10874,11 +11966,11 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o:
 
 /usr/include/glm/ext/vector_float3_precision.hpp:
 
+/usr/include/dlfcn.h:
+
 /usr/include/SDL3/SDL_render.h:
 
 /usr/include/SDL3/SDL_error.h:
-
-/usr/include/dlfcn.h:
 
 /usr/include/c++/15/bits/unordered_map.h:
 
@@ -10886,13 +11978,13 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o:
 
 /usr/include/glm/ext/vector_int2.hpp:
 
+/usr/include/libintl.h:
+
+/usr/include/c++/15/thread:
+
 /usr/include/glm/ext/vector_int2_sized.hpp:
 
 /usr/include/glm/ext/vector_int3.hpp:
-
-/usr/include/bits/types/FILE.h:
-
-/usr/include/vk_video/vulkan_video_codec_h265std_decode.h:
 
 /usr/include/SDL3/SDL_iostream.h:
 
@@ -10913,14 +12005,6 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o:
 /usr/include/c++/15/bits/out_ptr.h:
 
 /usr/include/glm/geometric.hpp:
-
-libs/fastgltf/libfastgltf.so.0.9.0:
-
-/usr/include/SDL3/SDL_storage.h:
-
-/usr/include/c++/15/bits/exception_ptr.h:
-
-/usr/include/vk_video/vulkan_video_codec_h265std.h:
 
 /usr/include/glm/detail/func_trigonometric.inl:
 
@@ -10954,11 +12038,9 @@ libs/fastgltf/libfastgltf.so.0.9.0:
 
 /usr/include/glm/vector_relational.hpp:
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/DescriptorManager.cpp:
+/usr/include/c++/15/x86_64-redhat-linux/bits/atomic_word.h:
 
-/usr/include/glm/ext/matrix_projection.inl:
-
-/usr/include/vulkan/vulkan_handles.hpp:
+/usr/include/glm/detail/type_float.hpp:
 
 /usr/include/glm/ext/vector_bool1_precision.hpp:
 
@@ -10984,10 +12066,6 @@ libs/fastgltf/libfastgltf.so.0.9.0:
 
 /usr/include/pthread.h:
 
-/usr/include/c++/15/bits/stl_tree.h:
-
-/usr/include/string.h:
-
 /usr/include/sys/select.h:
 
 /usr/include/c++/15/bits/fs_path.h:
@@ -11002,38 +12080,6 @@ libs/fastgltf/libfastgltf.so.0.9.0:
 
 /usr/include/time.h:
 
-/usr/include/vk_video/vulkan_video_codec_av1std.h:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/scene_management_layer/Camera.cpp:
-
-/usr/include/SDL3/SDL_filesystem.h:
-
-/usr/include/vk_video/vulkan_video_codec_av1std_encode.h:
-
-/usr/include/asm-generic/int-ll64.h:
-
-/usr/include/vulkan/vulkan.h:
-
-/usr/include/glm/ext/vector_uint2.hpp:
-
-/usr/include/vk_video/vulkan_video_codec_h264std_decode.h:
-
-/usr/include/vk_video/vulkan_video_codec_h264std_encode.h:
-
-/usr/include/bits/mathcalls-macros.h:
-
-/usr/include/vk_video/vulkan_video_codec_vp9std.h:
-
-/usr/include/vk_video/vulkan_video_codecs_common.h:
-
-/usr/include/glm/gtc/type_ptr.hpp:
-
-/usr/include/vulkan/vulkan_core.h:
-
-/usr/include/vulkan/vulkan_enums.hpp:
-
-/usr/include/vulkan/vulkan_funcs.hpp:
-
 /usr/include/vk_video/vulkan_video_codec_vp9std_decode.h:
 
 /usr/lib/gcc/x86_64-redhat-linux/15/include/stdarg.h:
@@ -11041,8 +12087,6 @@ libs/fastgltf/libfastgltf.so.0.9.0:
 /usr/lib/gcc/x86_64-redhat-linux/15/include/syslimits.h:
 
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/MeshBufferManager.cpp:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/GltfImporter.cpp:
 
@@ -11053,6 +12097,10 @@ CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o:
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/fastgltf/include/fastgltf/util.hpp:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/common.h:
+
+/usr/include/inttypes.h:
+
+/usr/include/c++/15/stop_token:
 
 /usr/include/c++/15/version:
 
@@ -11102,6 +12150,12 @@ CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o:
 
 /usr/include/bits/unistd_ext.h:
 
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/SceneDataManager.hpp:
+
+/usr/include/bits/waitstatus.h:
+
+/usr/include/c++/15/mutex:
+
 /usr/include/c++/15/bits/atomic_base.h:
 
 /usr/include/c++/15/bits/atomic_lockfree_defines.h:
@@ -11131,3 +12185,43 @@ CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o:
 /usr/include/c++/15/bits/erase_if.h:
 
 /usr/include/c++/15/bits/std_mutex.h:
+
+/usr/include/c++/15/functional:
+
+/usr/include/c++/15/iterator:
+
+/usr/include/glm/ext/scalar_constants.inl:
+
+/usr/include/glm/ext/vector_uint3_sized.hpp:
+
+/usr/include/c++/15/pstl/glue_memory_defs.h:
+
+/usr/include/c++/15/bits/stl_multimap.h:
+
+/usr/include/SDL3/SDL_stdinc.h:
+
+/usr/include/c++/15/semaphore:
+
+/usr/include/c++/15/shared_mutex:
+
+/usr/include/c++/15/bits/basic_ios.h:
+
+/usr/include/c++/15/variant:
+
+/usr/include/c++/15/x86_64-redhat-linux/bits/basic_file.h:
+
+/usr/include/glm/detail/type_quat.hpp:
+
+/usr/include/glm/ext/matrix_clip_space.hpp:
+
+/usr/include/glm/ext/matrix_projection.hpp:
+
+/usr/include/vulkan/vulkan_handles.hpp:
+
+/usr/include/glm/ext/matrix_projection.inl:
+
+/usr/include/glm/ext/matrix_transform.hpp:
+
+/usr/include/SDL3/SDL_power.h:
+
+/usr/include/glm/ext/quaternion_double.hpp:

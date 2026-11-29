@@ -3,6 +3,7 @@
 
 #include <Camera.hpp>
 #include <SDL3/SDL_video.h>
+#include <glm/ext/matrix_float4x4.hpp>
 #include "RenderDevice.hpp"
 #include "Renderer.hpp"
 #include "ResourceManager.hpp"

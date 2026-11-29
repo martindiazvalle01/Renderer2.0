@@ -2,8 +2,14 @@
 
 Cosas por hacer:
 
-- Terminar el bindless texture y el BDA en el rendering layer
+- Agregar animaciones
 
-- Agregar una forma para diferenciar tipos de archivos en el resource layer, por ahora por formato, proximamente si hay errores hacerlo con magic bytes para ver las subcategorias de los formatos como FBX binario y FBX ASCII
+- Agregar IBL
 
 - Continuar la creacion de la scene layer y la application layer
+
+- Crear el shader PBR (Por ahora solo hay un placeholder hecho con IA) 
+
+- Empezar a crear los passes programar los passes 
+
+- Empezar a documentar en .md 

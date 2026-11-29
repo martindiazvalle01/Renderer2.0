@@ -15,30 +15,41 @@
 
 class AssetTexutureManager{
     public:
-    struct GpuTexture{
-        GpuImage image;
-        vk::raii::ImageView view = nullptr;
-        vk::raii::Sampler sampler = nullptr;
-        vk::Format format = vk::Format::eUndefined;
-        vk::Extent2D extent{};
-        uint32_t mipLevels = 0;
-    };
 
-    struct StagingBuffer{
-        VmaAllocator allocator = nullptr;    
-        VkBuffer stagingBuffer = VK_NULL_HANDLE;
-        VmaAllocation stagingAllocation = nullptr;
-        ~StagingBuffer() {
-            if (stagingBuffer) vmaDestroyBuffer(allocator, stagingBuffer, stagingAllocation);
-        }
-    };
+        struct GpuTexture{
+            GpuImage image;
+            vk::raii::ImageView view = nullptr;
+            vk::raii::Sampler sampler = nullptr;
+            vk::Format format = vk::Format::eUndefined;
+            vk::Extent2D extent{};
+            uint32_t mipLevels = 0;
+        };
 
-        void init(const vk::raii::Device& device, const vk::raii::Queue& queue, uint32_t queueFamilyIndex);
+        struct StagingBuffer{
+            VmaAllocator allocator = nullptr;    
+            VkBuffer stagingBuffer = VK_NULL_HANDLE;
+            VmaAllocation stagingAllocation = nullptr;
+            ~StagingBuffer() {
+                if (stagingBuffer) vmaDestroyBuffer(allocator, stagingBuffer, stagingAllocation);
+            }
+        };
+
+        void init(VmaAllocator allocator,const vk::raii::Device& device, uint32_t queueFamilyIndex);
         
-        uint32_t StoreTexture(VmaAllocator allocator,Texture& texture);
-        void     UnloadTexture(uint32_t index);
+        void StoreTexture(Texture& texture, QueueSubmitter& submitter);
+        void UnloadTexture(uint32_t index);
         const vk::raii::DescriptorSetLayout& GetLayout() const { return descriptorManager.GetLayout(); }
         const vk::raii::DescriptorSet& GetDescriptorSet() const { return descriptorManager.GetDescriptorSet(); }
+
+        ~AssetTexutureManager(){
+            for(auto& texture : textures){
+                texture.view = nullptr;
+                texture.sampler = nullptr;
+                texture.format = vk::Format::eUndefined;
+                texture.extent = vk::Extent2D{};
+            }
+        }
+
     private:
         GpuImage CreateImage(VmaAllocator allocator,const ktxTexture2* ktxTex);
         StagingBuffer createBuffer(VmaAllocator allocator,const ktxTexture2* ktxTex);
@@ -46,6 +57,7 @@ class AssetTexutureManager{
         void imageBarrier(vk::raii::CommandBuffer& cmd, vk::Image image, uint32_t mipLevels, vk::ImageLayout oldLayout, vk::ImageLayout newLayout
                          , vk::PipelineStageFlagBits2 srcStage, vk::AccessFlagBits2 srcAcess, vk::PipelineStageFlags2 dstStage, vk::AccessFlagBits2 dstAcess);
 
+        VmaAllocator allocator = nullptr;
         const vk::raii::Device* device;
         std::vector<GpuTexture> textures;
         std::vector<uint32_t> freeSlots;
@@ -53,5 +65,5 @@ class AssetTexutureManager{
         uint32_t nextSlot = 0;
 
         DescriptorManager descriptorManager;
-        QueueSubmitter submitter;
+        
 };

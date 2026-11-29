@@ -1,12 +1,13 @@
 #pragma once
+#include <Allocator.hpp>
 #include <FrameManager.hpp>
-#include <MeshBufferManager.hpp>
 #include <cstdint>
 #include <glm/fwd.hpp>
 #include <glm/glm.hpp>
 #include "vulkan/vulkan.hpp"
 #include <vulkan/vulkan_raii.hpp>
-#include "MeshBufferManager.hpp"
+#include "GpuBuffer.hpp"
+
 
 class SceneDataManager{
     public: 
@@ -17,12 +18,12 @@ class SceneDataManager{
         };
 
         struct FrameData {
-            MeshBufferManager::GpuBuffer sceneBuffer;
+            GpuBuffer sceneBuffer;
             vk::DeviceAddress sceneAddress;
         };
         
     
-    void init(MeshBufferManager& meshBuffers, const vk::raii::Device& device);
+    void init(const vk::raii::Device& device,VmaAllocator allocator);
     SceneData makeScenedata(glm::mat4 viewProj,glm::vec4 camPos){
         SceneData data = {viewProj,camPos};
         return data;
@@ -34,20 +35,19 @@ class SceneDataManager{
         return frames[frameIndex].sceneAddress;
     }
 
-    MeshBufferManager::GpuBuffer getSceneBuffer(uint32_t frameIndex){
+    GpuBuffer getSceneBuffer(uint32_t frameIndex){
         return frames[frameIndex].sceneBuffer;
     }
 
     ~SceneDataManager() {
         for (auto& frame : frames) {
-            manager->destroyBuffer(frame.sceneBuffer);
+            GpuBuffer::Destroy(allocator, frame.sceneBuffer);
             frame.sceneAddress = 0;
         }
     }
     private:
+        VmaAllocator allocator;
         std::array<FrameData, MaxFramesInFlight> frames;
-        MeshBufferManager* manager;
-
-        
-        
+       
+ 
 };

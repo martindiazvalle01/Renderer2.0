@@ -4,7 +4,7 @@
 #include <structTypes.hpp>
 #include "RendererConfig.hpp"
 #include "vulkan/vulkan.hpp"
-#include "Cube.hpp"
+
 
 void App::init(SDL_Window* window){
     coreLayer.init(window);
@@ -19,24 +19,32 @@ void App::init(SDL_Window* window){
 
     Model modelo = resourceManager.getModel(context);
     
-    Cube cube(1.0f);
-    std::vector<Vertex>   vertices = cube.getVertices();
-    std::vector<uint32_t> indices  = cube.getIndices();
-
+   
+    
     for(auto& hMesh : modelo.meshes){
         Mesh* mesh = resourceManager.GetAssetManager().GetMeshPool().Get(hMesh);
-        renderer.uploadMeshToGpu(mesh->indices,mesh->vertices);
+        renderer.UploadMesh(*mesh);
+        
+    }
+    
+    for(auto& hMaterial : modelo.materials){
+        Material* material = resourceManager.GetAssetManager().GetMaterialPool().Get(hMaterial);
+        renderer.UploadTexture(*resourceManager.GetAssetManager().GetTexturePool().Get(material->texture));
+        renderer.UploadTexture(*resourceManager.GetAssetManager().GetTexturePool().Get(material->emissive));
+        renderer.UploadTexture(*resourceManager.GetAssetManager().GetTexturePool().Get(material->metallicRoughness));
+        renderer.UploadTexture(*resourceManager.GetAssetManager().GetTexturePool().Get(material->normal));
+        renderer.UploadTexture(*resourceManager.GetAssetManager().GetTexturePool().Get(material->occlusion));
+
         
     }
 
     for(auto& hMaterial : modelo.materials){
         Material* material = resourceManager.GetAssetManager().GetMaterialPool().Get(hMaterial);
-        renderer.uploadTexture(coreLayer.context().allocator,*resourceManager.GetAssetManager().GetTexturePool().Get(material->texture));
-        renderer.uploadTexture(coreLayer.context().allocator,*resourceManager.GetAssetManager().GetTexturePool().Get(material->emissive));
-        renderer.uploadTexture(coreLayer.context().allocator,*resourceManager.GetAssetManager().GetTexturePool().Get(material->metallicRoughness));
-        renderer.uploadTexture(coreLayer.context().allocator,*resourceManager.GetAssetManager().GetTexturePool().Get(material->normal));
-        renderer.uploadTexture(coreLayer.context().allocator,*resourceManager.GetAssetManager().GetTexturePool().Get(material->occlusion));
+        renderer.UploadMaterial(*material);
+
+        
     }
+    
 
     
 }
@@ -77,7 +85,6 @@ void App::run(SDL_Window* window){
     }
 
     coreLayer.context().device.waitIdle();
-    renderer.destroyMesh();
 
 }
 

@@ -138,6 +138,7 @@ target_include_directories(${PROJECT_NAME}  SYSTEM PRIVATE
     "src/ResourceLayer"
     "src/Tests"
     "src/rendering_layers"
+    "src/rendering_layers/GpuAssets"
     "src/rendering_layers/swapchain"
     "src/rendering_layers/FrameManagement"
     "src/rendering_layers/Renderer"

@@ -1175,54 +1175,6 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
-src/rendering_layers/AssetTextureManager.o: src/rendering_layers/AssetTextureManager.cpp.o
-.PHONY : src/rendering_layers/AssetTextureManager.o
-
-# target to build an object file
-src/rendering_layers/AssetTextureManager.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/AssetTextureManager.cpp.o
-.PHONY : src/rendering_layers/AssetTextureManager.cpp.o
-
-src/rendering_layers/AssetTextureManager.i: src/rendering_layers/AssetTextureManager.cpp.i
-.PHONY : src/rendering_layers/AssetTextureManager.i
-
-# target to preprocess a source file
-src/rendering_layers/AssetTextureManager.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/AssetTextureManager.cpp.i
-.PHONY : src/rendering_layers/AssetTextureManager.cpp.i
-
-src/rendering_layers/AssetTextureManager.s: src/rendering_layers/AssetTextureManager.cpp.s
-.PHONY : src/rendering_layers/AssetTextureManager.s
-
-# target to generate assembly for a file
-src/rendering_layers/AssetTextureManager.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/AssetTextureManager.cpp.s
-.PHONY : src/rendering_layers/AssetTextureManager.cpp.s
-
-src/rendering_layers/DescriptorManager.o: src/rendering_layers/DescriptorManager.cpp.o
-.PHONY : src/rendering_layers/DescriptorManager.o
-
-# target to build an object file
-src/rendering_layers/DescriptorManager.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/DescriptorManager.cpp.o
-.PHONY : src/rendering_layers/DescriptorManager.cpp.o
-
-src/rendering_layers/DescriptorManager.i: src/rendering_layers/DescriptorManager.cpp.i
-.PHONY : src/rendering_layers/DescriptorManager.i
-
-# target to preprocess a source file
-src/rendering_layers/DescriptorManager.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/DescriptorManager.cpp.i
-.PHONY : src/rendering_layers/DescriptorManager.cpp.i
-
-src/rendering_layers/DescriptorManager.s: src/rendering_layers/DescriptorManager.cpp.s
-.PHONY : src/rendering_layers/DescriptorManager.s
-
-# target to generate assembly for a file
-src/rendering_layers/DescriptorManager.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/DescriptorManager.cpp.s
-.PHONY : src/rendering_layers/DescriptorManager.cpp.s
-
 src/rendering_layers/FrameManagement/FrameManager.o: src/rendering_layers/FrameManagement/FrameManager.cpp.o
 .PHONY : src/rendering_layers/FrameManagement/FrameManager.o
 
@@ -1247,29 +1199,125 @@ src/rendering_layers/FrameManagement/FrameManager.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.s
 .PHONY : src/rendering_layers/FrameManagement/FrameManager.cpp.s
 
-src/rendering_layers/MeshBufferManager.o: src/rendering_layers/MeshBufferManager.cpp.o
-.PHONY : src/rendering_layers/MeshBufferManager.o
+src/rendering_layers/GpuAssets/AssetMaterialManager.o: src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o
+.PHONY : src/rendering_layers/GpuAssets/AssetMaterialManager.o
 
 # target to build an object file
-src/rendering_layers/MeshBufferManager.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/MeshBufferManager.cpp.o
-.PHONY : src/rendering_layers/MeshBufferManager.cpp.o
+src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o
+.PHONY : src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o
 
-src/rendering_layers/MeshBufferManager.i: src/rendering_layers/MeshBufferManager.cpp.i
-.PHONY : src/rendering_layers/MeshBufferManager.i
+src/rendering_layers/GpuAssets/AssetMaterialManager.i: src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.i
+.PHONY : src/rendering_layers/GpuAssets/AssetMaterialManager.i
 
 # target to preprocess a source file
-src/rendering_layers/MeshBufferManager.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/MeshBufferManager.cpp.i
-.PHONY : src/rendering_layers/MeshBufferManager.cpp.i
+src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.i
+.PHONY : src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.i
 
-src/rendering_layers/MeshBufferManager.s: src/rendering_layers/MeshBufferManager.cpp.s
-.PHONY : src/rendering_layers/MeshBufferManager.s
+src/rendering_layers/GpuAssets/AssetMaterialManager.s: src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.s
+.PHONY : src/rendering_layers/GpuAssets/AssetMaterialManager.s
 
 # target to generate assembly for a file
-src/rendering_layers/MeshBufferManager.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/MeshBufferManager.cpp.s
-.PHONY : src/rendering_layers/MeshBufferManager.cpp.s
+src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.s
+.PHONY : src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.s
+
+src/rendering_layers/GpuAssets/AssetMeshManager.o: src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o
+.PHONY : src/rendering_layers/GpuAssets/AssetMeshManager.o
+
+# target to build an object file
+src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o
+.PHONY : src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o
+
+src/rendering_layers/GpuAssets/AssetMeshManager.i: src/rendering_layers/GpuAssets/AssetMeshManager.cpp.i
+.PHONY : src/rendering_layers/GpuAssets/AssetMeshManager.i
+
+# target to preprocess a source file
+src/rendering_layers/GpuAssets/AssetMeshManager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.i
+.PHONY : src/rendering_layers/GpuAssets/AssetMeshManager.cpp.i
+
+src/rendering_layers/GpuAssets/AssetMeshManager.s: src/rendering_layers/GpuAssets/AssetMeshManager.cpp.s
+.PHONY : src/rendering_layers/GpuAssets/AssetMeshManager.s
+
+# target to generate assembly for a file
+src/rendering_layers/GpuAssets/AssetMeshManager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.s
+.PHONY : src/rendering_layers/GpuAssets/AssetMeshManager.cpp.s
+
+src/rendering_layers/GpuAssets/AssetTextureManager.o: src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o
+.PHONY : src/rendering_layers/GpuAssets/AssetTextureManager.o
+
+# target to build an object file
+src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o
+.PHONY : src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o
+
+src/rendering_layers/GpuAssets/AssetTextureManager.i: src/rendering_layers/GpuAssets/AssetTextureManager.cpp.i
+.PHONY : src/rendering_layers/GpuAssets/AssetTextureManager.i
+
+# target to preprocess a source file
+src/rendering_layers/GpuAssets/AssetTextureManager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.i
+.PHONY : src/rendering_layers/GpuAssets/AssetTextureManager.cpp.i
+
+src/rendering_layers/GpuAssets/AssetTextureManager.s: src/rendering_layers/GpuAssets/AssetTextureManager.cpp.s
+.PHONY : src/rendering_layers/GpuAssets/AssetTextureManager.s
+
+# target to generate assembly for a file
+src/rendering_layers/GpuAssets/AssetTextureManager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.s
+.PHONY : src/rendering_layers/GpuAssets/AssetTextureManager.cpp.s
+
+src/rendering_layers/GpuAssets/DescriptorManager.o: src/rendering_layers/GpuAssets/DescriptorManager.cpp.o
+.PHONY : src/rendering_layers/GpuAssets/DescriptorManager.o
+
+# target to build an object file
+src/rendering_layers/GpuAssets/DescriptorManager.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o
+.PHONY : src/rendering_layers/GpuAssets/DescriptorManager.cpp.o
+
+src/rendering_layers/GpuAssets/DescriptorManager.i: src/rendering_layers/GpuAssets/DescriptorManager.cpp.i
+.PHONY : src/rendering_layers/GpuAssets/DescriptorManager.i
+
+# target to preprocess a source file
+src/rendering_layers/GpuAssets/DescriptorManager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.i
+.PHONY : src/rendering_layers/GpuAssets/DescriptorManager.cpp.i
+
+src/rendering_layers/GpuAssets/DescriptorManager.s: src/rendering_layers/GpuAssets/DescriptorManager.cpp.s
+.PHONY : src/rendering_layers/GpuAssets/DescriptorManager.s
+
+# target to generate assembly for a file
+src/rendering_layers/GpuAssets/DescriptorManager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.s
+.PHONY : src/rendering_layers/GpuAssets/DescriptorManager.cpp.s
+
+src/rendering_layers/GpuAssets/GpuAssetManager.o: src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o
+.PHONY : src/rendering_layers/GpuAssets/GpuAssetManager.o
+
+# target to build an object file
+src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o
+.PHONY : src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o
+
+src/rendering_layers/GpuAssets/GpuAssetManager.i: src/rendering_layers/GpuAssets/GpuAssetManager.cpp.i
+.PHONY : src/rendering_layers/GpuAssets/GpuAssetManager.i
+
+# target to preprocess a source file
+src/rendering_layers/GpuAssets/GpuAssetManager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.i
+.PHONY : src/rendering_layers/GpuAssets/GpuAssetManager.cpp.i
+
+src/rendering_layers/GpuAssets/GpuAssetManager.s: src/rendering_layers/GpuAssets/GpuAssetManager.cpp.s
+.PHONY : src/rendering_layers/GpuAssets/GpuAssetManager.s
+
+# target to generate assembly for a file
+src/rendering_layers/GpuAssets/GpuAssetManager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.s
+.PHONY : src/rendering_layers/GpuAssets/GpuAssetManager.cpp.s
 
 src/rendering_layers/PipelineBuilder.o: src/rendering_layers/PipelineBuilder.cpp.o
 .PHONY : src/rendering_layers/PipelineBuilder.o
@@ -1549,18 +1597,24 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
-	@echo "... src/rendering_layers/AssetTextureManager.o"
-	@echo "... src/rendering_layers/AssetTextureManager.i"
-	@echo "... src/rendering_layers/AssetTextureManager.s"
-	@echo "... src/rendering_layers/DescriptorManager.o"
-	@echo "... src/rendering_layers/DescriptorManager.i"
-	@echo "... src/rendering_layers/DescriptorManager.s"
 	@echo "... src/rendering_layers/FrameManagement/FrameManager.o"
 	@echo "... src/rendering_layers/FrameManagement/FrameManager.i"
 	@echo "... src/rendering_layers/FrameManagement/FrameManager.s"
-	@echo "... src/rendering_layers/MeshBufferManager.o"
-	@echo "... src/rendering_layers/MeshBufferManager.i"
-	@echo "... src/rendering_layers/MeshBufferManager.s"
+	@echo "... src/rendering_layers/GpuAssets/AssetMaterialManager.o"
+	@echo "... src/rendering_layers/GpuAssets/AssetMaterialManager.i"
+	@echo "... src/rendering_layers/GpuAssets/AssetMaterialManager.s"
+	@echo "... src/rendering_layers/GpuAssets/AssetMeshManager.o"
+	@echo "... src/rendering_layers/GpuAssets/AssetMeshManager.i"
+	@echo "... src/rendering_layers/GpuAssets/AssetMeshManager.s"
+	@echo "... src/rendering_layers/GpuAssets/AssetTextureManager.o"
+	@echo "... src/rendering_layers/GpuAssets/AssetTextureManager.i"
+	@echo "... src/rendering_layers/GpuAssets/AssetTextureManager.s"
+	@echo "... src/rendering_layers/GpuAssets/DescriptorManager.o"
+	@echo "... src/rendering_layers/GpuAssets/DescriptorManager.i"
+	@echo "... src/rendering_layers/GpuAssets/DescriptorManager.s"
+	@echo "... src/rendering_layers/GpuAssets/GpuAssetManager.o"
+	@echo "... src/rendering_layers/GpuAssets/GpuAssetManager.i"
+	@echo "... src/rendering_layers/GpuAssets/GpuAssetManager.s"
 	@echo "... src/rendering_layers/PipelineBuilder.o"
 	@echo "... src/rendering_layers/PipelineBuilder.i"
 	@echo "... src/rendering_layers/PipelineBuilder.s"

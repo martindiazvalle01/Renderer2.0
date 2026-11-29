@@ -1,5 +1,5 @@
 #pragma once
-#include <AssetTextureManager.hpp>
+#include <GpuAssetManager.hpp>
 #include <SceneDataManager.hpp>
 #include <PipelineBuilder.hpp>
 #include <ShaderLoader.hpp>
@@ -12,7 +12,6 @@
 #include "RenderDevice.hpp"
 #include "RendererConfig.hpp"
 #include "ShaderLoader.hpp"
-#include "MeshBufferManager.hpp"
 #include "Camera.hpp"
 
 
@@ -30,12 +29,15 @@ class Renderer{
 
         vk::raii::ShaderModule createShaderModule(const std::string& filename, const vk::raii::Device& device);
 
-        void uploadMeshToGpu(std::span<uint32_t> indices, std::span<Vertex> vertices);
-        void destroyMesh();
+        void UploadMesh(const Mesh& mesh);
+        void UnloadMesh(uint32_t index);
+
         struct PushConstantsData{
             glm::mat4 modelMatrix;
             vk::DeviceAddress vertexAddress;
             vk::DeviceAddress sceneAddress;
+            vk::DeviceAddress materialAddress;
+            uint32_t materialAdress;
             uint32_t baseColorTex;
             uint32_t normalTex;
             uint32_t metallicRoughnessTex;
@@ -43,7 +45,9 @@ class Renderer{
             uint32_t occlusionTex;
         };
 
-        void PushConstants(vk::raii::CommandBuffer& cmd,uint32_t frameIndex);
+        void PushConstants(vk::raii::CommandBuffer& cmd, uint32_t frameIndex,
+                             vk::DeviceAddress vertexAddress,
+                             vk::DeviceAddress materialAddress);
     ~Renderer(){
         renderGraph = RenderGraph{};
         
@@ -54,8 +58,11 @@ class Renderer{
         sceneDataManager.setSceneData(data, currentIndex);
     }
 
-    uint32_t uploadTexture(VmaAllocator allocator,Texture& texture);
-    void     unloadTexture(uint32_t index);
+    void     UploadTexture(Texture& texture);
+    void     UnloadTexture(uint32_t index);
+
+    void     UploadMaterial(Material& material);
+    void     UnloadMaterial(uint32_t index);
     private:
         RenderGraph renderGraph;
         Swapchain swapchain;
@@ -65,11 +72,9 @@ class Renderer{
         // Variable de prueba, despues hay que cambiar y borrar
         vk::raii::Pipeline trianglePipeline{nullptr};
         vk::raii::PipelineLayout layout{nullptr};
-        MeshBufferManager meshBufferManager;
+        GpuAssetManager gpuAssetManager;
         SceneDataManager sceneDataManager;
-        MeshBufferManager::GpuMeshBuffers meshBuffers;
         uint32_t currentIndex = 0;
-        AssetTexutureManager assetTextureManager;
-
+        
         
 };

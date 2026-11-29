@@ -1,14 +1,18 @@
 #include "Renderer.hpp"
 #include "vulkan/vulkan.hpp"
+#include <Allocator.hpp>
 #include <Camera.hpp>
 #include <DescriptorManager.hpp>
-#include <MeshBufferManager.hpp>
+#include <AssetMeshManager.hpp>
+#include <GpuAssetManager.hpp>
 #include <RenderDevice.hpp>
 #include <RenderGraph.hpp>
 #include <cstdint>
 #include <glm/ext/matrix_clip_space.hpp>
 #include <glm/ext/matrix_transform.hpp>
 #include <glm/fwd.hpp>
+
+#include <structTypes.hpp>
 #include <vulkan/vulkan_raii.hpp>
 
 
@@ -25,19 +29,20 @@ void Renderer::init(RenderDevice& coreLayer, const RendererConfig& config){
                 context.graphicsIndex,
                 context.presentIndex);
 
-
+    
     frameManager.init(context.device,
                    context.graphicsIndex);
-
-    meshBufferManager.init(context.allocator,context.device,context.graphicsQueue,context.graphicsIndex);
+    
+    
+    
+    gpuAssetManager.init(context.allocator,context.device,context.graphicsQueue,context.graphicsIndex);
     // Un renderFinished por imagen del swapchain
     frameManager.ensureRenderFinishedSemaphores(context.device, swapchain.getImages().size());
-    assetTextureManager.init(context.device, context.graphicsQueue, context.graphicsIndex);
     AddResources();
     CreatePipelines(context.device);
     AddPasses();
     renderGraph.Compile(context.device, context.allocator);
-    sceneDataManager.init(meshBufferManager, context.device);
+    sceneDataManager.init(context.device, context.allocator);
     
     
 }
@@ -90,19 +95,20 @@ void Renderer::AddPasses(){
 
         cmd.beginRendering(info);
         cmd.bindPipeline(vk::PipelineBindPoint::eGraphics, trianglePipeline);
-        cmd.bindDescriptorSets(vk::PipelineBindPoint::eGraphics, *layout,0, {*assetTextureManager.GetDescriptorSet()}, {});
+        cmd.bindDescriptorSets(vk::PipelineBindPoint::eGraphics, *layout,0, {*gpuAssetManager.GetTextureManager().GetDescriptorSet()}, {});
         cmd.setViewport(0, vk::Viewport{0.f, 0.f, (float)extent.width, (float)extent.height, 0.f, 1.f});
         cmd.setScissor(0, vk::Rect2D{{0, 0}, extent});
 
-        PushConstantsData pc{};
-        pc.modelMatrix   = glm::mat4(1.f);
-        pc.vertexAddress = meshBuffers.vertexBufferAddress;
-        pc.sceneAddress  = sceneDataManager.getAdress(currentIndex);
-        cmd.pushConstants<PushConstantsData>(*layout, vk::ShaderStageFlagBits::eVertex | vk::ShaderStageFlagBits::eFragment, 0, pc);
-
-
-        cmd.bindIndexBuffer(meshBuffers.indexBuffer.buffer, 0, vk::IndexType::eUint32);
-        cmd.drawIndexed(meshBuffers.indexCount, 1, 0, 0, 0);
+        
+        for (const auto& mesh : gpuAssetManager.GetMeshManager().GetMeshes()) {                       // cada GpuMeshBuffers
+            cmd.bindIndexBuffer(mesh.indexBuffer.buffer, 0, vk::IndexType::eUint32);
+            for (const Submesh& sub : mesh.submeshes) {
+                PushConstants(cmd, currentIndex, mesh.vertexBufferAddress,
+              gpuAssetManager.GetMaterialManager().getAddress(sub.materialIndex));
+                cmd.drawIndexed(sub.indexCount, 1, sub.firstIndex, sub.baseVertex, 0);
+            }
+        }
+        
         cmd.endRendering();
     });
 
@@ -117,7 +123,7 @@ void Renderer::CreatePipelines(const vk::raii::Device& device){
     vk::raii::ShaderModule triangleShader =
         ShaderLoader::createShaderModule("assets/shaders/core/colored_triangle.spv", device);
 
-    vk::DescriptorSetLayout setLayouts[] = { assetTextureManager.GetLayout() };
+    vk::DescriptorSetLayout setLayouts[] = { gpuAssetManager.GetTextureManager().GetLayout()};
     vk::PipelineLayoutCreateInfo layoutInfo{};
     layoutInfo.setSetLayouts(setLayouts);
 
@@ -160,25 +166,25 @@ void Renderer::CreatePipelines(const vk::raii::Device& device){
     layout.swap(trianglePipelineLayout);
 }
 
-void Renderer::PushConstants(vk::raii::CommandBuffer& cmd, uint32_t frameIndex){
+void Renderer::PushConstants(vk::raii::CommandBuffer& cmd, uint32_t frameIndex,
+                             vk::DeviceAddress vertexAddress,
+                             vk::DeviceAddress materialAddress)
+{
     PushConstantsData pc{};
-    pc.modelMatrix = glm::mat4(1.f);
-    pc.vertexAddress = meshBuffers.vertexBufferAddress;
-    pc.sceneAddress = sceneDataManager.getAdress(frameIndex);
+    pc.modelMatrix     = glm::mat4(1.f);
+    pc.vertexAddress   = vertexAddress;                      // el del mesh actual
+    pc.sceneAddress    = sceneDataManager.getAdress(frameIndex);   // igual para todo el frame
+    pc.materialAddress = materialAddress;                    // el del submesh actual
     
- 
     cmd.pushConstants<PushConstantsData>(*layout,
-                                     vk::ShaderStageFlagBits::eVertex | vk::ShaderStageFlagBits::eFragment,
-                                     0, pc);
-    pc.sceneAddress = 0;
-    pc.vertexAddress = 0;
+        vk::ShaderStageFlagBits::eVertex | vk::ShaderStageFlagBits::eFragment, 0, pc);
 }
 
 void Renderer::RenderFrame(RenderDevice& coreLayer,vk::Extent2D requestedExtent, Camera camera){
     
     // Empezamos el frame tomando el imageIndex
     auto imageIndex = frameManager.beginFrame(coreLayer.context().device, swapchain.get());
-
+    
     //Revisamos si retorna algo
     if(!imageIndex){
         swapchain.recreate(coreLayer.context().device, coreLayer.context().physicalDevice, coreLayer.context().surface, 
@@ -215,20 +221,28 @@ void Renderer::RenderFrame(RenderDevice& coreLayer,vk::Extent2D requestedExtent,
 }
 
 //Esta clase literalmente sube el mesh a la GPU y borra el 
-void Renderer::uploadMeshToGpu(std::span<uint32_t> indices, std::span<Vertex> vertices){
-    meshBuffers = meshBufferManager.uploadMesh(indices,vertices);
+void Renderer::UploadMesh(const Mesh& mesh){
+    gpuAssetManager.UploadMesh(mesh);
     
     
 }
 
-void Renderer::destroyMesh(){
-    meshBufferManager.destroyMesh(meshBuffers);
+void Renderer::UnloadMesh(uint32_t index){
+    gpuAssetManager.UnloadMesh(index);
 }
 
-uint32_t Renderer::uploadTexture(VmaAllocator allocator,Texture& texture){
-    return assetTextureManager.StoreTexture(allocator,texture);
+void Renderer::UploadTexture(Texture& texture){
+    gpuAssetManager.UploadTexture(texture);
 }
 
-void Renderer::unloadTexture(uint32_t index){
-    assetTextureManager.UnloadTexture(index);
+void Renderer::UnloadTexture(uint32_t index){
+    gpuAssetManager.UnloadTexture(index);
+}
+
+void Renderer::UploadMaterial(Material& material){
+    gpuAssetManager.UploadMaterial(material);
+}
+
+void Renderer::UnloadMaterial(uint32_t index){
+    gpuAssetManager.UnloadMaterial(index);
 }

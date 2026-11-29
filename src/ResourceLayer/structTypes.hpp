@@ -1,7 +1,7 @@
 #pragma once
 
 #include "ktx.h"
-#include "vulkan/vulkan.hpp"
+
 
 #include <cstdint>
 #include <filesystem>
