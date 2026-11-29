@@ -4,6 +4,23 @@
 CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetManager.cpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/external/dfdutils/KHR/khr_df.h \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/lib/include/ktx.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/common.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/backtracer.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/circular_q.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/log_msg.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/log_msg_buffer.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/null_mutex.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/periodic_worker.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/registry.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/synchronous_factory.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/fmt/bundled/base.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/fmt/bundled/format.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/fmt/fmt.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/logger.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/namespace.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/spdlog.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/tweakme.h \
+  /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/version.h \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetManager.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetPool.hpp \
   /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/structTypes.hpp \
@@ -19,18 +36,24 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/asm/posix_types.h \
   /usr/include/asm/posix_types_64.h \
   /usr/include/asm/types.h \
+  /usr/include/asm/unistd.h \
+  /usr/include/asm/unistd_64.h \
   /usr/include/assert.h \
   /usr/include/bits/atomic_wide_counter.h \
   /usr/include/bits/byteswap.h \
+  /usr/include/bits/confname.h \
   /usr/include/bits/cpu-set.h \
   /usr/include/bits/endian.h \
   /usr/include/bits/endianness.h \
+  /usr/include/bits/environments.h \
   /usr/include/bits/errno.h \
   /usr/include/bits/floatn-common.h \
   /usr/include/bits/floatn.h \
   /usr/include/bits/flt-eval-method.h \
   /usr/include/bits/fp-fast.h \
   /usr/include/bits/fp-logb.h \
+  /usr/include/bits/getopt_core.h \
+  /usr/include/bits/getopt_posix.h \
   /usr/include/bits/iscanonical.h \
   /usr/include/bits/libc-header-start.h \
   /usr/include/bits/libm-simd-decl-stubs.h \
@@ -44,11 +67,13 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/bits/mathcalls.h \
   /usr/include/bits/posix1_lim.h \
   /usr/include/bits/posix2_lim.h \
+  /usr/include/bits/posix_opt.h \
   /usr/include/bits/pthread_stack_min-dynamic.h \
   /usr/include/bits/pthreadtypes-arch.h \
   /usr/include/bits/pthreadtypes.h \
   /usr/include/bits/sched.h \
   /usr/include/bits/select.h \
+  /usr/include/bits/semaphore.h \
   /usr/include/bits/setjmp.h \
   /usr/include/bits/stdint-intn.h \
   /usr/include/bits/stdint-least.h \
@@ -57,6 +82,7 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/bits/stdlib-float.h \
   /usr/include/bits/struct_mutex.h \
   /usr/include/bits/struct_rwlock.h \
+  /usr/include/bits/syscall.h \
   /usr/include/bits/thread-shared-types.h \
   /usr/include/bits/time.h \
   /usr/include/bits/time64.h \
@@ -90,6 +116,7 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/bits/typesizes.h \
   /usr/include/bits/uintn-identity.h \
   /usr/include/bits/uio_lim.h \
+  /usr/include/bits/unistd_ext.h \
   /usr/include/bits/waitflags.h \
   /usr/include/bits/waitstatus.h \
   /usr/include/bits/wchar.h \
@@ -98,6 +125,8 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/bits/xopen_lim.h \
   /usr/include/c++/15/algorithm \
   /usr/include/c++/15/array \
+  /usr/include/c++/15/atomic \
+  /usr/include/c++/15/backward/auto_ptr.h \
   /usr/include/c++/15/backward/binders.h \
   /usr/include/c++/15/bit \
   /usr/include/c++/15/bits/algorithmfwd.h \
@@ -105,6 +134,10 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/c++/15/bits/alloc_traits.h \
   /usr/include/c++/15/bits/allocated_ptr.h \
   /usr/include/c++/15/bits/allocator.h \
+  /usr/include/c++/15/bits/atomic_base.h \
+  /usr/include/c++/15/bits/atomic_lockfree_defines.h \
+  /usr/include/c++/15/bits/atomic_timed_wait.h \
+  /usr/include/c++/15/bits/atomic_wait.h \
   /usr/include/c++/15/bits/basic_ios.h \
   /usr/include/c++/15/bits/basic_ios.tcc \
   /usr/include/c++/15/bits/basic_string.h \
@@ -112,6 +145,7 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/c++/15/bits/char_traits.h \
   /usr/include/c++/15/bits/charconv.h \
   /usr/include/c++/15/bits/chrono.h \
+  /usr/include/c++/15/bits/chrono_io.h \
   /usr/include/c++/15/bits/codecvt.h \
   /usr/include/c++/15/bits/concept_check.h \
   /usr/include/c++/15/bits/cpp_type_traits.h \
@@ -147,14 +181,17 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/c++/15/bits/max_size_type.h \
   /usr/include/c++/15/bits/memory_resource.h \
   /usr/include/c++/15/bits/memoryfwd.h \
+  /usr/include/c++/15/bits/mofunc_impl.h \
   /usr/include/c++/15/bits/monostate.h \
   /usr/include/c++/15/bits/move.h \
+  /usr/include/c++/15/bits/move_only_function.h \
   /usr/include/c++/15/bits/nested_exception.h \
   /usr/include/c++/15/bits/new_allocator.h \
   /usr/include/c++/15/bits/node_handle.h \
   /usr/include/c++/15/bits/ostream.h \
   /usr/include/c++/15/bits/ostream.tcc \
   /usr/include/c++/15/bits/ostream_insert.h \
+  /usr/include/c++/15/bits/out_ptr.h \
   /usr/include/c++/15/bits/parse_numbers.h \
   /usr/include/c++/15/bits/postypes.h \
   /usr/include/c++/15/bits/predefined_ops.h \
@@ -165,14 +202,20 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/c++/15/bits/ranges_algobase.h \
   /usr/include/c++/15/bits/ranges_base.h \
   /usr/include/c++/15/bits/ranges_cmp.h \
+  /usr/include/c++/15/bits/ranges_uninitialized.h \
   /usr/include/c++/15/bits/ranges_util.h \
   /usr/include/c++/15/bits/refwrap.h \
   /usr/include/c++/15/bits/requires_hosted.h \
+  /usr/include/c++/15/bits/semaphore_base.h \
   /usr/include/c++/15/bits/shared_ptr.h \
+  /usr/include/c++/15/bits/shared_ptr_atomic.h \
   /usr/include/c++/15/bits/shared_ptr_base.h \
   /usr/include/c++/15/bits/specfun.h \
   /usr/include/c++/15/bits/sstream.tcc \
   /usr/include/c++/15/bits/std_abs.h \
+  /usr/include/c++/15/bits/std_function.h \
+  /usr/include/c++/15/bits/std_mutex.h \
+  /usr/include/c++/15/bits/std_thread.h \
   /usr/include/c++/15/bits/stl_algo.h \
   /usr/include/c++/15/bits/stl_algobase.h \
   /usr/include/c++/15/bits/stl_bvector.h \
@@ -183,6 +226,7 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/c++/15/bits/stl_iterator_base_funcs.h \
   /usr/include/c++/15/bits/stl_iterator_base_types.h \
   /usr/include/c++/15/bits/stl_pair.h \
+  /usr/include/c++/15/bits/stl_raw_storage_iter.h \
   /usr/include/c++/15/bits/stl_relops.h \
   /usr/include/c++/15/bits/stl_tempbuf.h \
   /usr/include/c++/15/bits/stl_uninitialized.h \
@@ -191,9 +235,11 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/c++/15/bits/streambuf_iterator.h \
   /usr/include/c++/15/bits/string_view.tcc \
   /usr/include/c++/15/bits/stringfwd.h \
+  /usr/include/c++/15/bits/this_thread_sleep.h \
   /usr/include/c++/15/bits/unicode-data.h \
   /usr/include/c++/15/bits/unicode.h \
   /usr/include/c++/15/bits/uniform_int_dist.h \
+  /usr/include/c++/15/bits/unique_lock.h \
   /usr/include/c++/15/bits/unique_ptr.h \
   /usr/include/c++/15/bits/unordered_map.h \
   /usr/include/c++/15/bits/uses_allocator.h \
@@ -206,16 +252,19 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/c++/15/cerrno \
   /usr/include/c++/15/cfloat \
   /usr/include/c++/15/charconv \
+  /usr/include/c++/15/chrono \
   /usr/include/c++/15/climits \
   /usr/include/c++/15/clocale \
   /usr/include/c++/15/cmath \
   /usr/include/c++/15/codecvt \
   /usr/include/c++/15/compare \
   /usr/include/c++/15/concepts \
+  /usr/include/c++/15/condition_variable \
   /usr/include/c++/15/cstddef \
   /usr/include/c++/15/cstdint \
   /usr/include/c++/15/cstdio \
   /usr/include/c++/15/cstdlib \
+  /usr/include/c++/15/cstring \
   /usr/include/c++/15/ctime \
   /usr/include/c++/15/cwchar \
   /usr/include/c++/15/cwctype \
@@ -231,6 +280,7 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/c++/15/ext/type_traits.h \
   /usr/include/c++/15/filesystem \
   /usr/include/c++/15/format \
+  /usr/include/c++/15/functional \
   /usr/include/c++/15/initializer_list \
   /usr/include/c++/15/iomanip \
   /usr/include/c++/15/ios \
@@ -238,21 +288,28 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/c++/15/istream \
   /usr/include/c++/15/limits \
   /usr/include/c++/15/locale \
+  /usr/include/c++/15/memory \
+  /usr/include/c++/15/mutex \
   /usr/include/c++/15/new \
   /usr/include/c++/15/numbers \
   /usr/include/c++/15/optional \
   /usr/include/c++/15/ostream \
   /usr/include/c++/15/pstl/execution_defs.h \
   /usr/include/c++/15/pstl/glue_algorithm_defs.h \
+  /usr/include/c++/15/pstl/glue_memory_defs.h \
   /usr/include/c++/15/pstl/pstl_config.h \
   /usr/include/c++/15/ratio \
+  /usr/include/c++/15/semaphore \
   /usr/include/c++/15/span \
   /usr/include/c++/15/sstream \
   /usr/include/c++/15/stdexcept \
+  /usr/include/c++/15/stdlib.h \
+  /usr/include/c++/15/stop_token \
   /usr/include/c++/15/streambuf \
   /usr/include/c++/15/string \
   /usr/include/c++/15/string_view \
   /usr/include/c++/15/system_error \
+  /usr/include/c++/15/thread \
   /usr/include/c++/15/tr1/bessel_function.tcc \
   /usr/include/c++/15/tr1/beta_function.tcc \
   /usr/include/c++/15/tr1/ell_integral.tcc \
@@ -426,6 +483,7 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/gnu/stubs.h \
   /usr/include/libintl.h \
   /usr/include/limits.h \
+  /usr/include/linux/close_range.h \
   /usr/include/linux/errno.h \
   /usr/include/linux/limits.h \
   /usr/include/linux/posix_types.h \
@@ -436,15 +494,22 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o: /home/martindi
   /usr/include/math.h \
   /usr/include/pthread.h \
   /usr/include/sched.h \
+  /usr/include/semaphore.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
   /usr/include/stdio.h \
   /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
   /usr/include/sys/cdefs.h \
   /usr/include/sys/select.h \
   /usr/include/sys/single_threaded.h \
+  /usr/include/sys/syscall.h \
+  /usr/include/sys/time.h \
   /usr/include/sys/types.h \
+  /usr/include/syscall.h \
   /usr/include/time.h \
+  /usr/include/unistd.h \
   /usr/include/wchar.h \
   /usr/include/wctype.h \
   /usr/lib/gcc/x86_64-redhat-linux/15/include/float.h \
@@ -10868,24 +10933,6 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.o:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/application_layer/App.cpp:
 
-/usr/include/unistd.h:
-
-/usr/include/syscall.h:
-
-/usr/include/sys/time.h:
-
-/usr/include/sys/syscall.h:
-
-/usr/include/strings.h:
-
-/usr/include/c++/15/bits/stl_tree.h:
-
-/usr/include/string.h:
-
-/usr/include/semaphore.h:
-
-/usr/include/linux/close_range.h:
-
 /usr/include/glm/gtc/vec1.hpp:
 
 /usr/include/vulkan/vulkan_core.h:
@@ -10936,89 +10983,33 @@ libimgui.a:
 
 /usr/include/glm/ext/quaternion_double_precision.hpp:
 
-/usr/include/glm/detail/type_mat2x2.inl:
+/usr/include/SDL3/SDL_power.h:
 
-/usr/include/glm/ext/vector_bool3.hpp:
+/usr/include/glm/ext/quaternion_double.hpp:
 
-/usr/include/c++/15/tr1/bessel_function.tcc:
+/usr/include/glm/ext/quaternion_common.inl:
 
-/usr/include/glm/trigonometric.hpp:
+/usr/include/glm/ext/quaternion_common.hpp:
 
-/usr/include/c++/15/stdexcept:
+/usr/include/glm/ext/matrix_transform.hpp:
 
-/usr/include/c++/15/bits/stl_map.h:
+/usr/include/vulkan/vulkan_handles.hpp:
 
-/usr/include/c++/15/ratio:
+/usr/include/glm/ext/matrix_projection.inl:
 
-CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o:
+/usr/include/glm/ext/matrix_projection.hpp:
 
-/usr/include/c++/15/atomic:
+/usr/include/glm/ext/matrix_clip_space.inl:
 
-/usr/include/c++/15/pstl/execution_defs.h:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.hpp:
 
-/usr/include/c++/15/bits/exception.h:
+/usr/include/c++/15/bits/unique_lock.h:
 
-/usr/include/glm/detail/compute_common.hpp:
-
-/usr/include/c++/15/bits/predefined_ops.h:
-
-/usr/include/vk_video/vulkan_video_codec_h264std.h:
-
-/usr/include/c++/15/new:
-
-/usr/include/linux/errno.h:
-
-/usr/include/c++/15/string_view:
-
-/usr/include/glm/ext/matrix_double2x3_precision.hpp:
-
-/usr/include/c++/15/locale:
-
-/lib64/libmvec.so.1:
-
-/usr/include/c++/15/ext/string_conversions.h:
-
-/usr/include/c++/15/bits/hashtable_policy.h:
-
-/usr/include/bits/floatn-common.h:
-
-libs/fastgltf/libfastgltf.so.0.9.0:
-
-/usr/include/vk_video/vulkan_video_codec_h265std.h:
-
-/usr/include/SDL3/SDL_storage.h:
-
-/usr/include/c++/15/bits/exception_ptr.h:
-
-/usr/include/c++/15/ext/alloc_traits.h:
-
-/usr/include/vk_video/vulkan_video_codec_h264std_decode.h:
-
-/usr/include/glm/ext/vector_uint2.hpp:
-
-/usr/include/c++/15/condition_variable:
-
-/usr/include/c++/15/ext/aligned_buffer.h:
-
-/usr/include/glm/ext/matrix_double3x4_precision.hpp:
-
-/usr/include/bits/getopt_core.h:
-
-/usr/include/c++/15/ctime:
-
-/usr/include/c++/15/cmath:
-
-/usr/include/vulkan/vulkan_raii.hpp:
-
-/usr/include/glm/ext/vector_uint4.hpp:
+/usr/include/glm/detail/type_mat4x4.hpp:
 
 /usr/include/c++/15/bits/uniform_int_dist.h:
 
 /usr/include/glm/detail/type_vec1.hpp:
-
-/usr/include/SDL3/SDL_hints.h:
-
-/usr/include/c++/15/cwctype:
 
 /usr/include/c++/15/bits/stl_vector.h:
 
@@ -11030,20 +11021,6 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.
 
 /usr/include/glm/detail/type_half.inl:
 
-/usr/include/bits/types/struct_FILE.h:
-
-libs/tracy/libTracyClient.a:
-
-/usr/include/c++/15/cstdint:
-
-/usr/include/c++/15/bits/stl_pair.h:
-
-/lib64/libvulkan.so:
-
-/usr/include/bits/dlfcn.h:
-
-/usr/include/glm/detail/_vectorize.hpp:
-
 /usr/include/c++/15/bits/stl_iterator_base_types.h:
 
 /usr/include/c++/15/bits/stl_construct.h:
@@ -11054,25 +11031,41 @@ libs/tracy/libTracyClient.a:
 
 /usr/include/glm/ext/matrix_float3x3_precision.hpp:
 
+/lib64/libvulkan.so:
+
+/usr/include/bits/dlfcn.h:
+
+/usr/include/glm/detail/_vectorize.hpp:
+
 /usr/include/c++/15/bits/stl_algobase.h:
 
 /usr/include/c++/15/bits/cxxabi_forced.h:
 
-/usr/include/c++/15/ios:
+/usr/include/c++/15/bits/std_thread.h:
 
-/usr/include/c++/15/bits/std_abs.h:
+/usr/include/glm/detail/type_vec3.hpp:
 
-/usr/include/bits/environments.h:
+/usr/include/c++/15/bits/this_thread_sleep.h:
+
+/usr/include/bits/stdint-least.h:
+
+/usr/include/c++/15/bits/shared_ptr_base.h:
+
+/usr/include/bits/types/struct_FILE.h:
 
 /usr/include/c++/15/bits/sstream.tcc:
 
-/usr/include/c++/15/bits/shared_ptr_base.h:
+/usr/include/bits/environments.h:
+
+/usr/include/c++/15/bits/ranges_uninitialized.h:
+
+CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o:
+
+/usr/include/glm/ext/matrix_double4x3_precision.hpp:
 
 /usr/include/c++/15/bits/ranges_algo.h:
 
 /usr/include/c++/15/bits/mofunc_impl.h:
-
-/usr/include/c++/15/ext/numeric_traits.h:
 
 /usr/include/c++/15/bits/quoted_string.h:
 
@@ -11089,6 +11082,10 @@ libs/tracy/libTracyClient.a:
 /usr/include/c++/15/bits/functexcept.h:
 
 /usr/include/glm/fwd.hpp:
+
+/usr/include/glm/ext/vector_relational.inl:
+
+/usr/include/c++/15/bits/out_ptr.h:
 
 /usr/include/c++/15/bits/ostream.tcc:
 
@@ -11116,7 +11113,9 @@ libs/tracy/libTracyClient.a:
 
 /usr/include/c++/15/bits/locale_facets_nonio.h:
 
-/usr/include/c++/15/cstdlib:
+/usr/include/vulkan/vulkan_raii.hpp:
+
+/usr/include/glm/ext/vector_uint4.hpp:
 
 /usr/include/bits/types/wint_t.h:
 
@@ -11146,75 +11145,39 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o
 
 /usr/include/c++/15/algorithm:
 
-/usr/include/c++/15/ext/type_traits.h:
-
 /usr/lib64/libdl.a:
 
 /usr/include/c++/15/bits/functional_hash.h:
 
-/usr/include/c++/15/cwchar:
+/usr/include/c++/15/bits/iterator_concepts.h:
+
+/usr/include/c++/15/bits/stringfwd.h:
+
+/usr/include/glm/ext/matrix_transform.inl:
+
+/usr/include/c++/15/iomanip:
+
+/usr/include/c++/15/bits/shared_ptr.h:
+
+/usr/include/bits/getopt_posix.h:
+
+/usr/include/c++/15/cstddef:
+
+/usr/include/errno.h:
 
 /usr/include/c++/15/bits/fs_dir.h:
 
-/usr/include/bits/mathcalls-helper-functions.h:
+libs/fastgltf/libfastgltf.so.0.9.0:
 
-/usr/include/SDL3/SDL_platform.h:
+/usr/include/vk_video/vulkan_video_codec_h265std.h:
 
-/usr/include/glm/detail/type_mat4x3.inl:
+/usr/include/SDL3/SDL_storage.h:
 
-/usr/include/c++/15/bits/hashtable.h:
+/usr/include/c++/15/bits/exception_ptr.h:
 
-/usr/include/c++/15/bits/memory_resource.h:
+/usr/include/bits/floatn-common.h:
 
-/usr/include/c++/15/bits/stl_function.h:
-
-/usr/include/bits/types/struct_itimerspec.h:
-
-/usr/include/c++/15/bits/stl_algo.h:
-
-/usr/include/bits/types/time_t.h:
-
-/usr/include/bits/types/__FILE.h:
-
-/usr/include/features.h:
-
-/usr/include/c++/15/bits/utility.h:
-
-/usr/include/glm/detail/func_packing.inl:
-
-/usr/include/bits/types/clockid_t.h:
-
-/usr/include/c++/15/typeinfo:
-
-/usr/include/glm/gtc/epsilon.inl:
-
-/usr/include/bits/types/error_t.h:
-
-/usr/include/c++/15/bits/ostream_insert.h:
-
-/usr/include/c++/15/bits/enable_special_members.h:
-
-/usr/include/glm/ext/vector_bool1.hpp:
-
-/usr/include/bits/wchar.h:
-
-/usr/include/c++/15/clocale:
-
-/usr/include/glm/detail/type_mat3x4.inl:
-
-/usr/include/c++/15/climits:
-
-/usr/include/c++/15/bits/vector.tcc:
-
-/usr/include/c++/15/bits/unicode.h:
-
-/usr/include/glm/detail/type_vec3.hpp:
-
-/usr/include/c++/15/bits/std_thread.h:
-
-CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o:
-
-/usr/include/bits/select.h:
+/usr/include/c++/15/bits/predefined_ops.h:
 
 /usr/include/c++/15/bits/exception_defines.h:
 
@@ -11226,23 +11189,211 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.
 
 /usr/include/c++/15/backward/auto_ptr.h:
 
-/usr/include/bits/stdint-uintn.h:
+/usr/include/c++/15/bits/exception.h:
 
-/usr/include/asm/errno.h:
+/usr/include/glm/detail/compute_common.hpp:
 
-/usr/include/bits/types/cookie_io_functions_t.h:
+/usr/include/strings.h:
 
-/usr/include/bits/pthreadtypes.h:
+/usr/include/c++/15/bits/stl_iterator_base_funcs.h:
+
+/usr/include/c++/15/bits/enable_special_members.h:
+
+/usr/include/glm/ext/vector_bool1.hpp:
+
+/usr/include/bits/wchar.h:
+
+/usr/include/c++/15/clocale:
+
+/usr/include/glm/detail/type_mat3x4.inl:
+
+/usr/include/c++/15/bits/codecvt.h:
+
+/usr/include/c++/15/bits/std_function.h:
+
+/usr/include/glm/ext/matrix_double3x3.hpp:
+
+/usr/include/c++/15/bits/cpp_type_traits.h:
+
+/usr/include/c++/15/ostream:
+
+/usr/include/c++/15/bits/basic_string.h:
+
+/usr/lib/gcc/x86_64-redhat-linux/15/libstdc++.so:
+
+/usr/include/glm/vec2.hpp:
+
+/usr/include/c++/15/bits/atomic_wait.h:
+
+/usr/include/c++/15/bits/atomic_lockfree_defines.h:
+
+/usr/include/c++/15/bits/atomic_base.h:
+
+/usr/include/c++/15/bits/allocator.h:
+
+/usr/include/asm-generic/posix_types.h:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Allocator.cpp:
+
+/usr/include/c++/15/bits/align.h:
+
+/usr/include/bits/libc-header-start.h:
+
+/usr/include/bits/getopt_core.h:
+
+/usr/include/glm/ext/matrix_double3x4_precision.hpp:
+
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o:
+
+/usr/include/SDL3/SDL_clipboard.h:
+
+/usr/include/c++/15/bits/locale_facets_nonio.tcc:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/external/dfdutils/KHR/khr_df.h:
+
+/usr/include/bits/types/mbstate_t.h:
+
+/usr/include/c++/15/bits/streambuf_iterator.h:
+
+/usr/include/bits/types.h:
+
+/usr/include/glm/detail/type_mat2x2.hpp:
+
+/usr/include/c++/15/cmath:
+
+/usr/include/semaphore.h:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/tweakme.h:
+
+/usr/include/glm/ext/vector_int3.hpp:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/circular_q.h:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/fastgltf/include/fastgltf/core.hpp:
+
+/usr/include/c++/15/bits/atomic_timed_wait.h:
+
+/usr/include/bits/floatn.h:
+
+/usr/include/glm/detail/type_mat3x2.hpp:
+
+/usr/include/bits/libm-simd-decl-stubs.h:
+
+/usr/include/bits/endianness.h:
+
+/usr/include/c++/15/stdfloat:
+
+/usr/include/SDL3/SDL_gamepad.h:
+
+/usr/include/bits/confname.h:
+
+/usr/include/c++/15/charconv:
+
+/usr/include/c++/15/bits/erase_if.h:
+
+/usr/include/c++/15/bits/std_mutex.h:
+
+/usr/include/bits/locale.h:
+
+/usr/include/bits/syscall.h:
+
+/usr/include/c++/15/cassert:
+
+/usr/include/c++/15/bits/streambuf.tcc:
+
+/usr/include/bits/types/clockid_t.h:
+
+/usr/include/bits/wctype-wchar.h:
+
+/usr/include/bits/stdint-intn.h:
+
+/usr/include/c++/15/typeinfo:
+
+/usr/include/c++/15/bits/ostream.h:
+
+/usr/include/c++/15/bits/stl_raw_storage_iter.h:
+
+/usr/include/c++/15/bits/ranges_util.h:
+
+/usr/include/c++/15/bits/basic_string.tcc:
+
+/usr/lib/gcc/x86_64-redhat-linux/15/include/stdbool.h:
+
+/usr/include/glm/ext/quaternion_trigonometric.inl:
+
+/usr/include/assert.h:
+
+/usr/include/glm/ext/vector_int3_sized.hpp:
+
+/usr/include/c++/15/fstream:
 
 /usr/include/glm/ext/vector_float1_precision.hpp:
 
-/usr/include/c++/15/system_error:
-
 /usr/include/c++/15/codecvt:
 
-/usr/include/bits/pthreadtypes-arch.h:
+/usr/include/c++/15/system_error:
 
-/usr/include/bits/pthread_stack_min-dynamic.h:
+/usr/include/asm/errno.h:
+
+/usr/include/bits/stdint-uintn.h:
+
+/usr/include/bits/long-double.h:
+
+/usr/include/asm/unistd_64.h:
+
+/usr/include/c++/15/bits/specfun.h:
+
+/usr/include/bits/types/__fpos_t.h:
+
+/usr/include/c++/15/bits/monostate.h:
+
+/usr/include/c++/15/bits/node_handle.h:
+
+/usr/include/glm/ext/vector_uint3.hpp:
+
+/usr/include/c++/15/bits/alloc_traits.h:
+
+libktx.so.5.0.0:
+
+/usr/include/SDL3/SDL_bits.h:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/log_msg_buffer.h:
+
+/usr/include/asm/posix_types.h:
+
+/usr/include/bits/time.h:
+
+/usr/include/c++/15/bits/charconv.h:
+
+/usr/include/bits/types/clock_t.h:
+
+CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
+
+/usr/include/c++/15/pstl/glue_algorithm_defs.h:
+
+/usr/include/glm/ext/matrix_double3x4.hpp:
+
+/usr/include/c++/15/bits/algorithmfwd.h:
+
+/usr/include/asm/bitsperlong.h:
+
+/usr/include/c++/15/bits/cxxabi_init_exception.h:
+
+/usr/include/c++/15/bits/shared_ptr_atomic.h:
+
+/usr/include/bits/types/struct_sched_param.h:
+
+/usr/include/c++/15/bits/locale_conv.h:
+
+/usr/include/bits/semaphore.h:
+
+/usr/include/bits/waitflags.h:
+
+/usr/include/bits/fp-fast.h:
+
+/usr/include/sched.h:
+
+/usr/include/wctype.h:
 
 /usr/include/bits/posix1_lim.h:
 
@@ -11254,37 +11405,41 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.
 
 /usr/include/wchar.h:
 
-/usr/include/bits/fp-fast.h:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetManager.cpp:
 
-/usr/include/sched.h:
+/usr/include/c++/15/array:
 
-/usr/include/wctype.h:
+/usr/include/bits/byteswap.h:
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Allocator.cpp:
+/usr/include/c++/15/bits/formatfwd.h:
 
-/usr/include/c++/15/bits/align.h:
+/usr/include/bits/mathcalls-narrow.h:
 
-/usr/include/bits/uio_lim.h:
+/usr/include/c++/15/bits/version.h:
+
+/usr/include/sys/cdefs.h:
+
+/usr/include/glm/ext/matrix_float4x2_precision.hpp:
+
+/usr/include/glm/ext/vector_double4.hpp:
 
 /usr/include/c++/15/bits/concept_check.h:
 
-/usr/include/glm/ext/matrix_double4x2.hpp:
+/usr/include/bits/uio_lim.h:
 
-/usr/include/c++/15/x86_64-redhat-linux/bits/ctype_base.h:
+/usr/include/sys/single_threaded.h:
 
-/usr/include/SDL3/SDL_rect.h:
+/usr/include/asm-generic/errno.h:
 
-/usr/include/glm/ext/matrix_float3x4_precision.hpp:
+/usr/include/c++/15/climits:
 
-/usr/include/bits/libc-header-start.h:
+/usr/include/c++/15/bits/vector.tcc:
 
-/usr/include/bits/long-double.h:
+/usr/include/c++/15/bits/unicode.h:
 
-/usr/include/c++/15/bits/iterator_concepts.h:
+/usr/lib/gcc/x86_64-redhat-linux/15/libgcc_s.so:
 
-/usr/include/asm-generic/posix_types.h:
-
-/usr/include/c++/15/bits/allocator.h:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/version.h:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/structTypes.hpp:
 
@@ -11294,15 +11449,41 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.
 
 /usr/include/bits/types/__sigset_t.h:
 
-/usr/include/bits/thread-shared-types.h:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/Renderer.cpp:
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetManager.cpp:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/fmt/bundled/format.h:
 
-/usr/include/bits/floatn.h:
+/usr/lib64/crti.o:
 
-/usr/include/sys/single_threaded.h:
+/usr/include/c++/15/bit:
 
-/usr/include/asm-generic/errno.h:
+/usr/include/bits/types/__fpos64_t.h:
+
+/usr/include/glm/ext/quaternion_transform.inl:
+
+/usr/include/bits/typesizes.h:
+
+/usr/include/bits/uintn-identity.h:
+
+/usr/include/c++/15/x86_64-redhat-linux/bits/c++locale.h:
+
+/usr/include/glm/ext/vector_double2_precision.hpp:
+
+/usr/include/c++/15/bits/uses_allocator.h:
+
+/usr/include/c++/15/bits/new_allocator.h:
+
+/usr/include/bits/cpu-set.h:
+
+/usr/include/c++/15/bits/hashtable_policy.h:
+
+/lib64/libmvec.so.1:
+
+/usr/include/c++/15/ext/string_conversions.h:
+
+/usr/include/vulkan/vulkan_hpp_macros.hpp:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetManager.hpp:
 
 /usr/include/SDL3/SDL_locale.h:
 
@@ -11316,43 +11497,15 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.
 
 /usr/include/asm-generic/errno-base.h:
 
-/usr/include/bits/posix2_lim.h:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/common.h:
 
-/usr/include/c++/15/memory_resource:
+/usr/include/inttypes.h:
 
-/usr/include/c++/15/bits/version.h:
+/usr/include/c++/15/stop_token:
 
-/usr/include/sys/cdefs.h:
+/usr/include/glm/gtc/constants.hpp:
 
-/usr/include/glm/ext/matrix_float4x2_precision.hpp:
-
-/usr/include/glm/ext/vector_double4.hpp:
-
-/usr/include/bits/stdint-least.h:
-
-/usr/include/c++/15/bits/this_thread_sleep.h:
-
-/usr/include/glm/ext/vector_bool4_precision.hpp:
-
-/usr/include/c++/15/bits/monostate.h:
-
-/usr/include/c++/15/bits/node_handle.h:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetPool.hpp:
-
-/usr/include/c++/15/bits/uses_allocator_args.h:
-
-/usr/include/c++/15/bits/chrono.h:
-
-/usr/include/c++/15/bits/codecvt.h:
-
-/usr/include/glm/ext/matrix_double3x3.hpp:
-
-/usr/include/c++/15/bits/std_function.h:
-
-/usr/include/c++/15/tr1/beta_function.tcc:
-
-/usr/include/glm/vec3.hpp:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/namespace.h:
 
 /usr/include/c++/15/bits/nested_exception.h:
 
@@ -11362,49 +11515,131 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.
 
 /usr/include/c++/15/bits/fstream.tcc:
 
+/usr/include/vulkan/vulkan.h:
+
+/usr/include/asm-generic/int-ll64.h:
+
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.cpp:
 
 /usr/include/vk_video/vulkan_video_codec_vp9std.h:
 
 /usr/include/bits/mathcalls-macros.h:
 
-/usr/include/vulkan/vulkan.h:
+/usr/include/glm/ext/matrix_double4x4.hpp:
 
-/usr/include/asm-generic/int-ll64.h:
+/usr/include/alloca.h:
 
-CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o:
+/usr/include/glm/ext/vector_bool4_precision.hpp:
 
-/usr/include/SDL3/SDL_clipboard.h:
+/usr/include/c++/15/bits/uses_allocator_args.h:
 
-/usr/include/c++/15/bits/locale_facets_nonio.tcc:
+/usr/include/c++/15/bits/chrono.h:
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/ktx/external/dfdutils/KHR/khr_df.h:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetPool.hpp:
 
-/usr/include/bits/types/mbstate_t.h:
+/usr/include/c++/15/bits/fs_ops.h:
 
-/usr/include/glm/ext/matrix_float2x3_precision.hpp:
+/usr/include/c++/15/map:
 
-/usr/include/c++/15/tr1/exp_integral.tcc:
+/usr/include/c++/15/bits/refwrap.h:
 
-/usr/include/c++/15/bits/streambuf_iterator.h:
+/usr/include/glm/ext/matrix_float4x3.hpp:
 
-/usr/include/bits/types.h:
+/usr/include/SDL3/SDL_events.h:
 
-/usr/include/glm/detail/type_mat2x2.hpp:
+/usr/include/c++/15/chrono:
 
-/usr/include/glm/ext/quaternion_trigonometric.inl:
+/usr/include/c++/15/unordered_map:
 
-/usr/include/assert.h:
+/usr/include/bits/mathcalls-helper-functions.h:
 
-/usr/include/glm/ext/vector_int3_sized.hpp:
+/usr/include/SDL3/SDL_platform.h:
 
-/usr/include/c++/15/fstream:
+/usr/include/glm/detail/type_mat4x3.inl:
 
-/usr/include/c++/15/cstddef:
+/usr/include/c++/15/bits/hashtable.h:
 
-/usr/include/errno.h:
+/usr/include/c++/15/bits/stl_function.h:
 
-/usr/include/bits/getopt_posix.h:
+/usr/include/c++/15/bits/memory_resource.h:
+
+/usr/include/bits/types/struct_itimerspec.h:
+
+/usr/include/c++/15/bits/stl_algo.h:
+
+/usr/include/bits/types/time_t.h:
+
+/usr/include/bits/posix2_lim.h:
+
+/usr/include/c++/15/memory_resource:
+
+/usr/include/bits/atomic_wide_counter.h:
+
+/usr/include/bits/posix_opt.h:
+
+/usr/include/c++/15/bits/invoke.h:
+
+/usr/include/glm/detail/type_mat2x4.inl:
+
+/usr/include/bits/pthread_stack_min-dynamic.h:
+
+/usr/include/bits/pthreadtypes-arch.h:
+
+/usr/include/bits/pthreadtypes.h:
+
+/usr/include/c++/15/filesystem:
+
+/usr/include/bits/struct_rwlock.h:
+
+/usr/include/bits/sched.h:
+
+/usr/include/bits/types/__FILE.h:
+
+/usr/include/features.h:
+
+/usr/include/bits/types/cookie_io_functions_t.h:
+
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o:
+
+/usr/include/bits/select.h:
+
+/usr/include/c++/15/cctype:
+
+/usr/include/c++/15/bits/char_traits.h:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/null_mutex.h:
+
+/usr/include/glm/mat4x4.hpp:
+
+/usr/include/bits/setjmp.h:
+
+/usr/include/c++/15/bits/utility.h:
+
+/usr/include/glm/detail/func_packing.inl:
+
+/usr/include/glm/gtc/epsilon.inl:
+
+/usr/include/bits/types/error_t.h:
+
+/usr/include/c++/15/bits/ostream_insert.h:
+
+/usr/include/SDL3/SDL_process.h:
+
+/usr/include/c++/15/bits/stl_iterator.h:
+
+/usr/include/bits/types/__mbstate_t.h:
+
+/usr/include/c++/15/bits/stream_iterator.h:
+
+/usr/lib64/libm.so:
+
+/usr/include/glm/ext/matrix_double2x2_precision.hpp:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/fmt/fmt.h:
+
+/usr/include/bits/struct_mutex.h:
+
+/usr/include/bits/thread-shared-types.h:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.cpp:
 
@@ -11416,106 +11651,6 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o:
 
 /usr/include/bits/time64.h:
 
-/usr/include/bits/byteswap.h:
-
-/usr/include/bits/setjmp.h:
-
-/usr/include/c++/15/cctype:
-
-/usr/include/c++/15/bits/char_traits.h:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/null_mutex.h:
-
-/usr/include/glm/mat4x4.hpp:
-
-/usr/include/c++/15/bits/stl_iterator_base_funcs.h:
-
-/usr/include/alloca.h:
-
-/usr/include/glm/ext/matrix_double4x4.hpp:
-
-/usr/include/bits/struct_mutex.h:
-
-/usr/include/c++/15/bits/uses_allocator.h:
-
-/usr/include/c++/15/filesystem:
-
-/usr/include/bits/sched.h:
-
-/usr/include/bits/struct_rwlock.h:
-
-/usr/include/c++/15/bits/new_allocator.h:
-
-/usr/include/bits/cpu-set.h:
-
-/usr/include/vulkan/vulkan_hpp_macros.hpp:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetManager.hpp:
-
-CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
-
-/usr/include/c++/15/pstl/glue_algorithm_defs.h:
-
-/usr/include/bits/types/clock_t.h:
-
-/usr/include/c++/15/bits/charconv.h:
-
-/usr/include/glm/ext/matrix_double3x4.hpp:
-
-/usr/include/glm/ext/quaternion_transform.inl:
-
-/usr/include/bits/typesizes.h:
-
-/usr/include/bits/uintn-identity.h:
-
-/usr/include/c++/15/x86_64-redhat-linux/bits/c++locale.h:
-
-/usr/include/glm/ext/vector_double2_precision.hpp:
-
-/usr/include/glm/detail/type_mat3x2.hpp:
-
-/usr/include/bits/libm-simd-decl-stubs.h:
-
-/usr/include/bits/endianness.h:
-
-/usr/include/c++/15/stdfloat:
-
-/usr/include/bits/locale.h:
-
-/usr/include/c++/15/cstdio:
-
-/usr/include/c++/15/backward/binders.h:
-
-/usr/include/c++/15/exception:
-
-/usr/include/c++/15/numbers:
-
-/usr/include/glm/exponential.hpp:
-
-/usr/include/glm/mat3x3.hpp:
-
-/usr/lib64/libm.so:
-
-/usr/include/glm/ext/matrix_double2x2_precision.hpp:
-
-/usr/include/bits/time.h:
-
-/usr/include/asm/posix_types.h:
-
-/usr/include/SDL3/SDL_process.h:
-
-/usr/include/c++/15/bits/stl_iterator.h:
-
-/usr/include/bits/types/__mbstate_t.h:
-
-/usr/include/c++/15/bits/stream_iterator.h:
-
-/usr/include/bits/atomic_wide_counter.h:
-
-/usr/include/c++/15/cassert:
-
-/usr/include/c++/15/bits/streambuf.tcc:
-
 /usr/include/bits/errno.h:
 
 /usr/include/bits/timex.h:
@@ -11526,21 +11661,9 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 
 /usr/include/bits/types/FILE.h:
 
-/usr/lib64/crti.o:
-
-/usr/include/c++/15/bit:
-
-/usr/include/bits/types/__fpos64_t.h:
-
 /usr/lib/gcc/x86_64-redhat-linux/15/include/limits.h:
 
 /usr/include/bits/types/__locale_t.h:
-
-/usr/include/c++/15/bits/specfun.h:
-
-/usr/include/bits/types/__fpos_t.h:
-
-/usr/include/asm/unistd_64.h:
 
 /usr/include/bits/mathcalls.h:
 
@@ -11554,21 +11677,7 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 
 /usr/include/bits/types/locale_t.h:
 
-/usr/include/c++/15/bits/fs_ops.h:
-
-/usr/include/c++/15/map:
-
-/usr/include/c++/15/bits/refwrap.h:
-
-/usr/include/glm/ext/matrix_float4x3.hpp:
-
 /usr/include/bits/types/sigset_t.h:
-
-/usr/include/c++/15/bits/locale_conv.h:
-
-/usr/include/bits/semaphore.h:
-
-/usr/include/bits/waitflags.h:
 
 /usr/include/c++/15/bits/localefwd.h:
 
@@ -11580,15 +11689,17 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 
 /usr/include/bits/types/struct_timespec.h:
 
-/usr/include/c++/15/string:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/registry.h:
 
-/usr/include/bits/timesize.h:
+/usr/include/c++/15/x86_64-redhat-linux/bits/cpu_defines.h:
 
-/usr/include/bits/stdint-intn.h:
+/usr/include/bits/unistd_ext.h:
 
-/usr/include/bits/wctype-wchar.h:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/SceneDataManager.hpp:
 
-/usr/include/c++/15/bits/cpp_type_traits.h:
+/usr/include/bits/waitstatus.h:
+
+/usr/include/c++/15/mutex:
 
 /usr/include/c++/15/bits/range_access.h:
 
@@ -11600,67 +11711,181 @@ CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o:
 
 /usr/include/bits/xopen_lim.h:
 
-/usr/include/c++/15/bits/ranges_util.h:
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o:
 
-/usr/include/c++/15/bits/basic_string.tcc:
+/usr/include/c++/15/atomic:
 
-/usr/lib/gcc/x86_64-redhat-linux/15/include/stdbool.h:
+/usr/include/c++/15/bits/stl_map.h:
 
-/usr/include/c++/15/bits/ostream.h:
+/usr/include/c++/15/ratio:
 
-/usr/include/c++/15/bits/stl_raw_storage_iter.h:
+/usr/include/c++/15/stdexcept:
 
-/usr/include/c++/15/array:
+/usr/include/SDL3/SDL_iostream.h:
 
-/lib64/libm.so.6:
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/logger.h:
 
-/usr/include/c++/15/pstl/pstl_config.h:
+/usr/include/c++/15/concepts:
 
-/usr/include/c++/15/bits/basic_ios.tcc:
+/usr/include/c++/15/condition_variable:
 
-/usr/lib/gcc/x86_64-redhat-linux/15/libstdc++.so:
+/usr/include/c++/15/ext/alloc_traits.h:
 
-/usr/include/glm/vec2.hpp:
+/usr/include/vk_video/vulkan_video_codec_h264std_decode.h:
 
-/usr/include/c++/15/format:
+/usr/include/glm/ext/vector_uint2.hpp:
 
-/usr/include/c++/15/streambuf:
+libs/tracy/libTracyClient.a:
 
-/usr/include/c++/15/ostream:
+/usr/include/c++/15/bits/stl_pair.h:
 
-/usr/include/c++/15/bits/basic_string.h:
+/usr/include/c++/15/cstdint:
 
-/usr/include/c++/15/bits/cxxabi_init_exception.h:
+/usr/include/c++/15/cstdio:
 
-/usr/include/glm/ext/vector_uint3.hpp:
+/usr/include/c++/15/cstdlib:
 
-/usr/include/c++/15/bits/alloc_traits.h:
+/usr/include/c++/15/cstring:
 
-libktx.so.5.0.0:
+/usr/include/glm/ext/quaternion_float_precision.hpp:
 
-/usr/include/SDL3/SDL_bits.h:
+/usr/include/glm/detail/type_vec4.inl:
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/log_msg_buffer.h:
+/usr/include/c++/15/ctime:
 
-/usr/include/c++/15/bits/stringfwd.h:
+/usr/include/c++/15/cwchar:
 
-/usr/include/c++/15/bits/algorithmfwd.h:
+/usr/include/SDL3/SDL_hints.h:
 
-/usr/include/asm/bitsperlong.h:
+/usr/include/c++/15/cwctype:
+
+/usr/include/c++/15/ext/aligned_buffer.h:
+
+/usr/include/c++/15/ext/concurrence.h:
+
+/usr/include/c++/15/bits/move_only_function.h:
+
+/usr/include/c++/15/ext/atomicity.h:
+
+/usr/include/c++/15/ext/numeric_traits.h:
+
+/usr/include/c++/15/ext/type_traits.h:
+
+/usr/include/c++/15/functional:
 
 /usr/include/c++/15/initializer_list:
 
 /usr/include/glm/detail/func_common.inl:
 
-/usr/include/bits/mathcalls-narrow.h:
+/usr/include/c++/15/bits/std_abs.h:
 
-/usr/include/c++/15/bits/formatfwd.h:
+/usr/include/c++/15/ios:
+
+/usr/include/glm/ext/quaternion_geometric.inl:
+
+/usr/include/c++/15/bits/chrono_io.h:
+
+/usr/include/c++/15/iosfwd:
+
+/usr/include/glm/ext/vector_bool3_precision.hpp:
+
+/usr/include/c++/15/istream:
+
+/usr/include/glm/ext/matrix_double4x2.hpp:
+
+/usr/include/c++/15/x86_64-redhat-linux/bits/ctype_base.h:
+
+/usr/include/SDL3/SDL_rect.h:
+
+/usr/include/glm/ext/matrix_float3x4_precision.hpp:
+
+/usr/include/c++/15/locale:
+
+/usr/include/c++/15/memory:
+
+/usr/include/vk_video/vulkan_video_codec_h264std.h:
+
+/usr/include/c++/15/new:
+
+/usr/include/linux/errno.h:
+
+/usr/include/c++/15/backward/binders.h:
+
+/usr/include/c++/15/exception:
+
+/usr/include/c++/15/numbers:
+
+/usr/include/glm/exponential.hpp:
+
+/usr/include/glm/mat3x3.hpp:
+
+/usr/include/c++/15/pstl/execution_defs.h:
+
+/lib64/libm.so.6:
+
+/usr/include/c++/15/bits/basic_ios.tcc:
+
+/usr/include/c++/15/pstl/pstl_config.h:
+
+/usr/include/c++/15/bits/stl_multimap.h:
+
+/usr/include/SDL3/SDL_stdinc.h:
+
+/usr/include/c++/15/semaphore:
+
+/usr/include/SDL3/SDL_time.h:
+
+/usr/include/c++/15/cerrno:
+
+/usr/include/glm/detail/_fixes.hpp:
+
+/usr/include/c++/15/span:
+
+/usr/include/glm/detail/type_mat2x2.inl:
+
+/usr/include/sys/syscall.h:
+
+/usr/include/c++/15/format:
+
+/usr/include/c++/15/streambuf:
+
+/usr/include/bits/timesize.h:
+
+/usr/include/c++/15/string:
+
+/usr/include/glm/trigonometric.hpp:
+
+/usr/include/c++/15/string_view:
+
+/usr/include/glm/ext/matrix_double2x3_precision.hpp:
+
+/usr/include/libintl.h:
+
+/usr/include/c++/15/thread:
+
+/usr/include/glm/ext/vector_int2.hpp:
+
+/usr/include/c++/15/tr1/bessel_function.tcc:
+
+/usr/include/c++/15/tr1/beta_function.tcc:
+
+/usr/include/glm/vec3.hpp:
+
+/usr/include/glm/ext/vector_bool3.hpp:
+
+/usr/include/glm/ext/matrix_float2x3_precision.hpp:
+
+/usr/include/c++/15/tr1/exp_integral.tcc:
 
 /usr/include/c++/15/tr1/legendre_function.tcc:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/application_layer/App.hpp:
 
 /usr/include/c++/15/tr1/modified_bessel_func.tcc:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/spdlog.h:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/fastgltf/include/fastgltf/tools.hpp:
 
 /usr/include/c++/15/tr1/poly_hermite.tcc:
 
@@ -11672,21 +11897,19 @@ libktx.so.5.0.0:
 
 /usr/include/c++/15/type_traits:
 
-/usr/include/c++/15/unordered_map:
-
-/usr/include/SDL3/SDL_events.h:
-
-/usr/include/c++/15/chrono:
-
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp:
 
 /usr/include/c++/15/utility:
 
 /usr/include/c++/15/vector:
 
-/usr/include/glm/ext/matrix_double4x4_precision.hpp:
+/usr/include/glm/ext/scalar_constants.inl:
 
-/usr/include/glm/ext/quaternion_common.inl:
+/usr/include/c++/15/pstl/glue_memory_defs.h:
+
+/usr/include/glm/ext/vector_uint3_sized.hpp:
+
+/usr/include/glm/ext/matrix_double4x4_precision.hpp:
 
 /usr/include/c++/15/stdlib.h:
 
@@ -11708,9 +11931,9 @@ libktx.so.5.0.0:
 
 /usr/include/stdint.h:
 
-/usr/include/glm/ext/vector_int4.hpp:
-
 /usr/include/c++/15/compare:
+
+/usr/include/glm/ext/vector_int4.hpp:
 
 /usr/include/glm/detail/type_quat.inl:
 
@@ -11721,16 +11944,6 @@ libktx.so.5.0.0:
 /usr/include/c++/15/bits/move.h:
 
 /usr/include/glm/common.hpp:
-
-/usr/include/SDL3/SDL_time.h:
-
-/usr/include/c++/15/span:
-
-/usr/include/c++/15/cerrno:
-
-/usr/include/glm/detail/_fixes.hpp:
-
-/usr/include/c++/15/memory:
 
 /usr/include/glm/detail/func_geometric.inl:
 
@@ -11746,6 +11959,8 @@ libktx.so.5.0.0:
 
 /usr/include/glm/detail/func_vector_relational.inl:
 
+/usr/include/linux/close_range.h:
+
 /usr/include/c++/15/limits:
 
 /usr/include/glm/detail/qualifier.hpp:
@@ -11757,8 +11972,6 @@ libktx.so.5.0.0:
 /usr/include/bits/types/struct_timeval.h:
 
 /usr/include/glm/detail/setup.hpp:
-
-/usr/include/glm/ext/matrix_clip_space.inl:
 
 /usr/include/c++/15/x86_64-redhat-linux/bits/c++allocator.h:
 
@@ -11779,12 +11992,6 @@ libs/meshoptimizer/libmeshoptimizer.a:
 /usr/include/linux/types.h:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/GltfImporter.hpp:
-
-/usr/include/c++/15/bits/invoke.h:
-
-/usr/include/glm/detail/type_mat2x4.inl:
-
-/usr/include/bits/posix_opt.h:
 
 /usr/include/c++/15/sstream:
 
@@ -11810,17 +12017,11 @@ libs/meshoptimizer/libmeshoptimizer.a:
 
 /usr/include/glm/detail/type_mat4x3.hpp:
 
-/usr/include/glm/detail/type_mat4x4.hpp:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.hpp:
-
-/usr/include/c++/15/bits/unique_lock.h:
-
 /usr/include/glm/detail/type_mat4x4.inl:
 
-/usr/include/c++/15/tr1/poly_laguerre.tcc:
-
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/fastgltf/include/fastgltf/types.hpp:
+
+/usr/include/c++/15/tr1/poly_laguerre.tcc:
 
 /usr/include/glm/detail/type_vec2.inl:
 
@@ -11831,12 +12032,6 @@ libs/meshoptimizer/libmeshoptimizer.a:
 /usr/include/c++/15/bits/allocated_ptr.h:
 
 /usr/include/locale.h:
-
-/usr/include/glm/ext/quaternion_float_precision.hpp:
-
-/usr/include/glm/detail/type_vec4.inl:
-
-/usr/include/c++/15/cstring:
 
 /usr/include/glm/ext/matrix_double2x3.hpp:
 
@@ -11868,17 +12063,17 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.o:
 
 /usr/include/glm/ext/matrix_double4x2_precision.hpp:
 
-CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o:
-
-/usr/include/glm/ext/matrix_double4x3_precision.hpp:
-
-/usr/include/c++/15/bits/ranges_uninitialized.h:
-
 /usr/include/glm/ext/matrix_float2x2.hpp:
 
 /usr/include/glm/ext/quaternion_geometric.hpp:
 
 /usr/include/glm/ext/matrix_float2x2_precision.hpp:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/fmt/bundled/base.h:
+
+/usr/include/c++/15/tr1/ell_integral.tcc:
+
+/usr/include/stdc-predef.h:
 
 /usr/include/glm/ext/matrix_float2x3.hpp:
 
@@ -11903,12 +12098,6 @@ CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o:
 /usr/include/glm/ext/matrix_float3x2.hpp:
 
 /usr/include/glm/ext/matrix_float3x3.hpp:
-
-/usr/include/c++/15/iomanip:
-
-/usr/include/c++/15/bits/shared_ptr.h:
-
-/usr/include/glm/ext/matrix_transform.inl:
 
 /usr/include/bits/types/struct___jmp_buf_tag.h:
 
@@ -11938,21 +12127,11 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o:
 
 /usr/include/glm/ext/vector_bool2_precision.hpp:
 
-/usr/include/c++/15/istream:
-
-/usr/include/glm/ext/vector_bool3_precision.hpp:
-
-/usr/include/glm/gtc/constants.hpp:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/namespace.h:
-
 /usr/include/glm/ext/vector_double2.hpp:
 
 /usr/include/glm/ext/vector_double3.hpp:
 
 /usr/include/glm/ext/vector_double3_precision.hpp:
-
-/usr/include/glm/ext/quaternion_common.hpp:
 
 /usr/include/glm/ext/vector_double4_precision.hpp:
 
@@ -11966,6 +12145,10 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o:
 
 /usr/include/glm/ext/vector_float3_precision.hpp:
 
+/usr/include/glm/ext/vector_uint2_sized.hpp:
+
+/usr/include/glm/ext/vector_float4.hpp:
+
 /usr/include/dlfcn.h:
 
 /usr/include/SDL3/SDL_render.h:
@@ -11976,33 +12159,11 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o:
 
 /usr/include/glm/ext/vector_float4_precision.hpp:
 
-/usr/include/glm/ext/vector_int2.hpp:
-
-/usr/include/libintl.h:
-
-/usr/include/c++/15/thread:
-
 /usr/include/glm/ext/vector_int2_sized.hpp:
-
-/usr/include/glm/ext/vector_int3.hpp:
-
-/usr/include/SDL3/SDL_iostream.h:
-
-/usr/include/c++/15/concepts:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/logger.h:
 
 /usr/include/c++/15/debug/assertions.h:
 
 /usr/include/glm/ext/vector_int4_sized.hpp:
-
-/usr/include/glm/ext/vector_float4.hpp:
-
-/usr/include/glm/ext/vector_uint2_sized.hpp:
-
-/usr/include/glm/ext/vector_relational.inl:
-
-/usr/include/c++/15/bits/out_ptr.h:
 
 /usr/include/glm/geometric.hpp:
 
@@ -12025,6 +12186,10 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o:
 /usr/include/glm/mat2x3.hpp:
 
 /usr/include/glm/mat3x4.hpp:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/log_msg.h:
+
+/usr/include/glm/mat4x2.hpp:
 
 /usr/include/glm/mat4x3.hpp:
 
@@ -12066,11 +12231,19 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o:
 
 /usr/include/pthread.h:
 
+/usr/include/c++/15/bits/stl_tree.h:
+
+/usr/include/string.h:
+
 /usr/include/sys/select.h:
+
+/usr/include/sys/time.h:
 
 /usr/include/c++/15/bits/fs_path.h:
 
 /usr/include/sys/types.h:
+
+/usr/include/syscall.h:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/LogicalDevice.cpp:
 
@@ -12079,6 +12252,14 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o:
 /usr/include/c++/15/tr1/hypergeometric.tcc:
 
 /usr/include/time.h:
+
+/usr/include/unistd.h:
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/backtracer.h:
+
+/usr/include/c++/15/version:
+
+/usr/lib/gcc/x86_64-redhat-linux/15/include/float.h:
 
 /usr/include/vk_video/vulkan_video_codec_vp9std_decode.h:
 
@@ -12096,111 +12277,7 @@ CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o:
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/fastgltf/include/fastgltf/util.hpp:
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/common.h:
-
-/usr/include/inttypes.h:
-
-/usr/include/c++/15/stop_token:
-
-/usr/include/c++/15/version:
-
-/usr/lib/gcc/x86_64-redhat-linux/15/include/float.h:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/backtracer.h:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/fastgltf/include/fastgltf/core.hpp:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/circular_q.h:
-
-/usr/include/glm/mat4x2.hpp:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/log_msg.h:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/details/registry.h:
-
-/usr/include/c++/15/tr1/ell_integral.tcc:
-
-/usr/include/stdc-predef.h:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/fmt/bundled/base.h:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/Renderer.cpp:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/fmt/bundled/format.h:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/fmt/fmt.h:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/fastgltf/include/fastgltf/tools.hpp:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/spdlog.h:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/tweakme.h:
-
-/usr/lib/gcc/x86_64-redhat-linux/15/libgcc_s.so:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/spdlog/include/spdlog/version.h:
-
-/usr/include/SDL3/SDL_gamepad.h:
-
-/usr/include/bits/confname.h:
-
-/usr/include/bits/syscall.h:
-
-/usr/include/c++/15/x86_64-redhat-linux/bits/cpu_defines.h:
-
-/usr/include/bits/unistd_ext.h:
-
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/SceneDataManager.hpp:
-
-/usr/include/bits/waitstatus.h:
-
-/usr/include/c++/15/mutex:
-
-/usr/include/c++/15/bits/atomic_base.h:
-
-/usr/include/c++/15/bits/atomic_lockfree_defines.h:
-
-/usr/include/c++/15/bits/atomic_timed_wait.h:
-
-/usr/include/c++/15/bits/atomic_wait.h:
-
-/usr/include/glm/ext/quaternion_geometric.inl:
-
-/usr/include/c++/15/iosfwd:
-
-/usr/include/c++/15/bits/chrono_io.h:
-
-/usr/include/c++/15/ext/concurrence.h:
-
-/usr/include/c++/15/ext/atomicity.h:
-
-/usr/include/c++/15/bits/move_only_function.h:
-
-/usr/include/bits/types/struct_sched_param.h:
-
-/usr/include/c++/15/bits/shared_ptr_atomic.h:
-
-/usr/include/c++/15/charconv:
-
-/usr/include/c++/15/bits/erase_if.h:
-
-/usr/include/c++/15/bits/std_mutex.h:
-
-/usr/include/c++/15/functional:
-
 /usr/include/c++/15/iterator:
-
-/usr/include/glm/ext/scalar_constants.inl:
-
-/usr/include/glm/ext/vector_uint3_sized.hpp:
-
-/usr/include/c++/15/pstl/glue_memory_defs.h:
-
-/usr/include/c++/15/bits/stl_multimap.h:
-
-/usr/include/SDL3/SDL_stdinc.h:
-
-/usr/include/c++/15/semaphore:
 
 /usr/include/c++/15/shared_mutex:
 
@@ -12213,15 +12290,3 @@ CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o:
 /usr/include/glm/detail/type_quat.hpp:
 
 /usr/include/glm/ext/matrix_clip_space.hpp:
-
-/usr/include/glm/ext/matrix_projection.hpp:
-
-/usr/include/vulkan/vulkan_handles.hpp:
-
-/usr/include/glm/ext/matrix_projection.inl:
-
-/usr/include/glm/ext/matrix_transform.hpp:
-
-/usr/include/SDL3/SDL_power.h:
-
-/usr/include/glm/ext/quaternion_double.hpp:

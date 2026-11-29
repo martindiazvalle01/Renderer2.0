@@ -171,7 +171,7 @@ void Renderer::PushConstants(vk::raii::CommandBuffer& cmd, uint32_t frameIndex,
                              vk::DeviceAddress materialAddress)
 {
     PushConstantsData pc{};
-    pc.modelMatrix     = glm::mat4(1.f);
+    pc.modelMatrix = glm::rotate(glm::mat4(1.f), glm::radians(90.f), glm::vec3(1, 0, 0));
     pc.vertexAddress   = vertexAddress;                      // el del mesh actual
     pc.sceneAddress    = sceneDataManager.getAdress(frameIndex);   // igual para todo el frame
     pc.materialAddress = materialAddress;                    // el del submesh actual

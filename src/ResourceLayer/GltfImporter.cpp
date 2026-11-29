@@ -2,6 +2,7 @@
 #include "GltfImporter.hpp"
 #include "fastgltf/types.hpp"
 #include <cstddef>
+#include <cstdio>
 #include <structTypes.hpp>
 #include <vector>
 #include <glm/gtc/type_ptr.hpp>
@@ -86,7 +87,9 @@ std::vector<Texture> GltfImporter::loadTextures(fastgltf::Asset& asset,const Fil
     std::vector<Texture> textures;
     for(auto& t : asset.textures){
         textures.push_back(loadTexture(t, asset,context));
+        
     }
+    
 
     return textures;
 }
@@ -108,7 +111,7 @@ Texture GltfImporter::loadTexture(
     }
 
     const fastgltf::Image& image = asset.images[*imageIndex];
-
+    
     // Intentar ruta
     if (auto path = getImagePath(image, context.dirPath)) {
         out.filePath = path->string();
@@ -227,6 +230,8 @@ bool GltfImporter::loadKtx2(Texture& out,
         }
         spdlog::info("Fallback blanco cargado OK");
     }
+    
+ 
 
     // Transcoding 
     if (ktxTexture2_NeedsTranscoding(out.ktxTex)) {

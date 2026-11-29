@@ -1,4 +1,5 @@
 #include "AssetManager.hpp"
+#include "spdlog/spdlog.h"
 #include <structTypes.hpp>
 #include <utility>
 #include <vector>
@@ -11,7 +12,9 @@ Handle<Model> AssetManager::loadModel(IntermediateStruct&& data){
     textures.reserve(data.textures.size());
 
     for (auto& texture : data.textures){
+        spdlog::info("slot vkFormat={}", texture.ktxTex->vkFormat);
         textures.push_back(GetOrCreateTexture(std::move(texture)));
+        
     }
 
     //Creacion de Materiales
@@ -41,26 +44,20 @@ Handle<Model> AssetManager::loadModel(IntermediateStruct&& data){
 }
 
 Handle<Texture> AssetManager::GetOrCreateTexture(Texture&& data){
-
-    // Si filePath está vacío (ej. textura embebida en GLB o fallback), evita colisionar en ""
-    if (!data.filePath.empty()) {
-        auto it = textureCache.find(data.filePath);
-        if (it != textureCache.end()) {
-            return it->second; // data se destruye limpio al salir y libera su ktxTex duplicado
-        }
+    // Sin ruta no hay forma de reconocerla: siempre se crea una nueva, sin tocar la caché
+    if (data.filePath.empty()) {
+        return texturePool.Create(std::move(data));
     }
-    //Creamos una clave unica
-    std::string key = data.filePath;
-    Handle<Texture> out = texturePool.Create(std::move(data)); // Mueve ktxTex y deja data.ktxTex = nullptr
-    
-    // Revisamos si ya existe 
-    auto it = textureCache.find(key);
 
-    if(it != textureCache.end()){
+    // Con ruta: si ya existe, reutilizamos
+    auto it = textureCache.find(data.filePath);
+    if (it != textureCache.end()) {
         return it->second;
     }
 
-    
+    // Si no existe, la creamos y la registramos
+    std::string key = data.filePath;   // copiar la clave ANTES del move
+    Handle<Texture> out = texturePool.Create(std::move(data));
     textureCache[key] = out;
     return out;
 }
