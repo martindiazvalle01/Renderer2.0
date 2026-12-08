@@ -7,7 +7,7 @@
 #include <cstdint>
 #include <vulkan/vulkan_raii.hpp>
 //No se que numero colocar como maximo de imagenes, asi que simplemente colocare un numero alto
-#define Max_Textures 4096
+#define Max_Textures 8182
 
 // Esta parte esta sacada de https://dev.to/gasim/implementing-bindless-design-in-vulkan-34no
 

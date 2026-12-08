@@ -3,11 +3,13 @@
 #include "fastgltf/types.hpp"
 #include <cstddef>
 #include <cstdio>
+
+
 #include <structTypes.hpp>
 #include <vector>
 #include <glm/gtc/type_ptr.hpp>
 #include <fastgltf/tools.hpp>
-
+#include <algorithm>
 
 
 std::vector<MaterialData>  GltfImporter::loadMaterials(fastgltf::Asset& asset){
@@ -27,24 +29,29 @@ MaterialData GltfImporter::loadMaterial(const fastgltf::Material& material) {
     // indices de texturas (Tienen el if a veces no vienen las texturas y dan error si asigno las variables a algo que no existe)
     if (material.pbrData.baseColorTexture.has_value()) {
         out.textureIdx = static_cast<int32_t>(material.pbrData.baseColorTexture->textureIndex);
+        if (material.pbrData.baseColorTexture->texCoordIndex == 1) out.texCoordMask |= (1u << 0);
     }
 
     if (material.normalTexture.has_value()) {
         out.normalIdx   = static_cast<int32_t>(material.normalTexture->textureIndex);
         out.normalScale = material.normalTexture->scale;
+        if (material.normalTexture->texCoordIndex == 1) out.texCoordMask |= (1u << 1);
     }
 
     if (material.pbrData.metallicRoughnessTexture.has_value()) {
         out.metallicRoughnessIdx = static_cast<int32_t>(material.pbrData.metallicRoughnessTexture->textureIndex);
+        if (material.pbrData.metallicRoughnessTexture->texCoordIndex == 1) out.texCoordMask |= (1u << 2);
     }
 
     if (material.emissiveTexture.has_value()) {
         out.emissiveIdx = static_cast<int32_t>(material.emissiveTexture->textureIndex);
+        if (material.emissiveTexture->texCoordIndex == 1) out.texCoordMask |= (1u << 3);
     }
 
     if (material.occlusionTexture.has_value()) {
         out.occlusionIdx      = static_cast<int32_t>(material.occlusionTexture->textureIndex);
         out.occlusionStrength = material.occlusionTexture->strength;
+        if (material.occlusionTexture->texCoordIndex == 1) out.texCoordMask |= (1u << 4);
     }
 
     //Factores PBR
@@ -101,12 +108,15 @@ Texture GltfImporter::loadTexture(
     const FileContext& context)
 {
     Texture out;
-
-    // 1. Obtener el índice de la imagen
+    //Cargamos el indice de la imagen
     std::optional<std::size_t> imageIndex = texture.imageIndex;
-
     if (!imageIndex) {
-        // No hay imagen 
+        imageIndex = texture.basisuImageIndex;   // textura que viene por KHR_texture_basisu
+    }
+    // Si no funciona usamos el fallback
+    if (!imageIndex) {
+        spdlog::warn("Textura sin imagen, usando fallback blanco");
+        loadKtx2(out, "assets/textures/common/builtin_white.ktx2");
         return out;
     }
 
@@ -194,7 +204,7 @@ bool GltfImporter::loadKtx2(Texture& out,
 
     out.ktxTex = nullptr;
     KTX_error_code result = KTX_INVALID_VALUE;
-
+    printf("cwd: %s\n", filePath.c_str());
     if (!filePath.empty()) {
         // Caso 1: archivo externo 
         result = ktxTexture2_CreateFromNamedFile(
@@ -216,7 +226,7 @@ bool GltfImporter::loadKtx2(Texture& out,
     }
 
     if (result != KTX_SUCCESS) {
-        spdlog::warn("No se pudo cargar textura, usando fallback blanco"),ktxErrorString(result);
+        spdlog::warn("No se pudo cargar textura, usando fallback blanco",ktxErrorString(result));
         result = ktxTexture2_CreateFromNamedFile(
             "assets/textures/common/builtin_white.ktx2",
             KTX_TEXTURE_CREATE_LOAD_IMAGE_DATA_BIT,
@@ -255,6 +265,7 @@ std::vector<Mesh> GltfImporter::loadMeshes(fastgltf::Asset& asset){
     for(auto& m : asset.meshes){
         meshes.emplace_back(loadMesh(m,asset));
     }
+
     return meshes;
 }
 
@@ -279,33 +290,93 @@ Mesh GltfImporter::loadMesh(const fastgltf::Mesh& mesh,fastgltf::Asset& asset){
         std::size_t baseVertexOffset = out.vertices.size();
         out.vertices.resize(baseVertexOffset + vertexCount);
 
-        loadAttribute<glm::vec3>(asset, prim, "POSITION",   out.vertices, &Vertex::position, baseVertexOffset);
-        loadAttribute<glm::vec3>(asset, prim, "NORMAL",     out.vertices, &Vertex::normal,   baseVertexOffset);
-        loadAttribute<glm::vec2>(asset, prim, "TEXCOORD_0", out.vertices, &Vertex::uv0,       baseVertexOffset);
-        loadAttribute<glm::vec4>(asset, prim, "TANGENT", out.vertices,&Vertex::tangent,   baseVertexOffset);
+        // POSITION (leer vec3, guardar en vec4)
+if (auto it = prim.findAttribute("POSITION"); it != prim.attributes.end()) {
+    const auto& accessor = asset.accessors[it->accessorIndex];
+    std::size_t idx = baseVertexOffset;
+    fastgltf::iterateAccessor<glm::vec3>(asset, accessor, [&](const glm::vec3& val) {
+        out.vertices[idx++].position = glm::vec4(val, 1.0f); // w = 1.0
+    });
+}
 
-        // Cargar Índices
-        if (prim.indicesAccessor.has_value()) {
-            const auto& indexAccessor = asset.accessors[prim.indicesAccessor.value()];
-            submesh.indexCount = static_cast<uint32_t>(indexAccessor.count);
+// NORMAL (leer vec3, guardar en vec4)
+if (auto it = prim.findAttribute("NORMAL"); it != prim.attributes.end()) {
+    const auto& accessor = asset.accessors[it->accessorIndex];
+    std::size_t idx = baseVertexOffset;
+    fastgltf::iterateAccessor<glm::vec3>(asset, accessor, [&](const glm::vec3& val) {
+        out.vertices[idx++].normal = glm::vec4(val, 0.0f); // w = 0.0
+    });
+}
 
-            std::size_t baseIndexOffset = out.indices.size();
-            out.indices.resize(baseIndexOffset + submesh.indexCount);
+// TEXCOORD_0 (leer vec2, guardar en la parte xy de uv0_uv1)
+if (auto it = prim.findAttribute("TEXCOORD_0"); it != prim.attributes.end()) {
+    const auto& accessor = asset.accessors[it->accessorIndex];
+    std::size_t idx = baseVertexOffset;
+    fastgltf::iterateAccessor<glm::vec2>(asset, accessor, [&](const glm::vec2& val) {
+        out.vertices[idx].uv0_uv1.x = val.x;
+        out.vertices[idx].uv0_uv1.y = val.y;
+        idx++;
+    });
+}
+if (auto it = prim.findAttribute("TEXCOORD_1"); it != prim.attributes.end()) {
+    const auto& accessor = asset.accessors[it->accessorIndex];
+    std::size_t idx = baseVertexOffset;
+    fastgltf::iterateAccessor<glm::vec2>(asset, accessor, [&](const glm::vec2& val) {
+        out.vertices[idx].uv0_uv1.z = val.x;
+        out.vertices[idx].uv0_uv1.w = val.y;
+        idx++;
+    });
+}
 
-            // Llamada a loadIndices escribiendo directo en el std::vector
-            loadIndices(asset, prim, out.indices.data() + baseIndexOffset);
-        } else {
-            // Fallback para dibujado no indexado
-            submesh.indexCount = vertexCount;
-            for (uint32_t i = 0; i < vertexCount; ++i) {
-                out.indices.push_back(i);
-            }
-        }
+// TANGENT (este sí es vec4 en glTF, va directo)
+if (auto it = prim.findAttribute("TANGENT"); it != prim.attributes.end()) {
+    const auto& accessor = asset.accessors[it->accessorIndex];
+    std::size_t idx = baseVertexOffset;
+    fastgltf::iterateAccessor<glm::vec4>(asset, accessor, [&](const glm::vec4& val) {
+        out.vertices[idx++].tangent = val;
+    });
+}
 
+        // Cargar Índices MANUALMENTE (sin copyFromAccessor)
+if (prim.indicesAccessor.has_value()) {
+    const auto& indexAccessor = asset.accessors[prim.indicesAccessor.value()];
+    submesh.indexCount = static_cast<uint32_t>(indexAccessor.count);
+
+    std::size_t baseIndexOffset = out.indices.size();
+    out.indices.resize(baseIndexOffset + submesh.indexCount);
+
+    // Iterar con el tipo correcto (fastgltf convierte automáticamente a uint32_t)
+    std::size_t idx = 0;
+    fastgltf::iterateAccessor<uint32_t>(asset, indexAccessor, [&](uint32_t index) {
+        out.indices[baseIndexOffset + idx++] = index;
+    });
+} else {
+    submesh.indexCount = vertexCount;
+    for (uint32_t i = 0; i < vertexCount; ++i) {
+        out.indices.push_back(i);
+    }
+}
         out.submeshes.push_back(submesh);
     }
 
-    computeTangentsIfMissing(out);
+   
+    for (const Submesh& sub : out.submeshes) {
+        for (uint32_t i = sub.firstIndex; i < sub.firstIndex + sub.indexCount; ++i) {
+            out.indices[i] += static_cast<uint32_t>(sub.baseVertex);
+        }
+    }
+    // DEBUG: Verificar integridad
+// Después del for que hace los índices globales
+if (!out.submeshes.empty()) {
+    const auto& sub = out.submeshes[0];
+    spdlog::info("Mesh debug - first submesh:");
+    spdlog::info("  baseVertex = {}", sub.baseVertex);
+    spdlog::info("  firstIndex = {}, indexCount = {}", sub.firstIndex, sub.indexCount);
+    
+    for (uint32_t i = 0; i < std::min(8u, sub.indexCount); ++i) {
+        spdlog::info("  index[{}] = {}", sub.firstIndex + i, out.indices[sub.firstIndex + i]);
+    }
+}
     return out;
 }
 
@@ -335,9 +406,9 @@ void GltfImporter::computeTangentsIfMissing(Mesh& mesh) {
 
         for (uint32_t i = sub.firstIndex; i + 2 < indexEnd; i += 3) {
             // Índices locales del primitivo → índices globales en mesh.vertices
-            const uint32_t i0 = static_cast<uint32_t>(sub.baseVertex) + mesh.indices[i];
-            const uint32_t i1 = static_cast<uint32_t>(sub.baseVertex) + mesh.indices[i + 1];
-            const uint32_t i2 = static_cast<uint32_t>(sub.baseVertex) + mesh.indices[i + 2];
+            const uint32_t i0 = mesh.indices[i];
+            const uint32_t i1 = mesh.indices[i + 1];
+            const uint32_t i2 = mesh.indices[i + 2];
 
             if (i0 >= mesh.vertices.size() || i1 >= mesh.vertices.size() || i2 >= mesh.vertices.size())
                 continue;
@@ -346,9 +417,9 @@ void GltfImporter::computeTangentsIfMissing(Mesh& mesh) {
             const glm::vec3& p1 = mesh.vertices[i1].position;
             const glm::vec3& p2 = mesh.vertices[i2].position;
 
-            const glm::vec2& uv0 = mesh.vertices[i0].uv0;
-            const glm::vec2& uv1 = mesh.vertices[i1].uv0;
-            const glm::vec2& uv2 = mesh.vertices[i2].uv0;
+            const glm::vec2& uv0 = mesh.vertices[i0].uv0_uv1;
+            const glm::vec2& uv1 = mesh.vertices[i1].uv0_uv1;
+            const glm::vec2& uv2 = mesh.vertices[i2].uv0_uv1;
 
             const glm::vec3 edge1 = p1 - p0;
             const glm::vec3 edge2 = p2 - p0;
@@ -386,5 +457,83 @@ void GltfImporter::computeTangentsIfMissing(Mesh& mesh) {
         const float w = (glm::dot(glm::cross(n, t), tan2[i]) < 0.0f) ? -1.0f : 1.0f;
 
         mesh.vertices[i].tangent = glm::vec4(tangent, w);
+    }
+}
+
+// Codigo robado de https://fastgltf.readthedocs.io/latest/guides.html
+std::vector<NodeInstance> GltfImporter::loadInstances(fastgltf::Asset& asset) {
+    std::vector<NodeInstance> instances;
+    const std::size_t sceneIndex = asset.defaultScene.value_or(0);
+
+    fastgltf::iterateSceneNodes(asset, sceneIndex, fastgltf::math::fmat4x4(1.0f),
+        [&](fastgltf::Node& node, fastgltf::math::fmat4x4 matrix) {
+            if (node.meshIndex.has_value()) {
+                instances.push_back({
+                    static_cast<uint32_t>(*node.meshIndex),
+                    glm::make_mat4(matrix.data())   // ambas son column-major
+                });
+            }
+        });
+    
+
+    return instances;
+}
+
+
+
+void GltfImporter::assignDefaultTextures(IntermediateStruct& out) {
+    // Helper: carga una textura default y devuelve su índice (-1 si falló)
+    auto loadDefault = [&](const char* path) -> int32_t {
+        Texture tex{};
+        if (!loadKtx2(tex, path)) {
+            spdlog::error("No se pudo cargar textura default '{}'", path);
+            return -1;
+        }
+        out.textures.push_back(std::move(tex));
+        return static_cast<int32_t>(out.textures.size() - 1);
+    };
+
+    // --- Normal map default: azul (128,128,255) ---
+    bool needsNormal = std::any_of(out.materials.begin(), out.materials.end(),
+        [](const MaterialData& m) { return m.normalIdx == -1; });
+
+    if (needsNormal) {
+        const int32_t normalDefault = loadDefault("assets/textures/common/builtin_normal.ktx2");
+        if (normalDefault != -1) {
+            for (MaterialData& m : out.materials) {
+                if (m.normalIdx == -1) m.normalIdx = normalDefault;
+            }
+        }
+    }
+    // --- MR default: (255,255,0) = metallic 0, roughness 1 ---
+    bool needsMR = std::any_of(out.materials.begin(), out.materials.end(),
+            [](const MaterialData& m) { return m.metallicRoughnessIdx == -1; });
+
+    if (needsMR) {
+        const int32_t mrDefault = loadDefault("assets/textures/common/builtin_metallicroughness.ktx2");
+        if (mrDefault != -1) {
+            for (MaterialData& m : out.materials) {
+                if (m.metallicRoughnessIdx == -1) m.metallicRoughnessIdx = mrDefault;
+            }
+        }
+    }
+
+    // --- Textura blanca: base color, emissive, occlusion ---
+    bool needsWhite = std::any_of(out.materials.begin(), out.materials.end(),
+        [](const MaterialData& m) {
+            return m.textureIdx == -1 ||
+                   m.emissiveIdx == -1 ||
+                   m.occlusionIdx == -1;
+        });
+
+    if (needsWhite) {
+        const int32_t whiteDefault = loadDefault("assets/textures/common/builtin_white.ktx2");
+        if (whiteDefault != -1) {
+            for (MaterialData& m : out.materials) {
+                if (m.textureIdx == -1)   m.textureIdx = whiteDefault;
+                if (m.emissiveIdx == -1)  m.emissiveIdx = whiteDefault;
+                if (m.occlusionIdx == -1) m.occlusionIdx = whiteDefault;
+            }
+        }
     }
 }

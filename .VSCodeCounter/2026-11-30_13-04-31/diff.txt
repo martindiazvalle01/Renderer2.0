@@ -1,0 +1,54 @@
+Date : 2026-11-30 13:04:31
+Directory : /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src
+Total : 25 files,  422 codes, 19 comments, 140 blanks, all 581 lines
+
+Languages
++----------+------------+------------+------------+------------+------------+
+| language | files      | code       | comment    | blank      | total      |
++----------+------------+------------+------------+------------+------------+
+| C++      |         25 |        422 |         19 |        140 |        581 |
++----------+------------+------------+------------+------------+------------+
+
+Directories
++-----------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                            | files      | code       | comment    | blank      | total      |
++-----------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                               |         25 |        422 |         19 |        140 |        581 |
+| ResourceLayer                                                                                                   |          4 |         10 |          0 |         10 |         20 |
+| application_layer                                                                                               |          2 |          8 |          0 |         10 |         18 |
+| rendering_layers                                                                                                |         19 |        404 |         19 |        120 |        543 |
+| rendering_layers (Files)                                                                                        |          8 |       -230 |        -29 |        -86 |       -345 |
+| rendering_layers/GpuAssets                                                                                      |         11 |        634 |         48 |        206 |        888 |
++-----------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-----------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| filename                                                                                                        | language | code       | comment    | blank      | total      |
++-----------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetManager.cpp                      | C++      |         -2 |         -1 |         -1 |         -4 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/GltfImporter.cpp                      | C++      |          3 |          0 |          7 |         10 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/ResourceManager.hpp                   | C++      |          0 |          0 |          1 |          1 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/structTypes.hpp                       | C++      |          9 |          1 |          3 |         13 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/application_layer/App.cpp                           | C++      |          7 |          0 |         10 |         17 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/application_layer/App.hpp                           | C++      |          1 |          0 |          0 |          1 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/AssetTextureManager.cpp            | C++      |        -45 |          0 |        -21 |        -66 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/AssetTextureManager.hpp            | C++      |        -32 |          0 |         -7 |        -39 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/DescriptorManager.cpp              | C++      |        -51 |         -7 |        -19 |        -77 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/DescriptorManager.hpp              | C++      |        -21 |        -10 |        -11 |        -42 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp | C++      |         71 |          4 |         21 |         96 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.hpp | C++      |         55 |          0 |         13 |         68 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.cpp     | C++      |         66 |         10 |         28 |        104 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.hpp     | C++      |         47 |          2 |          9 |         58 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.cpp  | C++      |        174 |         11 |         53 |        238 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.hpp  | C++      |         56 |          2 |         11 |         69 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.cpp    | C++      |         54 |          6 |         21 |         81 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.hpp    | C++      |         23 |         10 |         12 |         45 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.cpp      | C++      |          8 |          0 |          4 |         12 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.hpp      | C++      |         43 |          0 |         19 |         62 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuBuffer.hpp            | C++      |         37 |          3 |         15 |         55 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/MeshBufferManager.cpp              | C++      |        -80 |        -11 |        -27 |       -118 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/MeshBufferManager.hpp              | C++      |        -36 |         -1 |         -9 |        -46 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/Renderer.cpp                       | C++      |         23 |          0 |          5 |         28 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/Renderer.hpp                       | C++      |         12 |          0 |          3 |         15 |
+| Total                                                                                                           |          |        422 |         19 |        140 |        581 |
++-----------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+

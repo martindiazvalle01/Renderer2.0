@@ -3,8 +3,10 @@
 #include "AssetMeshManager.hpp"
 #include "AssetTextureManager.hpp"
 #include "QueueSubmitter.hpp"
+#include <AssetNodeManager.hpp>
 #include <QueueSubmitter.hpp>
 #include <cstdint>
+#include "AssetNodeManager.hpp"
 
 class GpuAssetManager{
     public:
@@ -37,6 +39,13 @@ class GpuAssetManager{
         void UnloadMaterial(uint32_t index){
             materialManager.unloadMaterial(index);
         }
+        void UploadNode(const NodeInstance& node){
+            nodeManager.uploadNode(node);
+        }
+
+        void UnloadNode(uint32_t index){
+            nodeManager.unloadNode(index);
+        }
 
         AssetMaterialManager&       GetMaterialManager()       { return materialManager; }
         const AssetMaterialManager& GetMaterialManager() const { return materialManager; }
@@ -46,6 +55,9 @@ class GpuAssetManager{
 
         AssetTexutureManager&       GetTextureManager()        { return textureManager; }
         const AssetTexutureManager& GetTextureManager()  const { return textureManager; }
+
+        AssetNodeManager&           GetNodeManager()           { return nodeManager; }
+        const AssetNodeManager&     GetNodeManager()     const { return nodeManager; }
 
         QueueSubmitter&             GetQueueSubmitter()        { return queueSubmitter; }
         const QueueSubmitter&       GetQueueSubmitter()  const { return queueSubmitter; }
@@ -57,6 +69,8 @@ class GpuAssetManager{
         AssetMaterialManager materialManager;
         AssetMeshManager     meshManager;
         AssetTexutureManager textureManager;
+        AssetNodeManager     nodeManager;
         QueueSubmitter       queueSubmitter;
+
 
 };

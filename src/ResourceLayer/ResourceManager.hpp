@@ -2,13 +2,14 @@
 #include "AssetManager.hpp"
 #include <AssetPool.hpp>
 #include <cstdio>
+#include <filesystem>
 #include <unordered_map>
 #include "structTypes.hpp"
 #include "GltfImporter.hpp"
 
 class ResourceManager{
     public:
-        void load(const FileContext& context){
+        void loadModel(const FileContext& context){
             printf("cwd: %s\n", std::filesystem::current_path().c_str());
             printf("existe: %d\n", std::filesystem::exists(context.filePath));
             AssetFormat formato = formatFromExtension(context.filePath);
@@ -28,17 +29,20 @@ class ResourceManager{
         }
 
         
-
-        void unload(const FileContext& context){
+        void unloadModel(const FileContext& context){
             Handle<Model> model = models[context.filePath];
             manager.unloadModel(model);
         }
+
 
         Model& getModel(const FileContext& context){
             Handle<Model> model = models[context.filePath];
             return *manager.GetModelPool().Get(model);
         }
         
+
+        void loadEnvironmentMap(std::filesystem::path filePath);
+
 
         AssetManager&       GetAssetManager()       { return manager; }
         const AssetManager& GetAssetManager() const { return manager; }

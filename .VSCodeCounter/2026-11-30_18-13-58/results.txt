@@ -1,0 +1,90 @@
+Date : 2026-11-30 18:13:58
+Directory : /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src
+Total : 54 files,  3231 codes, 351 comments, 1038 blanks, all 4620 lines
+
+Languages
++----------+------------+------------+------------+------------+------------+
+| language | files      | code       | comment    | blank      | total      |
++----------+------------+------------+------------+------------+------------+
+| C++      |         54 |      3,231 |        351 |      1,038 |      4,620 |
++----------+------------+------------+------------+------------+------------+
+
+Directories
++--------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                               | files      | code       | comment    | blank      | total      |
++--------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                                  |         54 |      3,231 |        351 |      1,038 |      4,620 |
+| . (Files)                                                                                                          |          1 |         24 |          0 |          6 |         30 |
+| ResourceLayer                                                                                                      |          7 |        656 |         66 |        210 |        932 |
+| Tests                                                                                                              |          1 |         97 |         16 |         28 |        141 |
+| application_layer                                                                                                  |          2 |         91 |          1 |         41 |        133 |
+| core_layers                                                                                                        |         13 |        412 |         26 |        105 |        543 |
+| core_layers/Single_GPU_Core                                                                                        |         13 |        412 |         26 |        105 |        543 |
+| rendering_layers                                                                                                   |         28 |      1,853 |        235 |        615 |      2,703 |
+| rendering_layers (Files)                                                                                           |         13 |        884 |        137 |        309 |      1,330 |
+| rendering_layers/FrameManagement                                                                                   |          2 |        164 |         38 |         56 |        258 |
+| rendering_layers/GpuAssets                                                                                         |         11 |        634 |         48 |        206 |        888 |
+| rendering_layers/swapchain                                                                                         |          2 |        171 |         12 |         44 |        227 |
+| scene_management_layer                                                                                             |          2 |         98 |          7 |         33 |        138 |
++--------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++--------------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| filename                                                                                                           | language | code       | comment    | blank      | total      |
++--------------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetManager.cpp                         | C++      |         74 |          7 |         25 |        106 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetManager.hpp                         | C++      |         28 |          0 |          9 |         37 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/AssetPool.hpp                            | C++      |         56 |         10 |         16 |         82 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/GltfImporter.cpp                         | C++      |        267 |         32 |         91 |        390 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/GltfImporter.hpp                         | C++      |         71 |          5 |         20 |         96 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/ResourceManager.hpp                      | C++      |         41 |          0 |         16 |         57 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/ResourceLayer/structTypes.hpp                          | C++      |        119 |         12 |         33 |        164 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/Tests/Cube.hpp                                         | C++      |         97 |         16 |         28 |        141 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/application_layer/App.cpp                              | C++      |         69 |          1 |         33 |        103 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/application_layer/App.hpp                              | C++      |         22 |          0 |          8 |         30 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Allocator.cpp              | C++      |         20 |          2 |          8 |         30 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Allocator.hpp              | C++      |         14 |          0 |          4 |         18 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/DebugMessenger.cpp         | C++      |         26 |          0 |          3 |         29 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/DebugMessenger.hpp         | C++      |         15 |          0 |          4 |         19 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Instance.cpp               | C++      |         53 |          5 |         14 |         72 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Instance.hpp               | C++      |         11 |          0 |          3 |         14 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/LogicalDevice.cpp          | C++      |         80 |         12 |         25 |        117 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/LogicalDevice.hpp          | C++      |         19 |          0 |          6 |         25 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.cpp | C++      |         75 |          6 |         19 |        100 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.hpp | C++      |         11 |          0 |          2 |         13 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/RenderDevice.hpp           | C++      |         57 |          0 |          6 |         63 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Surface.cpp                | C++      |         18 |          1 |          4 |         23 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Surface.hpp                | C++      |         13 |          0 |          7 |         20 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/main.cpp                                               | C++      |         24 |          0 |          6 |         30 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.cpp      | C++      |        127 |         27 |         40 |        194 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.hpp      | C++      |         37 |         11 |         16 |         64 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp    | C++      |         71 |          4 |         21 |         96 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.hpp    | C++      |         55 |          0 |         13 |         68 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.cpp        | C++      |         66 |         10 |         28 |        104 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.hpp        | C++      |         47 |          2 |          9 |         58 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.cpp     | C++      |        174 |         11 |         53 |        238 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.hpp     | C++      |         56 |          2 |         11 |         69 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.cpp       | C++      |         54 |          6 |         21 |         81 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.hpp       | C++      |         23 |         10 |         12 |         45 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.cpp         | C++      |          8 |          0 |          4 |         12 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.hpp         | C++      |         43 |          0 |         19 |         62 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuBuffer.hpp               | C++      |         37 |          3 |         15 |         55 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuImage.hpp                          | C++      |         60 |         10 |         14 |         84 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/PipelineBuilder.cpp                   | C++      |        110 |         13 |         49 |        172 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/PipelineBuilder.hpp                   | C++      |         44 |         10 |         15 |         69 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/QueueSubmitter.hpp                    | C++      |         40 |          1 |          9 |         50 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/RenderGraph.cpp                       | C++      |        234 |         69 |         73 |        376 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/RenderGraph.hpp                       | C++      |         70 |         16 |         28 |        114 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/Renderer.cpp                          | C++      |        162 |         10 |         76 |        248 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/Renderer.hpp                          | C++      |         63 |          1 |         16 |         80 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/RendererConfig.hpp                    | C++      |          7 |          4 |          1 |         12 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/SceneDataManager.cpp                  | C++      |         19 |          1 |          8 |         28 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/SceneDataManager.hpp                  | C++      |         41 |          1 |         11 |         53 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/ShaderLoader.cpp                      | C++      |         27 |          1 |          7 |         35 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/ShaderLoader.hpp                      | C++      |          7 |          0 |          2 |          9 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/swapchain/Swapchain.cpp               | C++      |        126 |          9 |         26 |        161 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/swapchain/Swapchain.hpp               | C++      |         45 |          3 |         18 |         66 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/scene_management_layer/Camera.cpp                      | C++      |         55 |          1 |         15 |         71 |
+| /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/scene_management_layer/Camera.hpp                      | C++      |         43 |          6 |         18 |         67 |
+| Total                                                                                                              |          |      3,231 |        351 |      1,038 |      4,620 |
++--------------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+

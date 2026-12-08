@@ -114,10 +114,24 @@ CMakeFiles/VulkanEngine.dir/src/application_layer/App.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VulkanEngine.dir/src/application_layer/App.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/application_layer/App.cpp -o CMakeFiles/VulkanEngine.dir/src/application_layer/App.cpp.s
 
+CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
+CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/application_layer/ImGui.cpp
+CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/application_layer/ImGui.cpp
+
+CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/application_layer/ImGui.cpp > CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.i
+
+CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/application_layer/ImGui.cpp -o CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.s
+
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Allocator.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Allocator.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Allocator.cpp
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Allocator.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Allocator.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Allocator.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Allocator.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Allocator.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Allocator.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Allocator.cpp
 
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Allocator.cpp.i: cmake_force
@@ -131,7 +145,7 @@ CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Allocator.cpp.s: cma
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/DebugMessenger.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/DebugMessenger.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/DebugMessenger.cpp
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/DebugMessenger.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/DebugMessenger.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/DebugMessenger.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/DebugMessenger.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/DebugMessenger.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/DebugMessenger.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/DebugMessenger.cpp
 
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/DebugMessenger.cpp.i: cmake_force
@@ -145,7 +159,7 @@ CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/DebugMessenger.cpp.s
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Instance.cpp
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Instance.cpp
 
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.i: cmake_force
@@ -159,7 +173,7 @@ CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.s: cmak
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/LogicalDevice.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/LogicalDevice.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/LogicalDevice.cpp
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/LogicalDevice.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/LogicalDevice.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/LogicalDevice.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/LogicalDevice.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/LogicalDevice.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/LogicalDevice.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/LogicalDevice.cpp
 
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/LogicalDevice.cpp.i: cmake_force
@@ -173,7 +187,7 @@ CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/LogicalDevice.cpp.s:
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.cpp
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.cpp
 
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/PhysicalDeviceSelector.cpp.i: cmake_force
@@ -187,7 +201,7 @@ CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/PhysicalDeviceSelect
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Surface.cpp
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/core_layers/Single_GPU_Core/Surface.cpp
 
 CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.i: cmake_force
@@ -201,7 +215,7 @@ CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Surface.cpp.s: cmake
 CMakeFiles/VulkanEngine.dir/src/main.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/main.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/main.cpp
 CMakeFiles/VulkanEngine.dir/src/main.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/VulkanEngine.dir/src/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/VulkanEngine.dir/src/main.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/main.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/main.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/main.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/main.cpp
 
 CMakeFiles/VulkanEngine.dir/src/main.cpp.i: cmake_force
@@ -215,7 +229,7 @@ CMakeFiles/VulkanEngine.dir/src/main.cpp.s: cmake_force
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.cpp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/FrameManagement/FrameManager.cpp
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.i: cmake_force
@@ -229,7 +243,7 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.i: cmake_force
@@ -243,7 +257,7 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.cpp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.cpp
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.i: cmake_force
@@ -254,10 +268,24 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetMeshManager.cpp -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.s
 
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetNodeManager.cpp
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetNodeManager.cpp
+
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetNodeManager.cpp > CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.i
+
+CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetNodeManager.cpp -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.s
+
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.cpp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.cpp
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.i: cmake_force
@@ -271,7 +299,7 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.c
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.cpp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.cpp
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.i: cmake_force
@@ -285,7 +313,7 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.cpp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.cpp
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.i: cmake_force
@@ -299,7 +327,7 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.s
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/PipelineBuilder.cpp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/PipelineBuilder.cpp
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.i: cmake_force
@@ -313,7 +341,7 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.s: cmake_fo
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/RenderGraph.cpp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/RenderGraph.cpp
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.i: cmake_force
@@ -327,7 +355,7 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.s: cmake_force
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/Renderer.cpp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/Renderer.cpp
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.i: cmake_force
@@ -341,7 +369,7 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/Renderer.cpp.s: cmake_force
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/SceneDataManager.cpp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/SceneDataManager.cpp
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.i: cmake_force
@@ -355,7 +383,7 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.s: cmake_f
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/ShaderLoader.cpp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/ShaderLoader.cpp
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.i: cmake_force
@@ -369,7 +397,7 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.s: cmake_force
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/swapchain/Swapchain.cpp
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/swapchain/Swapchain.cpp
 
 CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.i: cmake_force
@@ -383,7 +411,7 @@ CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.s: cmak
 CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o: CMakeFiles/VulkanEngine.dir/flags.make
 CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/scene_management_layer/Camera.cpp
 CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o: CMakeFiles/VulkanEngine.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o -MF CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o.d -o CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o -c /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/scene_management_layer/Camera.cpp
 
 CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.i: cmake_force
@@ -399,6 +427,7 @@ VulkanEngine_OBJECTS = \
 "CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o" \
 "CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o" \
 "CMakeFiles/VulkanEngine.dir/src/application_layer/App.cpp.o" \
+"CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.o" \
 "CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Allocator.cpp.o" \
 "CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/DebugMessenger.cpp.o" \
 "CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o" \
@@ -409,6 +438,7 @@ VulkanEngine_OBJECTS = \
 "CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.o" \
 "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o" \
 "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o" \
+"CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.o" \
 "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o" \
 "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o" \
 "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o" \
@@ -426,6 +456,7 @@ VulkanEngine_EXTERNAL_OBJECTS =
 VulkanEngine: CMakeFiles/VulkanEngine.dir/src/ResourceLayer/AssetManager.cpp.o
 VulkanEngine: CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.o
 VulkanEngine: CMakeFiles/VulkanEngine.dir/src/application_layer/App.cpp.o
+VulkanEngine: CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.o
 VulkanEngine: CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Allocator.cpp.o
 VulkanEngine: CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/DebugMessenger.cpp.o
 VulkanEngine: CMakeFiles/VulkanEngine.dir/src/core_layers/Single_GPU_Core/Instance.cpp.o
@@ -436,6 +467,7 @@ VulkanEngine: CMakeFiles/VulkanEngine.dir/src/main.cpp.o
 VulkanEngine: CMakeFiles/VulkanEngine.dir/src/rendering_layers/FrameManagement/FrameManager.cpp.o
 VulkanEngine: CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMaterialManager.cpp.o
 VulkanEngine: CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.o
+VulkanEngine: CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.o
 VulkanEngine: CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o
 VulkanEngine: CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o
 VulkanEngine: CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o
@@ -458,7 +490,7 @@ VulkanEngine: libs/fastgltf/libfastgltf.so.0.9.0
 VulkanEngine: /usr/lib64/libSDL3.so.0.4.18
 VulkanEngine: /lib64/libvulkan.so
 VulkanEngine: CMakeFiles/VulkanEngine.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Linking CXX executable VulkanEngine"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Linking CXX executable VulkanEngine"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/VulkanEngine.dir/link.txt --verbose=$(VERBOSE)
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold "Enlazando carpeta de assets al directorio de build"
 	/usr/bin/cmake -E create_symlink /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/assets

@@ -40,18 +40,17 @@ struct Handle {
 };
 
 
-struct Vertex{
-    glm::vec3 position;
-    glm::vec3 normal;
-    glm::vec4 tangent;
-    glm::vec2 uv0;
-    glm::vec2 uv1;      //Opcional
-    glm::vec4 color;    //Opcional
-
-    //Skinning para cuando tenga soporte para animacion
-    glm::uint16 boneIndices[4];
-    glm::float32 boneWeights[4];
+struct Vertex {
+    glm::vec4 position; // xyz = posición, w = 1.0f
+    glm::vec4 normal;   // xyz = normal,   w = 0.0f
+    glm::vec4 tangent;  // xyzw = tangente
+    glm::vec4 uv0_uv1;  // xy = uv0,      zw = uv1
+    glm::vec4 color;
 };
+
+// Comprueba que ahora mide exactamente 80 bytes
+static_assert(sizeof(Vertex) == 80, "Vertex debe medir 80 bytes");
+
 
 
 struct Submesh{
@@ -102,11 +101,11 @@ enum struct AlphaMode {
 
 
 struct Material{
-    Handle<Texture> texture;
-    Handle<Texture> normal;
-    Handle<Texture> metallicRoughness;
-    Handle<Texture> emissive;
-    Handle<Texture> occlusion;
+    int32_t texture           = -1;
+    int32_t normal            = -1;
+    int32_t metallicRoughness = -1;
+    int32_t emissive          = -1;
+    int32_t occlusion         = -1;
 
     glm::vec4 baseColorFactor = {1,1,1,1};
     float metallicFactor      = 1.0f;
@@ -119,11 +118,20 @@ struct Material{
     bool doubleSided         = false;
     AlphaMode alphaMode = AlphaMode::Opaque;
     float alphaCutoff   = 0;
+    uint32_t texCoordMask = 0; // bit0 base, bit1 normal, bit2 MR, bit3 emissive, bit4 occlusion
 };
+
+struct NodeInstance {
+    uint32_t meshIndex;     
+    glm::mat4 transform; // matriz mundial del nodo
+};
+
 
 struct Model{
     std::vector <Handle<Mesh>>  meshes;
     std::vector<Handle<Material>> materials;
+    std::vector<Handle<Texture>>  textures;   // orden del glTF: índice i = slot i
+    std::vector<Handle<NodeInstance>> instances; // Las instancias son la matriz de mundo que usa cada mesh
 };
 // Esto es lo que le pasaremos a los importadores como contexto para que transformen el archivo a los struct model
 struct FileContext{
@@ -152,6 +160,7 @@ struct MaterialData{
     bool doubleSided         = false;
     AlphaMode alphaMode = AlphaMode::Opaque;
     float alphaCutoff   = 0;
+    uint32_t texCoordMask = 0; // bit0 base, bit1 normal, bit2 MR, bit3 emissive, bit4 occlusion
 };
 
 
@@ -159,5 +168,10 @@ struct IntermediateStruct{
     std::vector<Mesh> meshes;
     std::vector<Texture> textures;
     std::vector<MaterialData> materials;
+    std::vector<NodeInstance> instances; // una por nodo con mesh
 };
 
+
+struct hdrData{
+
+};

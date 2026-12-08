@@ -1007,6 +1007,30 @@ src/application_layer/App.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/application_layer/App.cpp.s
 .PHONY : src/application_layer/App.cpp.s
 
+src/application_layer/ImGui.o: src/application_layer/ImGui.cpp.o
+.PHONY : src/application_layer/ImGui.o
+
+# target to build an object file
+src/application_layer/ImGui.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.o
+.PHONY : src/application_layer/ImGui.cpp.o
+
+src/application_layer/ImGui.i: src/application_layer/ImGui.cpp.i
+.PHONY : src/application_layer/ImGui.i
+
+# target to preprocess a source file
+src/application_layer/ImGui.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.i
+.PHONY : src/application_layer/ImGui.cpp.i
+
+src/application_layer/ImGui.s: src/application_layer/ImGui.cpp.s
+.PHONY : src/application_layer/ImGui.s
+
+# target to generate assembly for a file
+src/application_layer/ImGui.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/application_layer/ImGui.cpp.s
+.PHONY : src/application_layer/ImGui.cpp.s
+
 src/core_layers/Single_GPU_Core/Allocator.o: src/core_layers/Single_GPU_Core/Allocator.cpp.o
 .PHONY : src/core_layers/Single_GPU_Core/Allocator.o
 
@@ -1246,6 +1270,30 @@ src/rendering_layers/GpuAssets/AssetMeshManager.s: src/rendering_layers/GpuAsset
 src/rendering_layers/GpuAssets/AssetMeshManager.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetMeshManager.cpp.s
 .PHONY : src/rendering_layers/GpuAssets/AssetMeshManager.cpp.s
+
+src/rendering_layers/GpuAssets/AssetNodeManager.o: src/rendering_layers/GpuAssets/AssetNodeManager.cpp.o
+.PHONY : src/rendering_layers/GpuAssets/AssetNodeManager.o
+
+# target to build an object file
+src/rendering_layers/GpuAssets/AssetNodeManager.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.o
+.PHONY : src/rendering_layers/GpuAssets/AssetNodeManager.cpp.o
+
+src/rendering_layers/GpuAssets/AssetNodeManager.i: src/rendering_layers/GpuAssets/AssetNodeManager.cpp.i
+.PHONY : src/rendering_layers/GpuAssets/AssetNodeManager.i
+
+# target to preprocess a source file
+src/rendering_layers/GpuAssets/AssetNodeManager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.i
+.PHONY : src/rendering_layers/GpuAssets/AssetNodeManager.cpp.i
+
+src/rendering_layers/GpuAssets/AssetNodeManager.s: src/rendering_layers/GpuAssets/AssetNodeManager.cpp.s
+.PHONY : src/rendering_layers/GpuAssets/AssetNodeManager.s
+
+# target to generate assembly for a file
+src/rendering_layers/GpuAssets/AssetNodeManager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetNodeManager.cpp.s
+.PHONY : src/rendering_layers/GpuAssets/AssetNodeManager.cpp.s
 
 src/rendering_layers/GpuAssets/AssetTextureManager.o: src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o
 .PHONY : src/rendering_layers/GpuAssets/AssetTextureManager.o
@@ -1576,6 +1624,9 @@ help:
 	@echo "... src/application_layer/App.o"
 	@echo "... src/application_layer/App.i"
 	@echo "... src/application_layer/App.s"
+	@echo "... src/application_layer/ImGui.o"
+	@echo "... src/application_layer/ImGui.i"
+	@echo "... src/application_layer/ImGui.s"
 	@echo "... src/core_layers/Single_GPU_Core/Allocator.o"
 	@echo "... src/core_layers/Single_GPU_Core/Allocator.i"
 	@echo "... src/core_layers/Single_GPU_Core/Allocator.s"
@@ -1606,6 +1657,9 @@ help:
 	@echo "... src/rendering_layers/GpuAssets/AssetMeshManager.o"
 	@echo "... src/rendering_layers/GpuAssets/AssetMeshManager.i"
 	@echo "... src/rendering_layers/GpuAssets/AssetMeshManager.s"
+	@echo "... src/rendering_layers/GpuAssets/AssetNodeManager.o"
+	@echo "... src/rendering_layers/GpuAssets/AssetNodeManager.i"
+	@echo "... src/rendering_layers/GpuAssets/AssetNodeManager.s"
 	@echo "... src/rendering_layers/GpuAssets/AssetTextureManager.o"
 	@echo "... src/rendering_layers/GpuAssets/AssetTextureManager.i"
 	@echo "... src/rendering_layers/GpuAssets/AssetTextureManager.s"

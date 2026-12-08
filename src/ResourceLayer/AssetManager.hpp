@@ -23,15 +23,19 @@ class AssetManager{
         AssetPool<Texture>&        GetTexturePool()        { return texturePool; }
         const AssetPool<Texture>&  GetTexturePool()  const { return texturePool; }
 
+        AssetPool<NodeInstance>&        GetNodeInstancePool()        { return nodeInstancePool; }
+        const AssetPool<NodeInstance>&  GetNodeInstancePool()  const { return nodeInstancePool; }
+
     private:
-        AssetPool<Model>    modelPool;
-        AssetPool<Mesh>     meshPool;
-        AssetPool<Material> materialPool;
-        AssetPool<Texture>  texturePool;
+        AssetPool<Model>        modelPool;
+        AssetPool<Mesh>         meshPool;
+        AssetPool<Material>     materialPool;
+        AssetPool<Texture>      texturePool;
+        AssetPool<NodeInstance> nodeInstancePool;
 
         std::unordered_map<std::string, Handle<Texture>>  textureCache;
         Handle<Texture> GetOrCreateTexture(Texture&& data);
-        Handle<Material>   loadMaterial(const MaterialData& materialData,std::vector<Handle<Texture>> textures);
+        Handle<Material>   loadMaterial(const MaterialData& materialData);
         Handle<Mesh>     loadMesh(Mesh meshData);
 
 };

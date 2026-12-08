@@ -4,6 +4,7 @@
 #include <PipelineBuilder.hpp>
 #include <ShaderLoader.hpp>
 #include <cstdint>
+#include <structTypes.hpp>
 #include <vulkan/vulkan_raii.hpp>
 #include "vulkan/vulkan.hpp"
 #include "RenderGraph.hpp"
@@ -32,6 +33,9 @@ class Renderer{
         void UploadMesh(const Mesh& mesh);
         void UnloadMesh(uint32_t index);
 
+        void UploadNodeInstance(const NodeInstance& node);
+        void UnloadNodeInstance(uint32_t index);
+        
         struct PushConstantsData{
             glm::mat4 modelMatrix;
             vk::DeviceAddress vertexAddress;
@@ -47,7 +51,7 @@ class Renderer{
 
         void PushConstants(vk::raii::CommandBuffer& cmd, uint32_t frameIndex,
                              vk::DeviceAddress vertexAddress,
-                             vk::DeviceAddress materialAddress);
+                             vk::DeviceAddress materialAddress, const glm::mat4& model);
     ~Renderer(){
         renderGraph = RenderGraph{};
         

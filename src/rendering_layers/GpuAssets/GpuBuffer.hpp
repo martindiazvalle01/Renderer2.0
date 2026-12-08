@@ -1,4 +1,5 @@
 #pragma once
+#include "vulkan/vulkan.hpp"
 #include <Allocator.hpp>
 
 //Clase que es para el buffer que se usara en el mesh y en materials
@@ -45,7 +46,7 @@ class GpuBuffer {
             buffer.allocation = nullptr;
         }
 
-
+        
 
         vk::Buffer buffer = nullptr;
         VmaAllocation allocation = nullptr;

@@ -15,7 +15,7 @@ class GltfImporter{
         // Esta es la funcion principal la unica que debe ser public 
         IntermediateStruct Import(const FileContext& context){
             // Esa extension se supo
-            fastgltf::Parser parser(fastgltf::Extensions::KHR_texture_basisu);
+            fastgltf::Parser parser(fastgltf::Extensions::KHR_texture_basisu | fastgltf::Extensions::KHR_mesh_quantization);
             auto data = fastgltf::GltfDataBuffer::FromPath(context.filePath);
             if(data.error() != fastgltf::Error::None) { 
                 spdlog::error("Error al cargar GLTF desde '{}': {}", context.filePath.string(), fastgltf::getErrorMessage(data.error()));   
@@ -37,6 +37,10 @@ class GltfImporter{
             out.materials = loadMaterials(asset);
             out.meshes    = loadMeshes(asset);
             out.textures  = loadTextures(asset,context);
+            out.instances = loadInstances(asset);
+            
+
+            assignDefaultTextures(out);
 
             return out;
 
@@ -46,13 +50,17 @@ class GltfImporter{
         std::vector<MaterialData>   loadMaterials(fastgltf::Asset& asset);
         std::vector<Texture>        loadTextures(fastgltf::Asset& asset,const FileContext& context);
         std::vector<Mesh>           loadMeshes(fastgltf::Asset& asset);
+        std::vector<NodeInstance>   loadInstances(fastgltf::Asset& asset);
 
         MaterialData       loadMaterial(const fastgltf::Material& material);
         Texture        loadTexture(const fastgltf::Texture& texture, const fastgltf::Asset& asset, const FileContext& context);
         Mesh           loadMesh(const fastgltf::Mesh& mesh,fastgltf::Asset& asset);
+        
         void computeTangentsIfMissing(Mesh& mesh);
         
         AlphaMode ConvertAlphaMode(fastgltf::AlphaMode mode);
+
+        void assignDefaultTextures(IntermediateStruct& out);
 
         std::optional<std::filesystem::path> getImagePath(const fastgltf::Image& image,
                                                             const std::filesystem::path& gltfDirectory);
@@ -82,15 +90,18 @@ class GltfImporter{
 
        // Helper modular: Copia los índices directamente al buffer destino
         uint32_t loadIndices(const fastgltf::Asset& asset, 
-                         const fastgltf::Primitive& prim, 
-                         uint32_t* destinationBuffer) 
-        {
-            if (!prim.indicesAccessor.has_value()) return 0;
-            const auto& indexAccessor = asset.accessors[prim.indicesAccessor.value()];
+                     const fastgltf::Primitive& prim, 
+                     uint32_t* destinationBuffer) 
+{
+    if (!prim.indicesAccessor.has_value()) return 0;
+    const auto& indexAccessor = asset.accessors[prim.indicesAccessor.value()];
     
-            // fastgltf realiza la conversión automática de uint16_t/uint8_t a uint32_t
-            fastgltf::copyFromAccessor<uint32_t>(asset, indexAccessor, destinationBuffer);
+    // iterateAccessor SÍ convierte de uint16_t a uint32_t de forma segura
+    std::size_t count = 0;
+    fastgltf::iterateAccessor<uint32_t>(asset, indexAccessor, [&](uint32_t index) {
+        destinationBuffer[count++] = index;
+    });
     
-            return static_cast<uint32_t>(indexAccessor.count);
-        }
+    return static_cast<uint32_t>(count);
+}
 };

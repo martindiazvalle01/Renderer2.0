@@ -70,7 +70,7 @@ CMakeFiles/shaders: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/asse
 
 /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/colored_triangle.spv: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/colored_triangle.slang
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Compilando shader: colored_triangle.slang"
-	/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/slang/bin/slangc /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/colored_triangle.slang -target spirv -profile spirv_1_4 -fvk-use-entrypoint-name -o /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/colored_triangle.spv
+	/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/slang/bin/slangc /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/colored_triangle.slang -target spirv -profile spirv_1_4 -fvk-use-entrypoint-name -fvk-use-c-layout -o /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/colored_triangle.spv
 
 CMakeFiles/shaders.dir/codegen:
 .PHONY : CMakeFiles/shaders.dir/codegen

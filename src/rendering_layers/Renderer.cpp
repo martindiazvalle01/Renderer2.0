@@ -100,12 +100,16 @@ void Renderer::AddPasses(){
         cmd.setScissor(0, vk::Rect2D{{0, 0}, extent});
 
         
-        for (const auto& mesh : gpuAssetManager.GetMeshManager().GetMeshes()) {                       // cada GpuMeshBuffers
+        for (const auto& node : gpuAssetManager.GetNodeManager().GetNodes()) {
+            const auto& mesh = gpuAssetManager.GetMeshManager().GetMeshes()[node.meshIndex];
             cmd.bindIndexBuffer(mesh.indexBuffer.buffer, 0, vk::IndexType::eUint32);
+
             for (const Submesh& sub : mesh.submeshes) {
+                if (sub.materialIndex == 21) continue;   // TEST: dirt_decal
                 PushConstants(cmd, currentIndex, mesh.vertexBufferAddress,
-              gpuAssetManager.GetMaterialManager().getAddress(sub.materialIndex));
-                cmd.drawIndexed(sub.indexCount, 1, sub.firstIndex, sub.baseVertex, 0);
+                              gpuAssetManager.GetMaterialManager().getAddress(sub.materialIndex),
+                            node.transform);
+                cmd.drawIndexed(sub.indexCount, 1, sub.firstIndex, 0, 0);
             }
         }
         
@@ -168,10 +172,10 @@ void Renderer::CreatePipelines(const vk::raii::Device& device){
 
 void Renderer::PushConstants(vk::raii::CommandBuffer& cmd, uint32_t frameIndex,
                              vk::DeviceAddress vertexAddress,
-                             vk::DeviceAddress materialAddress)
+                             vk::DeviceAddress materialAddress, const glm::mat4& model)
 {
     PushConstantsData pc{};
-    pc.modelMatrix = glm::rotate(glm::mat4(1.f), glm::radians(90.f), glm::vec3(1, 0, 0));
+    pc.modelMatrix = model;
     pc.vertexAddress   = vertexAddress;                      // el del mesh actual
     pc.sceneAddress    = sceneDataManager.getAdress(frameIndex);   // igual para todo el frame
     pc.materialAddress = materialAddress;                    // el del submesh actual
@@ -245,4 +249,12 @@ void Renderer::UploadMaterial(Material& material){
 
 void Renderer::UnloadMaterial(uint32_t index){
     gpuAssetManager.UnloadMaterial(index);
+}
+
+void Renderer::UploadNodeInstance(const NodeInstance& node){
+    gpuAssetManager.UploadNode(node);
+}
+
+void Renderer::UnloadNodeInstance(uint32_t index){
+    gpuAssetManager.UnloadNode(index);
 }

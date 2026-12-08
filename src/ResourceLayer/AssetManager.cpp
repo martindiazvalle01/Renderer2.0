@@ -1,5 +1,4 @@
 #include "AssetManager.hpp"
-#include "spdlog/spdlog.h"
 #include <structTypes.hpp>
 #include <utility>
 #include <vector>
@@ -12,7 +11,6 @@ Handle<Model> AssetManager::loadModel(IntermediateStruct&& data){
     textures.reserve(data.textures.size());
 
     for (auto& texture : data.textures){
-        spdlog::info("slot vkFormat={}", texture.ktxTex->vkFormat);
         textures.push_back(GetOrCreateTexture(std::move(texture)));
         
     }
@@ -22,10 +20,11 @@ Handle<Model> AssetManager::loadModel(IntermediateStruct&& data){
     std::vector<Handle<Material>> materials;
 
     for(auto& material : data.materials){
-        materials.push_back(loadMaterial(material, textures));
+        materials.push_back(loadMaterial(material));
     }
 
     model.materials.swap(materials);
+    model.textures.swap(textures);
     
     //Creacion de Meshes
 
@@ -38,6 +37,23 @@ Handle<Model> AssetManager::loadModel(IntermediateStruct&& data){
 
 
     model.meshes.swap(meshes);
+
+    std::vector<Handle<NodeInstance>> nodeInstances;
+    nodeInstances.reserve(data.instances.size());
+    for (auto&  instances : data.instances) {
+        nodeInstances.push_back(nodeInstancePool.Create(std::move(instances)));
+    }
+
+    // Si el importador no entregó instancias (OBJ, glTF sin escena, etc.),
+    // se dibuja cada mesh una vez, en su origen
+    if (model.instances.empty()) {
+            for (uint32_t i = 0; i < model.meshes.size(); ++i) {
+            model.instances.push_back(nodeInstancePool.Create({ i, glm::mat4(1.0f) }));
+        }
+    }
+
+    model.instances.swap(nodeInstances);
+
 
     Handle<Model> out = modelPool.Create(std::move(model));
     return out;
@@ -62,25 +78,16 @@ Handle<Texture> AssetManager::GetOrCreateTexture(Texture&& data){
     return out;
 }
 
-Handle<Material> AssetManager::loadMaterial(const MaterialData& materialData, std::vector<Handle<Texture>> textures){
+Handle<Material> AssetManager::loadMaterial(const MaterialData& materialData){
     Material material;
 
-    // Revisamos si la textura tiene indice
-    if(materialData.textureIdx != -1){
-        material.texture = textures[materialData.textureIdx];
-    }
-    if(materialData.normalIdx != -1){
-        material.normal = textures[materialData.normalIdx];
-    }
-    if(materialData.metallicRoughnessIdx != -1){
-        material.metallicRoughness = textures[materialData.metallicRoughnessIdx];
-    }
-    if(materialData.emissiveIdx != -1){
-        material.emissive = textures[materialData.emissiveIdx];
-    }
-    if(materialData.occlusionIdx != -1){
-        material.occlusion = textures[materialData.occlusionIdx];
-    }
+
+    material.texture           = materialData.textureIdx;
+    material.normal            = materialData.normalIdx;
+    material.metallicRoughness = materialData.metallicRoughnessIdx;
+    material.emissive          = materialData.emissiveIdx;
+    material.occlusion         = materialData.occlusionIdx;
+
 
     material.baseColorFactor = materialData.baseColorFactor;
     material.metallicFactor = materialData.metallicFactor;

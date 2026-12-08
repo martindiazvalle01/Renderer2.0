@@ -208,6 +208,7 @@ foreach(shader ${SLANG_SHADERS})
             -target spirv
             -profile spirv_1_4
             -fvk-use-entrypoint-name
+            -fvk-use-c-layout
             -o ${spv}
         DEPENDS ${shader}
         COMMENT "Compilando shader: ${name}.slang"

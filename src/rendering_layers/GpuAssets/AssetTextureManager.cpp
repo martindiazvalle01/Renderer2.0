@@ -159,6 +159,11 @@ void AssetTexutureManager::StoreTexture(Texture& texture,QueueSubmitter& submitt
 }
 
 GpuImage AssetTexutureManager::CreateImage(VmaAllocator allocator,const ktxTexture2* ktxTex){
+    if(ktxTex == nullptr){
+        printf("KTX llego Vacio\n");
+        throw;
+    }
+    
     VkImageCreateInfo imageInfo{};
     imageInfo.sType         = VK_STRUCTURE_TYPE_IMAGE_CREATE_INFO;
     imageInfo.imageType     = VK_IMAGE_TYPE_2D;
@@ -175,7 +180,6 @@ GpuImage AssetTexutureManager::CreateImage(VmaAllocator allocator,const ktxTextu
     imgAllocInfo.usage = VMA_MEMORY_USAGE_AUTO;
 
     GpuImage image = GpuImage(allocator, imageInfo, imgAllocInfo);
-
     return image;
     
 }

@@ -72,17 +72,18 @@ AssetMaterialManager::GpuMaterial AssetMaterialManager::toGpu(const Material& m)
     GpuMaterial g{};
     g.baseColorFactor      = m.baseColorFactor;
     g.emissive             = glm::vec4(m.emissiveFactor * m.emissiveStrength, 0.0f);
-    g.baseColorTex         = m.texture.index;
-    g.normalTex            = m.normal.index;
-    g.metallicRoughnessTex = m.metallicRoughness.index;
-    g.emissiveTex          = m.emissive.index;
-    g.occlusionTex         = m.occlusion.index;
+    g.baseColorTex         = m.texture;
+    g.normalTex            = m.normal;
+    g.metallicRoughnessTex = m.metallicRoughness;
+    g.emissiveTex          = m.emissive;
+    g.occlusionTex         = m.occlusion;
     g.metallicFactor       = m.metallicFactor;
     g.roughnessFactor      = m.roughnessFactor;
     g.normalScale          = m.normalScale;
     g.occlusionStrength    = m.occlusionStrength;
     g.alphaCutoff          = m.alphaCutoff;
     g.alphaMode            = static_cast<uint32_t>(m.alphaMode);
+    g.texCoordMask         = m.texCoordMask;
     return g;
 }
 

@@ -11,7 +11,7 @@
 #include "QueueSubmitter.hpp"
 #include "GpuBuffer.hpp"
 
-#define MaxMeshes 1000000
+#define MaxMeshes 100000000
 
 class AssetMeshManager{
     public:

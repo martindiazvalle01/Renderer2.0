@@ -8,7 +8,7 @@
 #include <structTypes.hpp>
 #include <vector>
 
-#define MaxMaterials 10000
+#define MaxMaterials 1000000
 class AssetMaterialManager{
     public:
         void init(VmaAllocator allocator,const vk::raii::Device& device,
@@ -17,7 +17,7 @@ class AssetMaterialManager{
             glm::vec4 baseColorFactor;       // = Material::baseColorFactor
             glm::vec4 emissive;              // xyz = emissiveFactor * emissiveStrength, w sin usar
 
-            uint32_t baseColorTex;           // índices bindless (los 5 Handle<Texture>)
+            uint32_t baseColorTex;           // índices (los 5 Handle<Texture>)
             uint32_t normalTex;
             uint32_t metallicRoughnessTex;
             uint32_t emissiveTex;
@@ -30,7 +30,7 @@ class AssetMaterialManager{
             float    occlusionStrength;
             float    alphaCutoff;
             uint32_t alphaMode;              // el enum AlphaMode como entero; 0: Opaque, 1:Mask, 2:Blend 
-            uint32_t pad;
+            uint32_t texCoordMask;
         };
 
         struct  GpuMaterialBuffers{

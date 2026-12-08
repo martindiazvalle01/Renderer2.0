@@ -13,9 +13,11 @@ void App::init(SDL_Window* window){
     config.extent = vk::Extent2D{1280,720};
     renderer.init(coreLayer, config);
     FileContext context{};
-    context.dirPath = "assets/models/props/DamagedHelmet";
-    context.filePath = "assets/models/props/DamagedHelmet/DamagedHelmet.gltf";
-    resourceManager.load(context);
+    //context.filePath = "assets/models/props/DamagedHelmet/DamagedHelmet.gltf";
+    //context.dirPath = "assets/models/props/DamagedHelmet";
+    context.dirPath = "assets/models/enviroments/main_sponza";
+    context.filePath = "assets/models/enviroments/main_sponza/NewSponza_Main_glTF_003_ktx2.gltf";
+    resourceManager.loadModel(context);
 
     Model modelo = resourceManager.getModel(context);
     
@@ -27,15 +29,8 @@ void App::init(SDL_Window* window){
         
     }
     
-    for(auto& hMaterial : modelo.materials){
-        Material* material = resourceManager.GetAssetManager().GetMaterialPool().Get(hMaterial);
-        renderer.UploadTexture(*resourceManager.GetAssetManager().GetTexturePool().Get(material->texture));
-        renderer.UploadTexture(*resourceManager.GetAssetManager().GetTexturePool().Get(material->metallicRoughness));
-        renderer.UploadTexture(*resourceManager.GetAssetManager().GetTexturePool().Get(material->emissive));
-        renderer.UploadTexture(*resourceManager.GetAssetManager().GetTexturePool().Get(material->occlusion));
-        renderer.UploadTexture(*resourceManager.GetAssetManager().GetTexturePool().Get(material->normal));
-
-        
+    for(auto& hTexture : modelo.textures){
+        renderer.UploadTexture(*resourceManager.GetAssetManager().GetTexturePool().Get(hTexture));
     }
     
 
@@ -44,6 +39,11 @@ void App::init(SDL_Window* window){
         renderer.UploadMaterial(*material);
 
         
+    }
+
+    for(auto& hNode : modelo.instances){
+        NodeInstance* instance = resourceManager.GetAssetManager().GetNodeInstancePool().Get(hNode);
+        renderer.UploadNodeInstance(*instance);
     }
     
 
