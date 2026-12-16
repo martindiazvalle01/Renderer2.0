@@ -1,5 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/colored_triangle.spv"
+  "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/Color.spv"
+  "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/IBL/EquirectangularToCubemap.spv"
   "CMakeFiles/shaders"
 )
 

@@ -1,4 +1,6 @@
 #include "AssetManager.hpp"
+#include "spdlog/spdlog.h"
+#include "vulkan/vulkan.hpp"
 #include <structTypes.hpp>
 #include <utility>
 #include <vector>
@@ -7,10 +9,11 @@ Handle<Model> AssetManager::loadModel(IntermediateStruct&& data){
     Model model;
 
     //Creacion de Texturas
-    std::vector<Handle<Texture>> textures;
+    std::vector<Handle<RawImageData>> textures;
     textures.reserve(data.textures.size());
 
     for (auto& texture : data.textures){
+        spdlog::info("GetOrCreate: path='{}' ktx={}", texture.filePath, (void*)texture.ktxTex);
         textures.push_back(GetOrCreateTexture(std::move(texture)));
         
     }
@@ -59,11 +62,12 @@ Handle<Model> AssetManager::loadModel(IntermediateStruct&& data){
     return out;
 }
 
-Handle<Texture> AssetManager::GetOrCreateTexture(Texture&& data){
+Handle<RawImageData> AssetManager::GetOrCreateTexture(Texture&& data){
     // Sin ruta no hay forma de reconocerla: siempre se crea una nueva, sin tocar la caché
     if (data.filePath.empty()) {
-        return texturePool.Create(std::move(data));
+        //Hacer un throw
     }
+    
 
     // Con ruta: si ya existe, reutilizamos
     auto it = textureCache.find(data.filePath);
@@ -72,8 +76,9 @@ Handle<Texture> AssetManager::GetOrCreateTexture(Texture&& data){
     }
 
     // Si no existe, la creamos y la registramos
+    
     std::string key = data.filePath;   // copiar la clave ANTES del move
-    Handle<Texture> out = texturePool.Create(std::move(data));
+    Handle<RawImageData> out = rawImagePool.Create(transformToRawData(data));
     textureCache[key] = out;
     return out;
 }
@@ -109,5 +114,27 @@ Handle<Material> AssetManager::loadMaterial(const MaterialData& materialData){
 
 Handle<Mesh> AssetManager::loadMesh(Mesh meshData){
     Handle<Mesh> out = meshPool.Create(std::move(meshData));
+    return out;
+}
+
+RawImageData  AssetManager::transformToRawData(const Texture& data){
+    RawImageData out;
+    out.data = data.ktxTex->pData;
+    out.format = static_cast<vk::Format>(data.ktxTex->vkFormat);
+    out.height = data.ktxTex->baseHeight;
+    out.mipLevels = data.ktxTex->numLevels;
+
+    // Sacamos el offset de cada mipmap
+    out.mipOffsets.resize(data.ktxTex->numLevels);
+    for (uint32_t l = 0; l < data.ktxTex->numLevels; ++l) {
+        ktx_size_t off = 0;
+        if (ktxTexture_GetImageOffset(ktxTexture(data.ktxTex), l, 0, 0, &off) != KTX_SUCCESS)
+            throw std::runtime_error("No se pudo obtener el offset del mip");
+        out.mipOffsets[l] = off;
+    }
+
+    out.size = data.ktxTex->dataSize;
+    out.width = data.ktxTex->baseWidth;
+    out.filepath = data.filePath;
     return out;
 }

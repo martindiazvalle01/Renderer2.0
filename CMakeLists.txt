@@ -117,6 +117,8 @@ target_include_directories(imgui PUBLIC
 )
 target_link_libraries(imgui PUBLIC SDL3::SDL3 Vulkan::Vulkan)
 
+set(STB_DIR "${CMAKE_SOURCE_DIR}/libs/stb")
+
 # =============================================================================
 # MOTOR
 # =============================================================================
@@ -142,6 +144,7 @@ target_include_directories(${PROJECT_NAME}  SYSTEM PRIVATE
     "src/rendering_layers/swapchain"
     "src/rendering_layers/FrameManagement"
     "src/rendering_layers/Renderer"
+    "src/rendering_layers/Pipelines"
     "src/scene_management_layer"
     "src/application_layer"
     "src/Tests"
@@ -166,6 +169,7 @@ target_link_libraries(${PROJECT_NAME} PRIVATE
     slang
     imgui
     fastgltf::fastgltf
+
 )
 
 # =============================================================================

@@ -1,9 +1,11 @@
 #pragma once
 #include "AssetManager.hpp"
 #include <AssetPool.hpp>
+#include <IblLoader.hpp>
 #include <cstdio>
 #include <filesystem>
 #include <unordered_map>
+#include <utility>
 #include "structTypes.hpp"
 #include "GltfImporter.hpp"
 
@@ -41,7 +43,19 @@ class ResourceManager{
         }
         
 
-        void loadEnvironmentMap(std::filesystem::path filePath);
+        void loadEnvironmentMap(std::filesystem::path filePath){
+            RawImageData data = iblLoader.loadIBL(filePath.string());
+            enviromentMaps[filePath.string()] = manager.GetRawImagePool().Create(std::move(data));
+        }
+
+        // TODO: Dejo esto en pausa por un rato, acuerdate que estas cambiando ibl loader y texture para que 
+        //       sean RawImageData y asi no tener que usar multiples clases para subir texturas a la GPU
+        //       Osea el no hacer codigo de más
+
+        RawImageData getEnviromentMap(std::filesystem::path filePath){
+            return*manager.GetRawImagePool().Get(enviromentMaps[filePath.string()]);
+            
+        }
 
 
         AssetManager&       GetAssetManager()       { return manager; }
@@ -50,7 +64,9 @@ class ResourceManager{
 
     private:
         std::unordered_map<std::string,Handle<Model>> models;
+        std::unordered_map<std::string, Handle<RawImageData>> enviromentMaps;
         AssetManager manager;
         GltfImporter gltfImporter;
+        IblLoader iblLoader;
 
 };

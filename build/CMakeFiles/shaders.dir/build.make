@@ -66,16 +66,22 @@ include CMakeFiles/shaders.dir/compiler_depend.make
 # Include the progress variables for this target.
 include CMakeFiles/shaders.dir/progress.make
 
-CMakeFiles/shaders: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/colored_triangle.spv
+CMakeFiles/shaders: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/Color.spv
+CMakeFiles/shaders: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/IBL/EquirectangularToCubemap.spv
 
-/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/colored_triangle.spv: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/colored_triangle.slang
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Compilando shader: colored_triangle.slang"
-	/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/slang/bin/slangc /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/colored_triangle.slang -target spirv -profile spirv_1_4 -fvk-use-entrypoint-name -fvk-use-c-layout -o /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/colored_triangle.spv
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/Color.spv: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/Color.slang
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Compilando shader: Color.slang"
+	/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/slang/bin/slangc /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/Color.slang -target spirv -profile spirv_1_4 -fvk-use-entrypoint-name -fvk-use-c-layout -o /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/Color.spv
+
+/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/IBL/EquirectangularToCubemap.spv: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/IBL/EquirectangularToCubemap.slang
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Compilando shader: EquirectangularToCubemap.slang"
+	/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/libs/slang/bin/slangc /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/IBL/EquirectangularToCubemap.slang -target spirv -profile spirv_1_4 -fvk-use-entrypoint-name -fvk-use-c-layout -o /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/IBL/EquirectangularToCubemap.spv
 
 CMakeFiles/shaders.dir/codegen:
 .PHONY : CMakeFiles/shaders.dir/codegen
 
-shaders: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/colored_triangle.spv
+shaders: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/Color.spv
+shaders: /home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/IBL/EquirectangularToCubemap.spv
 shaders: CMakeFiles/shaders
 shaders: CMakeFiles/shaders.dir/build.make
 .PHONY : shaders

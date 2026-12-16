@@ -23,8 +23,7 @@ class GltfImporter{
             }
 
             auto result = parser.loadGltf(data.get(), context.filePath.parent_path(),
-                              fastgltf::Options::LoadExternalBuffers
-                            | fastgltf::Options::LoadExternalImages);
+                              fastgltf::Options::LoadExternalBuffers);
             if(result.error() != fastgltf::Error::None){
                 spdlog::error("Error al parsear GLTF en '{}': {}", context.filePath.string(), fastgltf::getErrorMessage(result.error()));
                 throw std::runtime_error("Fallo crítico en el parser de fastgltf.");

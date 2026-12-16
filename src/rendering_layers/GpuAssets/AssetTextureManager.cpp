@@ -1,5 +1,4 @@
 #include "AssetTextureManager.hpp"
-#include "ktx.h"
 #include "spdlog/spdlog.h"
 #include "vulkan/vulkan.hpp"
 #include <DescriptorManager.hpp>
@@ -32,159 +31,82 @@ void AssetTexutureManager::init(VmaAllocator allocator,const vk::raii::Device& d
 }
 
 // Barrier de Imagen en Synchronization2 sobre todos los mips
-void AssetTexutureManager::imageBarrier(vk::raii::CommandBuffer& cmd, vk::Image image, uint32_t mipLevels, vk::ImageLayout oldLayout, vk::ImageLayout newLayout
-                         , vk::PipelineStageFlagBits2 srcStage, vk::AccessFlagBits2 srcAcess, vk::PipelineStageFlags2 dstStage, vk::AccessFlagBits2 dstAcess){
-
-
+void AssetTexutureManager::imageBarrier(vk::raii::CommandBuffer& cmd,
+                                        vk::Image image,
+                                        uint32_t mipLevels,
+                                        vk::ImageLayout oldLayout,
+                                        vk::ImageLayout newLayout,
+                                        vk::PipelineStageFlags2 srcStage,
+                                        vk::AccessFlags2 srcAccess,
+                                        vk::PipelineStageFlags2 dstStage,
+                                        vk::AccessFlags2 dstAccess,
+                                        uint32_t layerCount) {
     vk::ImageMemoryBarrier2 barrier{};
     barrier.setSrcStageMask(srcStage);
-    barrier.setSrcAccessMask(srcAcess);
+    barrier.setSrcAccessMask(srcAccess);
     barrier.setDstStageMask(dstStage);
-    barrier.setDstAccessMask(dstAcess);
+    barrier.setDstAccessMask(dstAccess);
     barrier.setOldLayout(oldLayout);
     barrier.setNewLayout(newLayout);
     barrier.setSrcQueueFamilyIndex(VK_QUEUE_FAMILY_IGNORED);
     barrier.setDstQueueFamilyIndex(VK_QUEUE_FAMILY_IGNORED);
     barrier.setImage(image);
-    barrier.setSubresourceRange({vk::ImageAspectFlagBits::eColor,0,mipLevels,0,1});
+    barrier.setSubresourceRange({ vk::ImageAspectFlagBits::eColor, 0, mipLevels, 0, layerCount });
 
     vk::DependencyInfo dep{};
     dep.setImageMemoryBarriers(barrier);
     cmd.pipelineBarrier2(dep);
-    }
-
-
-void AssetTexutureManager::StoreTexture(Texture& texture,QueueSubmitter& submitter){
-    ktxTexture2* ktxTex = texture.ktxTex;
-    
-    GpuImage image = CreateImage(allocator,ktxTex);
-    
-    StagingBuffer staging = createBuffer(allocator, ktxTex);
-
-    
-
-    const VkImage vkImage = image.get();
-    const vk::Buffer vkStaging = staging.stagingBuffer;
-    // Regiones = multiples imagenes copia de la textura, las cuales se usan para optimizar, asi colocando texturas de menor resolucion 
-    std::vector<vk::BufferImageCopy> regions;
-    regions.reserve(ktxTex->numLevels);
-    for(uint32_t level = 0; level < ktxTex->numLevels; ++level){
-        ktx_size_t offset = 0;
-        if(ktxTexture_GetImageOffset(ktxTexture(ktxTex), level, 0, 0, &offset) != KTX_SUCCESS){
-            throw std::runtime_error("Store Texture: No se pudo obtener el offset del mip");
-        }
-        vk::BufferImageCopy region;
-        region.setBufferOffset(offset);
-        region.setBufferRowLength(0);
-        region.setBufferImageHeight(0);
-        region.setImageSubresource({vk::ImageAspectFlagBits::eColor,level,0,1});
-        // >> level es un desplazamiento de bits hacia la derecha, pasa los bits de la pantalla de por ejemplo: 1024->512->256->128, asi hasta llegar a 0 o que se acaben las regiones.
-        region.setImageExtent({std::max(1u,ktxTex->baseWidth >> level),std::max(1u, ktxTex->baseHeight >> level),1 });
-        regions.push_back(region);
-    }
-
-    // Subimos el command Buffer al command pool usando el submitter y usando barreras para que no se rompa la sincronizacion
-    submitter.submitAndWait(uploadPool, [&] (vk::raii::CommandBuffer& cmd){
-        imageBarrier(cmd, vkImage, ktxTex->numLevels, vk::ImageLayout::eUndefined, vk::ImageLayout::eTransferDstOptimal, 
-                     vk::PipelineStageFlagBits2::eNone, vk::AccessFlagBits2::eNone, vk::PipelineStageFlagBits2::eCopy, vk::AccessFlagBits2::eTransferWrite);
-
-        cmd.copyBufferToImage(vkStaging, vkImage, vk::ImageLayout::eTransferDstOptimal, regions);
-
-        vk::PipelineStageFlags2 shaderStages =
-              vk::PipelineStageFlagBits2::eVertexShader
-            | vk::PipelineStageFlagBits2::eFragmentShader
-            | vk::PipelineStageFlagBits2::eComputeShader;
-
-        imageBarrier(cmd, vkImage, ktxTex->numLevels,
-                     vk::ImageLayout::eTransferDstOptimal, vk::ImageLayout::eShaderReadOnlyOptimal,
-                     vk::PipelineStageFlagBits2::eCopy, vk::AccessFlagBits2::eTransferWrite,
-                     shaderStages,
-                     vk::AccessFlagBits2::eShaderSampledRead);
-    });
-    
-
-    //View
-    vk::Format format = static_cast<vk::Format>(ktxTex->vkFormat);
-    if(format == vk::Format::eUndefined){
-        throw std::runtime_error("StoreTexture: FormatoVulkan Indefinido en el KTX");
-    }  
-
-    vk::ImageViewCreateInfo viewInfo{};
-    viewInfo.setImage(vkImage);
-    viewInfo.setViewType(vk::ImageViewType::e2D);
-    viewInfo.setFormat(format);
-    viewInfo.setSubresourceRange({vk::ImageAspectFlagBits::eColor, 0 , ktxTex->numLevels,0,1});
-
-    vk::raii::ImageView view(*device,viewInfo);
-    
-    // Sampler
-    vk::SamplerCreateInfo samplerInfo{};
-    samplerInfo.setMagFilter(vk::Filter::eLinear);
-    samplerInfo.setMinFilter(vk::Filter::eLinear);
-    samplerInfo.setMipmapMode(vk::SamplerMipmapMode::eLinear);
-    samplerInfo.setAddressModeU(vk::SamplerAddressMode::eRepeat);
-    samplerInfo.setAddressModeV(vk::SamplerAddressMode::eRepeat);
-    samplerInfo.setAddressModeW(vk::SamplerAddressMode::eRepeat);
-    samplerInfo.setMinLod(0.0f);
-    samplerInfo.setMaxLod(VK_LOD_CLAMP_NONE);
-    samplerInfo.setBorderColor(vk::BorderColor::eIntOpaqueBlack);
-
-    vk::raii::Sampler sampler(*device,samplerInfo);
-
-    // Elegir el slot
-
-    uint32_t index;
-    if(!freeSlots.empty()){
-        index = freeSlots.back();
-        freeSlots.pop_back();
-    }else{
-        if(nextSlot >= Max_Textures){
-            throw std::runtime_error("StoreTexture: Se alcanzo el maximo de texturas disponibles");
-        }
-        index = nextSlot++;
-    }
-
-    //Guardamos la textura
-
-    GpuTexture& slot = textures[index];
-    slot.image = std::move(image);
-    slot.view  = std::move(view);
-    slot.sampler = std::move(sampler);
-    slot.format = format;
-    slot.extent = vk::Extent2D{ktxTex->baseWidth,ktxTex->baseHeight};
-    slot.mipLevels = ktxTex->numLevels;
-
-    //Escribimos el descriptor en ese slot
-    descriptorManager.storeTexture(index, *slot.view, slot.sampler);
 }
 
-GpuImage AssetTexutureManager::CreateImage(VmaAllocator allocator,const ktxTexture2* ktxTex){
-    if(ktxTex == nullptr){
-        printf("KTX llego Vacio\n");
-        throw;
+uint32_t AssetTexutureManager::StoreTexture(RawImageData& textureData,
+                                            QueueSubmitter& submitter,
+                                            vk::SamplerAddressMode addressMode) {
+    if (textureData.format == vk::Format::eUndefined) {
+        throw std::runtime_error("StoreTexture: Formato Vulkan indefinido en el RawImageData");
     }
-    
+
+    GpuImage image        = CreateImage(allocator, &textureData);
+    StagingBuffer staging = createBuffer(allocator, &textureData);
+    auto regions          = buildCopyRegions(textureData, 1);
+
+    uploadToGpu(image.get(), staging.stagingBuffer, textureData.mipLevels, 1, regions, submitter);
+
+    auto view    = createImageView(image.get(), textureData.format, vk::ImageViewType::e2D, textureData.mipLevels, 1);
+    auto sampler = createSampler(addressMode);
+
+    uint32_t index = storeInSlot(std::move(image), std::move(view), std::move(sampler), textureData);
+    descriptorManager.storeTexture(index, *textures[index].view, textures[index].sampler);
+    return index;
+}
+
+GpuImage AssetTexutureManager::CreateImage(VmaAllocator allocator,
+                                           const RawImageData* textureData,
+                                           const ImageCreateOptions& options) {
+    if (textureData == nullptr) {
+        throw std::runtime_error("textureData llego vacio al AssetTextureManager");
+    }
+
     VkImageCreateInfo imageInfo{};
     imageInfo.sType         = VK_STRUCTURE_TYPE_IMAGE_CREATE_INFO;
+    imageInfo.flags         = options.flags;
     imageInfo.imageType     = VK_IMAGE_TYPE_2D;
-    imageInfo.extent        = {ktxTex->baseWidth, ktxTex->baseHeight, ktxTex->baseDepth };
-    imageInfo.mipLevels     = ktxTex->numLevels;
-    imageInfo.arrayLayers   = 1;
-    imageInfo.format        = static_cast<VkFormat>(ktxTex->vkFormat) ;
+    imageInfo.extent        = { textureData->width, textureData->height, 1 };
+    imageInfo.mipLevels     = textureData->mipLevels;
+    imageInfo.arrayLayers   = options.arrayLayers;
+    imageInfo.format        = static_cast<VkFormat>(textureData->format);
     imageInfo.tiling        = VK_IMAGE_TILING_OPTIMAL;
     imageInfo.initialLayout = VK_IMAGE_LAYOUT_UNDEFINED;
-    imageInfo.usage         = VK_IMAGE_USAGE_TRANSFER_DST_BIT | VK_IMAGE_USAGE_SAMPLED_BIT;
+    imageInfo.usage         = options.usage;
     imageInfo.samples       = VK_SAMPLE_COUNT_1_BIT;
 
     VmaAllocationCreateInfo imgAllocInfo{};
     imgAllocInfo.usage = VMA_MEMORY_USAGE_AUTO;
 
-    GpuImage image = GpuImage(allocator, imageInfo, imgAllocInfo);
-    return image;
-    
+    return GpuImage(allocator, imageInfo, imgAllocInfo);
+
 }
 
-AssetTexutureManager::StagingBuffer AssetTexutureManager::createBuffer(VmaAllocator allocator,const ktxTexture2* ktxTex){
+AssetTexutureManager::StagingBuffer AssetTexutureManager::createBuffer(VmaAllocator allocator,const RawImageData* textureData){
     StagingBuffer buffer;
     VmaAllocationCreateInfo allocInfo{};
     allocInfo.usage = VMA_MEMORY_USAGE_AUTO;
@@ -193,7 +115,7 @@ AssetTexutureManager::StagingBuffer AssetTexutureManager::createBuffer(VmaAlloca
 
     VkBufferCreateInfo bufferInfo{};
     bufferInfo.sType = VK_STRUCTURE_TYPE_BUFFER_CREATE_INFO;
-    bufferInfo.size = ktxTex->dataSize;
+    bufferInfo.size = textureData->size;
     bufferInfo.usage = VK_BUFFER_USAGE_TRANSFER_SRC_BIT;
 
     VmaAllocation stagingAlloc;
@@ -205,13 +127,13 @@ AssetTexutureManager::StagingBuffer AssetTexutureManager::createBuffer(VmaAlloca
     vmaMapMemory(allocator, stagingAlloc, &data);
 
     spdlog::info("UPLOAD: tex={} pData={} dataSize={}",
-    (void*)ktxTex, (void*)ktxTex->pData, ktxTex->dataSize);
-    if (!ktxTex)
-        throw std::runtime_error("ktxTex es nullptr (la textura nunca se cargó)");
-    if (!ktxTex->pData || ktxTex->dataSize == 0)
+    (void*)textureData, (void*)textureData->data, textureData->size);
+    if (!textureData)
+        throw std::runtime_error("RawImageData es nullptr (la textura nunca se cargó)");
+    if (!textureData->data || textureData->size == 0)
         throw std::runtime_error("KTX sin datos de imagen");
 
-    memcpy(data, ktxTex->pData, ktxTex->dataSize);
+    memcpy(data, textureData->data, textureData->size);
 
     vmaUnmapMemory(allocator, stagingAlloc);
 
@@ -239,4 +161,147 @@ void AssetTexutureManager::UnloadTexture(uint32_t index){
     t.mipLevels = 0;
 
     freeSlots.push_back(index);
+}
+
+void AssetTexutureManager::StoreIblTexture(RawImageData& textureData, QueueSubmitter& submitter) {
+    constexpr uint32_t kCubeFaces = 6;
+    if (textureData.format == vk::Format::eUndefined) {
+        throw std::runtime_error("StoreIblTexture: Formato Vulkan indefinido en el RawImageData");
+    }
+
+    ImageCreateOptions cubeOptions{};
+    cubeOptions.arrayLayers = kCubeFaces;
+    cubeOptions.flags       = VK_IMAGE_CREATE_CUBE_COMPATIBLE_BIT;
+
+    GpuImage image        = CreateImage(allocator, &textureData, cubeOptions);
+    StagingBuffer staging = createBuffer(allocator, &textureData);
+    auto regions          = buildCopyRegions(textureData, kCubeFaces);
+
+    uploadToGpu(image.get(), staging.stagingBuffer, textureData.mipLevels, kCubeFaces, regions, submitter);
+
+    auto view    = createImageView(image.get(), textureData.format, vk::ImageViewType::eCube, textureData.mipLevels, kCubeFaces);
+    auto sampler = createSampler(vk::SamplerAddressMode::eClampToEdge);
+
+    // Guardarlo en su miembro dedicado hdrTexture en vez del array 2D
+    hdrTexture.image     = std::move(image);
+    hdrTexture.view      = std::move(view);
+    hdrTexture.sampler   = std::move(sampler);
+    hdrTexture.format    = textureData.format;
+    hdrTexture.extent    = vk::Extent2D{ textureData.width, textureData.height };
+    hdrTexture.mipLevels = textureData.mipLevels;
+
+    // Aquí llama al método de descriptorManager que actualice el binding samplerCube (si aplica)
+    // descriptorManager.storeIblTexture(*hdrTexture.view, hdrTexture.sampler);
+}
+
+std::vector<vk::BufferImageCopy> AssetTexutureManager::buildCopyRegions(const RawImageData& textureData,
+                                                                        uint32_t arrayLayers) {
+    std::vector<vk::BufferImageCopy> regions;
+    regions.reserve(textureData.mipLevels * arrayLayers);
+
+    for (uint32_t level = 0; level < textureData.mipLevels; ++level) {
+        const size_t mipStart = textureData.mipOffsets[level];
+        const size_t mipEnd   = (level + 1 < textureData.mipLevels)
+                                  ? textureData.mipOffsets[level + 1]
+                                  : textureData.size;
+        const size_t layerSize = (mipEnd - mipStart) / arrayLayers;
+
+        const uint32_t mipWidth  = std::max(1u, textureData.width >> level);
+        const uint32_t mipHeight = std::max(1u, textureData.height >> level);
+
+        for (uint32_t layer = 0; layer < arrayLayers; ++layer) {
+            vk::BufferImageCopy region{};
+            region.setBufferOffset(mipStart + layer * layerSize);
+            region.setImageSubresource({ vk::ImageAspectFlagBits::eColor, level, layer, 1 });
+            region.setImageExtent({ mipWidth, mipHeight, 1 });
+            regions.push_back(region);
+        }
+    }
+
+    return regions;
+}
+
+void AssetTexutureManager::uploadToGpu(vk::Image dstImage,
+                                       vk::Buffer srcBuffer,
+                                       uint32_t mipLevels,
+                                       uint32_t arrayLayers,
+                                       vk::ArrayProxy<const vk::BufferImageCopy> regions,
+                                       QueueSubmitter& submitter) {
+    // Si necesitas pasar cantidad variable de semáforos al submitter,
+    // agrégalos como parámetro opcional aquí y pásalos a submitAndWait.
+    submitter.submitAndWait(uploadPool, [&](vk::raii::CommandBuffer& cmd) {
+        imageBarrier(cmd, dstImage, mipLevels,
+                     vk::ImageLayout::eUndefined, vk::ImageLayout::eTransferDstOptimal,
+                     vk::PipelineStageFlagBits2::eNone, vk::AccessFlagBits2::eNone,
+                     vk::PipelineStageFlagBits2::eCopy, vk::AccessFlagBits2::eTransferWrite,
+                     arrayLayers);
+
+        cmd.copyBufferToImage(srcBuffer, dstImage, vk::ImageLayout::eTransferDstOptimal, regions);
+
+        vk::PipelineStageFlags2 shaderStages =
+              vk::PipelineStageFlagBits2::eVertexShader
+            | vk::PipelineStageFlagBits2::eFragmentShader
+            | vk::PipelineStageFlagBits2::eComputeShader;
+
+        imageBarrier(cmd, dstImage, mipLevels,
+                     vk::ImageLayout::eTransferDstOptimal, vk::ImageLayout::eShaderReadOnlyOptimal,
+                     vk::PipelineStageFlagBits2::eCopy, vk::AccessFlagBits2::eTransferWrite,
+                     shaderStages, vk::AccessFlagBits2::eShaderSampledRead,
+                     arrayLayers);
+    });
+}
+
+vk::raii::ImageView AssetTexutureManager::createImageView(vk::Image image,
+                                                          vk::Format format,
+                                                          vk::ImageViewType viewType,
+                                                          uint32_t mipLevels,
+                                                          uint32_t arrayLayers) {
+    vk::ImageViewCreateInfo viewInfo{};
+    viewInfo.setImage(image);
+    viewInfo.setViewType(viewType);
+    viewInfo.setFormat(format);
+    viewInfo.setSubresourceRange({ vk::ImageAspectFlagBits::eColor, 0, mipLevels, 0, arrayLayers });
+
+    return vk::raii::ImageView(*device, viewInfo);
+}
+
+vk::raii::Sampler AssetTexutureManager::createSampler(vk::SamplerAddressMode addressMode) {
+    vk::SamplerCreateInfo samplerInfo{};
+    samplerInfo.setMagFilter(vk::Filter::eLinear);
+    samplerInfo.setMinFilter(vk::Filter::eLinear);
+    samplerInfo.setMipmapMode(vk::SamplerMipmapMode::eLinear);
+    samplerInfo.setAddressModeU(addressMode);
+    samplerInfo.setAddressModeV(addressMode);
+    samplerInfo.setAddressModeW(addressMode);
+    samplerInfo.setMinLod(0.0f);
+    samplerInfo.setMaxLod(VK_LOD_CLAMP_NONE);
+    samplerInfo.setBorderColor(vk::BorderColor::eIntOpaqueBlack);
+
+    return vk::raii::Sampler(*device, samplerInfo);
+}
+
+uint32_t AssetTexutureManager::storeInSlot(GpuImage&& image,
+                                           vk::raii::ImageView&& view,
+                                           vk::raii::Sampler&& sampler,
+                                           const RawImageData& textureData) {
+    uint32_t index;
+    if (!freeSlots.empty()) {
+        index = freeSlots.back();
+        freeSlots.pop_back();
+    } else {
+        if (nextSlot >= Max_Textures) {
+            throw std::runtime_error("AssetTexutureManager: Se alcanzo el maximo de texturas disponibles");
+        }
+        index = nextSlot++;
+    }
+
+    GpuTexture& slot = textures[index];
+    slot.image     = std::move(image);
+    slot.view      = std::move(view);
+    slot.sampler   = std::move(sampler);
+    slot.format    = textureData.format;
+    slot.extent    = vk::Extent2D{ textureData.width, textureData.height };
+    slot.mipLevels = textureData.mipLevels;
+
+    return index;
 }

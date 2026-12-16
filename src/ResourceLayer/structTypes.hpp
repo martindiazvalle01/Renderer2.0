@@ -10,6 +10,7 @@
 #include <vector>
 #include <filesystem>
 #include <algorithm>
+#include <vulkan/vulkan.hpp>
 
 //La clase que se usara para separar por tipo de archivo
 enum class AssetFormat { GLTF, GLB, FBX, Unknown };
@@ -80,16 +81,28 @@ struct Texture{
     Texture(const Texture&) = delete;
     Texture& operator=(const Texture&) = delete;
 
-    Texture(Texture&& o) noexcept : ktxTex(o.ktxTex) { o.ktxTex = nullptr; }
+    Texture(Texture&& o) noexcept
+    : filePath(std::move(o.filePath)), ktxTex(o.ktxTex) { o.ktxTex = nullptr; }
+    
     Texture& operator=(Texture&& o) noexcept {
         if (this != &o) {
             if (ktxTex) ktxTexture_Destroy(ktxTexture(ktxTex));
             ktxTex = o.ktxTex; o.ktxTex = nullptr;
+            filePath = std::move(o.filePath);
         }
         return *this;
     }
-    ~Texture() { if (ktxTex) ktxTexture_Destroy(ktxTexture(ktxTex)); }
-    
+   
+};
+
+struct RawImageData {
+    const void*  data;
+    size_t       size;        // tamaño en bytes
+    vk::Format   format;
+    uint32_t     width, height;
+    uint32_t     mipLevels = 1;
+    std::vector<uint64_t> mipOffsets; // uno por mip, {0} si hay un solo nivel
+    std::string filepath;
 };
 
 enum struct AlphaMode {
@@ -130,7 +143,7 @@ struct NodeInstance {
 struct Model{
     std::vector <Handle<Mesh>>  meshes;
     std::vector<Handle<Material>> materials;
-    std::vector<Handle<Texture>>  textures;   // orden del glTF: índice i = slot i
+    std::vector<Handle<RawImageData>>  textures;   // orden del glTF: índice i = slot i
     std::vector<Handle<NodeInstance>> instances; // Las instancias son la matriz de mundo que usa cada mesh
 };
 // Esto es lo que le pasaremos a los importadores como contexto para que transformen el archivo a los struct model
@@ -172,6 +185,3 @@ struct IntermediateStruct{
 };
 
 
-struct hdrData{
-
-};

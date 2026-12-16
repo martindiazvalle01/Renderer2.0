@@ -3,8 +3,8 @@
 #include <Allocator.hpp>
 #include <Camera.hpp>
 #include <DescriptorManager.hpp>
-#include <AssetMeshManager.hpp>
-#include <GpuAssetManager.hpp>
+#include <GpuAssetManager.hpp> 
+#include <PipelineManager.hpp>
 #include <RenderDevice.hpp>
 #include <RenderGraph.hpp>
 #include <cstdint>
@@ -39,7 +39,7 @@ void Renderer::init(RenderDevice& coreLayer, const RendererConfig& config){
     // Un renderFinished por imagen del swapchain
     frameManager.ensureRenderFinishedSemaphores(context.device, swapchain.getImages().size());
     AddResources();
-    CreatePipelines(context.device);
+    colorPipeline = PipelineManager::buildColorPipeline(context.device, gpuAssetManager.GetTextureManager().GetLayout(), swapchain.getFormat(), sizeof(PushConstantsData), layout);
     AddPasses();
     renderGraph.Compile(context.device, context.allocator);
     sceneDataManager.init(context.device, context.allocator);
@@ -94,7 +94,7 @@ void Renderer::AddPasses(){
         info.setPDepthAttachment( &depthInfo);
 
         cmd.beginRendering(info);
-        cmd.bindPipeline(vk::PipelineBindPoint::eGraphics, trianglePipeline);
+        cmd.bindPipeline(vk::PipelineBindPoint::eGraphics, colorPipeline);
         cmd.bindDescriptorSets(vk::PipelineBindPoint::eGraphics, *layout,0, {*gpuAssetManager.GetTextureManager().GetDescriptorSet()}, {});
         cmd.setViewport(0, vk::Viewport{0.f, 0.f, (float)extent.width, (float)extent.height, 0.f, 1.f});
         cmd.setScissor(0, vk::Rect2D{{0, 0}, extent});
@@ -120,55 +120,6 @@ void Renderer::AddPasses(){
 }
 
 
-void Renderer::CreatePipelines(const vk::raii::Device& device){
-    // Un solo .spv con las dos etapas (vertexMain y fragmentMain).
-    // Se guarda como vk::raii::ShaderModule para que siga vivo hasta buildPipeline;
-    // se destruye solo al salir de la función, cuando el pipeline ya está creado.
-    vk::raii::ShaderModule triangleShader =
-        ShaderLoader::createShaderModule("assets/shaders/core/colored_triangle.spv", device);
-
-    vk::DescriptorSetLayout setLayouts[] = { gpuAssetManager.GetTextureManager().GetLayout()};
-    vk::PipelineLayoutCreateInfo layoutInfo{};
-    layoutInfo.setSetLayouts(setLayouts);
-
-    //Esta es simplemente la info del tamaño de constantData y que stage lo va a usar, por ahora solo vertex
-    vk::PushConstantRange range{vk::ShaderStageFlagBits::eVertex| vk::ShaderStageFlagBits::eFragment, 0, sizeof(PushConstantsData)};
-    layoutInfo.setPushConstantRanges(range);
-
-
-    vk::raii::PipelineLayout trianglePipelineLayout(device, layoutInfo);
-    
-
-    pipelineBuilder.setPipelineLayout(trianglePipelineLayout);
-
-    // Mismo módulo para las dos etapas, cada una con su entry point
-    pipelineBuilder.setShaders(*triangleShader, *triangleShader, "vertexMain", "fragmentMain");
-
-    pipelineBuilder.setPolygonMode(vk::PolygonMode::eFill);
-
-    pipelineBuilder.setInputTopology(vk::PrimitiveTopology::eTriangleList);
-
-    pipelineBuilder.setCullMode(vk::CullModeFlagBits::eNone, vk::FrontFace::eCounterClockwise);
-
-    pipelineBuilder.setMultisamplingNone();
-
-    pipelineBuilder.disableBending();
-
-    pipelineBuilder.setDepthFormat(vk::Format::eD32Sfloat);
-    vk::PipelineDepthStencilStateCreateInfo depthStencil{};
-    depthStencil.setDepthTestEnable(vk::True);
-    depthStencil.setDepthWriteEnable(vk::True);
-    depthStencil.setDepthCompareOp(vk::CompareOp::eLess);
-    depthStencil.setDepthBoundsTestEnable(vk::False);
-    depthStencil.setStencilTestEnable(vk::False);
-
-    pipelineBuilder.setDepthStencil(depthStencil);
-
-    pipelineBuilder.setColorAttachmentFormat(swapchain.getFormat());
-
-    trianglePipeline = pipelineBuilder.buildPipeline(device);
-    layout.swap(trianglePipelineLayout);
-}
 
 void Renderer::PushConstants(vk::raii::CommandBuffer& cmd, uint32_t frameIndex,
                              vk::DeviceAddress vertexAddress,
@@ -235,8 +186,8 @@ void Renderer::UnloadMesh(uint32_t index){
     gpuAssetManager.UnloadMesh(index);
 }
 
-void Renderer::UploadTexture(Texture& texture){
-    gpuAssetManager.UploadTexture(texture);
+void Renderer::UploadTexture(RawImageData& textureData){
+    gpuAssetManager.UploadTexture(textureData);
 }
 
 void Renderer::UnloadTexture(uint32_t index){

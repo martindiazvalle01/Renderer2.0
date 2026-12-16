@@ -20,22 +20,25 @@ class AssetManager{
         AssetPool<Material>&       GetMaterialPool()       { return materialPool; }
         const AssetPool<Material>& GetMaterialPool() const { return materialPool; }
 
-        AssetPool<Texture>&        GetTexturePool()        { return texturePool; }
-        const AssetPool<Texture>&  GetTexturePool()  const { return texturePool; }
+
 
         AssetPool<NodeInstance>&        GetNodeInstancePool()        { return nodeInstancePool; }
         const AssetPool<NodeInstance>&  GetNodeInstancePool()  const { return nodeInstancePool; }
+
+        AssetPool<RawImageData>&        GetRawImagePool()        { return rawImagePool; }
+        const AssetPool<RawImageData>&  GetRawImagePool()  const { return rawImagePool; }
 
     private:
         AssetPool<Model>        modelPool;
         AssetPool<Mesh>         meshPool;
         AssetPool<Material>     materialPool;
-        AssetPool<Texture>      texturePool;
         AssetPool<NodeInstance> nodeInstancePool;
+        AssetPool<RawImageData> rawImagePool;
 
-        std::unordered_map<std::string, Handle<Texture>>  textureCache;
-        Handle<Texture> GetOrCreateTexture(Texture&& data);
+        std::unordered_map<std::string, Handle<RawImageData>>  textureCache;
+        Handle<RawImageData> GetOrCreateTexture(Texture&& data);
         Handle<Material>   loadMaterial(const MaterialData& materialData);
         Handle<Mesh>     loadMesh(Mesh meshData);
+        RawImageData      transformToRawData(const Texture& data);
 
 };

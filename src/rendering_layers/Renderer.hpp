@@ -1,5 +1,6 @@
 #pragma once
 #include <GpuAssetManager.hpp>
+#include <PipelineManager.hpp>
 #include <SceneDataManager.hpp>
 #include <PipelineBuilder.hpp>
 #include <ShaderLoader.hpp>
@@ -12,7 +13,6 @@
 #include "FrameManager.hpp"
 #include "RenderDevice.hpp"
 #include "RendererConfig.hpp"
-#include "ShaderLoader.hpp"
 #include "Camera.hpp"
 
 
@@ -26,7 +26,6 @@ class Renderer{
 
         void AddPasses();
 
-        void CreatePipelines(const vk::raii::Device& device);
 
         vk::raii::ShaderModule createShaderModule(const std::string& filename, const vk::raii::Device& device);
 
@@ -62,7 +61,7 @@ class Renderer{
         sceneDataManager.setSceneData(data, currentIndex);
     }
 
-    void     UploadTexture(Texture& texture);
+    void     UploadTexture(RawImageData& textureData);
     void     UnloadTexture(uint32_t index);
 
     void     UploadMaterial(Material& material);
@@ -71,10 +70,8 @@ class Renderer{
         RenderGraph renderGraph;
         Swapchain swapchain;
         FrameManager frameManager;
-        PipelineBuilder pipelineBuilder;
-        ShaderLoader shaderLoader;
         // Variable de prueba, despues hay que cambiar y borrar
-        vk::raii::Pipeline trianglePipeline{nullptr};
+        vk::raii::Pipeline colorPipeline{nullptr};
         vk::raii::PipelineLayout layout{nullptr};
         GpuAssetManager gpuAssetManager;
         SceneDataManager sceneDataManager;

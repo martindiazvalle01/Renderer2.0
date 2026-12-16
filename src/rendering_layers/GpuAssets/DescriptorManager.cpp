@@ -6,7 +6,7 @@
 
 void DescriptorManager::init(const vk::raii::Device& device){
     this->device = &device;
-    for(uint32_t i = 0; i < bindings.size(); i++){
+    for(uint32_t i = 0; i < BindingCount; i++){
         bindings.at(i).binding = i;
         bindings.at(i).descriptorType = types.at(i);
         //Este es simplemente el tamaño maximo que puede tener el array del layout, ya que no se cuantas voy a usar, solo colocare 1000
@@ -35,12 +35,13 @@ void DescriptorManager::init(const vk::raii::Device& device){
     //Creamos el layout
     bindlessLayout = device.createDescriptorSetLayout(createInfo);
 
-    vk::DescriptorPoolSize poolSize{ vk::DescriptorType::eCombinedImageSampler, Max_Textures };
+    vk::DescriptorPoolSize poolSize{ vk::DescriptorType::eCombinedImageSampler,
+                                 Max_Textures * BindingCount };
 
     vk::DescriptorPoolCreateInfo poolInfo{};
     poolInfo.setFlags(vk::DescriptorPoolCreateFlagBits::eUpdateAfterBind|
                   vk::DescriptorPoolCreateFlagBits::eFreeDescriptorSet)
-            .setMaxSets(1)
+            .setMaxSets(2)
             .setPoolSizes(poolSize);
 
     
@@ -71,6 +72,24 @@ void DescriptorManager::storeTexture(uint32_t index,vk::ImageView imageView, vk:
     vk::WriteDescriptorSet write{};
     write.setDstSet(bindlessDescriptorSet);
     write.setDstBinding(0);
+    write.setDstArrayElement(index);
+    write.setDescriptorType(vk::DescriptorType::eCombinedImageSampler);
+    write.setImageInfo(imageInfo);
+    device->updateDescriptorSets(write, nullptr);
+    
+}
+
+
+void DescriptorManager::storeIblTexture(uint32_t index,vk::ImageView imageView, vk::Sampler sampler){
+  
+    vk::DescriptorImageInfo imageInfo{};
+    imageInfo.setSampler(sampler);
+    imageInfo.setImageView(imageView);
+    imageInfo.setImageLayout(vk::ImageLayout::eShaderReadOnlyOptimal);
+
+    vk::WriteDescriptorSet write{};
+    write.setDstSet(bindlessDescriptorSet);
+    write.setDstBinding(1);
     write.setDstArrayElement(index);
     write.setDescriptorType(vk::DescriptorType::eCombinedImageSampler);
     write.setImageInfo(imageInfo);

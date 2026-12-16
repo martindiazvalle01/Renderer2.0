@@ -25,18 +25,20 @@ class DescriptorManager{
         void init(const vk::raii::Device& device);
         // Esta clase guarda la textura en un  descriptorSet, y devuelve su posicion
         void storeTexture(uint32_t index,vk::ImageView imageView, vk::Sampler sampler);
+        void storeIblTexture(uint32_t index,vk::ImageView imageView, vk::Sampler sampler);
         const vk::raii::DescriptorSetLayout& GetLayout() const { return bindlessLayout; }
         const vk::raii::DescriptorSet& GetDescriptorSet() const { return bindlessDescriptorSet; }
     private:
 
         const vk::raii::Device* device;
-
-        std::array<vk::DescriptorSetLayoutBinding,1> bindings{};
-        std::array<vk::DescriptorBindingFlags,1> flags{};
-        std::array<vk::DescriptorType, 1> types{
+        static constexpr uint32_t BindingCount = 2; 
+        std::array<vk::DescriptorSetLayoutBinding,BindingCount> bindings{};
+        std::array<vk::DescriptorBindingFlags,BindingCount> flags{};
+        std::array<vk::DescriptorType, BindingCount> types{
+            vk::DescriptorType::eCombinedImageSampler,
             vk::DescriptorType::eCombinedImageSampler
         };
-
+        
         vk::raii::DescriptorSetLayout bindlessLayout = nullptr;
          vk::raii::DescriptorPool pool = nullptr;
         vk::raii::DescriptorSet bindlessDescriptorSet = nullptr;

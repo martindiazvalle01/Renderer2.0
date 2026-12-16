@@ -30,7 +30,7 @@ void App::init(SDL_Window* window){
     }
     
     for(auto& hTexture : modelo.textures){
-        renderer.UploadTexture(*resourceManager.GetAssetManager().GetTexturePool().Get(hTexture));
+        renderer.UploadTexture(*resourceManager.GetAssetManager().GetRawImagePool().Get(hTexture));
     }
     
 

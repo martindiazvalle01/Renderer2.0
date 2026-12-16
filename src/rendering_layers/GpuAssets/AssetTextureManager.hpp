@@ -11,6 +11,14 @@
 #include <vulkan/vulkan_core.h>
 #include <vulkan/vulkan_raii.hpp>
 
+
+struct ImageCreateOptions {
+            uint32_t arrayLayers    = 1;
+            VkImageCreateFlags flags = 0;
+            VkImageUsageFlags usage  = VK_IMAGE_USAGE_TRANSFER_DST_BIT | VK_IMAGE_USAGE_SAMPLED_BIT;
+        };
+
+
 // Clase que sube las texturas de los assets (KTX2 en RAM) a la GPU y las registra en el descriptor set bindless
 
 class AssetTexutureManager{
@@ -34,10 +42,15 @@ class AssetTexutureManager{
             }
         };
 
+        
         void init(VmaAllocator allocator,const vk::raii::Device& device, uint32_t queueFamilyIndex);
         
-        void StoreTexture(Texture& texture, QueueSubmitter& submitter);
+        uint32_t StoreTexture(RawImageData& textureData,
+                      QueueSubmitter& submitter,
+                      vk::SamplerAddressMode addressMode = vk::SamplerAddressMode::eRepeat);
+                      
         void UnloadTexture(uint32_t index);
+        void StoreIblTexture(RawImageData& textureData, QueueSubmitter& submitter);
         const vk::raii::DescriptorSetLayout& GetLayout() const { return descriptorManager.GetLayout(); }
         const vk::raii::DescriptorSet& GetDescriptorSet() const { return descriptorManager.GetDescriptorSet(); }
 
@@ -51,11 +64,44 @@ class AssetTexutureManager{
         }
 
     private:
-        GpuImage CreateImage(VmaAllocator allocator,const ktxTexture2* ktxTex);
-        StagingBuffer createBuffer(VmaAllocator allocator,const ktxTexture2* ktxTex);
+        GpuImage CreateImage(VmaAllocator allocator,
+                     const RawImageData* textureData,
+                     const ImageCreateOptions& options = {});
+        StagingBuffer createBuffer(VmaAllocator allocator,const RawImageData *textureData);
         // Barrier de Imagen en Synchronization2 sobre todos los mips
-        void imageBarrier(vk::raii::CommandBuffer& cmd, vk::Image image, uint32_t mipLevels, vk::ImageLayout oldLayout, vk::ImageLayout newLayout
-                         , vk::PipelineStageFlagBits2 srcStage, vk::AccessFlagBits2 srcAcess, vk::PipelineStageFlags2 dstStage, vk::AccessFlagBits2 dstAcess);
+        void imageBarrier(vk::raii::CommandBuffer& cmd,
+                  vk::Image image,
+                  uint32_t mipLevels,
+                  vk::ImageLayout oldLayout,
+                  vk::ImageLayout newLayout,
+                  vk::PipelineStageFlags2 srcStage,
+                  vk::AccessFlags2 srcAccess,
+                  vk::PipelineStageFlags2 dstStage,
+                  vk::AccessFlags2 dstAccess,
+                  uint32_t layerCount = 1);
+        
+        std::vector<vk::BufferImageCopy> buildCopyRegions(const RawImageData& textureData,
+                                                  uint32_t arrayLayers = 1);
+                                        
+        void uploadToGpu(vk::Image dstImage,
+                 vk::Buffer srcBuffer,
+                 uint32_t mipLevels,
+                 uint32_t arrayLayers,
+                 vk::ArrayProxy<const vk::BufferImageCopy> regions,
+                 QueueSubmitter& submitter);
+                
+        vk::raii::ImageView createImageView(vk::Image image,
+                                    vk::Format format,
+                                    vk::ImageViewType viewType,
+                                    uint32_t mipLevels,
+                                    uint32_t arrayLayers = 1);
+
+        vk::raii::Sampler createSampler(vk::SamplerAddressMode addressMode = vk::SamplerAddressMode::eRepeat);
+
+        uint32_t storeInSlot(GpuImage&& image,
+                     vk::raii::ImageView&& view,
+                     vk::raii::Sampler&& sampler,
+                     const RawImageData& textureData);
 
         VmaAllocator allocator = nullptr;
         const vk::raii::Device* device;
@@ -63,7 +109,8 @@ class AssetTexutureManager{
         std::vector<uint32_t> freeSlots;
         vk::raii::CommandPool uploadPool = nullptr;
         uint32_t nextSlot = 0;
-
         DescriptorManager descriptorManager;
+
+        GpuTexture hdrTexture;
         
 };

@@ -983,6 +983,30 @@ src/ResourceLayer/GltfImporter.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/ResourceLayer/GltfImporter.cpp.s
 .PHONY : src/ResourceLayer/GltfImporter.cpp.s
 
+src/ResourceLayer/IblLoader.o: src/ResourceLayer/IblLoader.cpp.o
+.PHONY : src/ResourceLayer/IblLoader.o
+
+# target to build an object file
+src/ResourceLayer/IblLoader.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/ResourceLayer/IblLoader.cpp.o
+.PHONY : src/ResourceLayer/IblLoader.cpp.o
+
+src/ResourceLayer/IblLoader.i: src/ResourceLayer/IblLoader.cpp.i
+.PHONY : src/ResourceLayer/IblLoader.i
+
+# target to preprocess a source file
+src/ResourceLayer/IblLoader.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/ResourceLayer/IblLoader.cpp.i
+.PHONY : src/ResourceLayer/IblLoader.cpp.i
+
+src/ResourceLayer/IblLoader.s: src/ResourceLayer/IblLoader.cpp.s
+.PHONY : src/ResourceLayer/IblLoader.s
+
+# target to generate assembly for a file
+src/ResourceLayer/IblLoader.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/ResourceLayer/IblLoader.cpp.s
+.PHONY : src/ResourceLayer/IblLoader.cpp.s
+
 src/application_layer/App.o: src/application_layer/App.cpp.o
 .PHONY : src/application_layer/App.o
 
@@ -1367,29 +1391,53 @@ src/rendering_layers/GpuAssets/GpuAssetManager.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.s
 .PHONY : src/rendering_layers/GpuAssets/GpuAssetManager.cpp.s
 
-src/rendering_layers/PipelineBuilder.o: src/rendering_layers/PipelineBuilder.cpp.o
-.PHONY : src/rendering_layers/PipelineBuilder.o
+src/rendering_layers/Pipelines/PipelineBuilder.o: src/rendering_layers/Pipelines/PipelineBuilder.cpp.o
+.PHONY : src/rendering_layers/Pipelines/PipelineBuilder.o
 
 # target to build an object file
-src/rendering_layers/PipelineBuilder.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.o
-.PHONY : src/rendering_layers/PipelineBuilder.cpp.o
+src/rendering_layers/Pipelines/PipelineBuilder.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/Pipelines/PipelineBuilder.cpp.o
+.PHONY : src/rendering_layers/Pipelines/PipelineBuilder.cpp.o
 
-src/rendering_layers/PipelineBuilder.i: src/rendering_layers/PipelineBuilder.cpp.i
-.PHONY : src/rendering_layers/PipelineBuilder.i
+src/rendering_layers/Pipelines/PipelineBuilder.i: src/rendering_layers/Pipelines/PipelineBuilder.cpp.i
+.PHONY : src/rendering_layers/Pipelines/PipelineBuilder.i
 
 # target to preprocess a source file
-src/rendering_layers/PipelineBuilder.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.i
-.PHONY : src/rendering_layers/PipelineBuilder.cpp.i
+src/rendering_layers/Pipelines/PipelineBuilder.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/Pipelines/PipelineBuilder.cpp.i
+.PHONY : src/rendering_layers/Pipelines/PipelineBuilder.cpp.i
 
-src/rendering_layers/PipelineBuilder.s: src/rendering_layers/PipelineBuilder.cpp.s
-.PHONY : src/rendering_layers/PipelineBuilder.s
+src/rendering_layers/Pipelines/PipelineBuilder.s: src/rendering_layers/Pipelines/PipelineBuilder.cpp.s
+.PHONY : src/rendering_layers/Pipelines/PipelineBuilder.s
 
 # target to generate assembly for a file
-src/rendering_layers/PipelineBuilder.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/PipelineBuilder.cpp.s
-.PHONY : src/rendering_layers/PipelineBuilder.cpp.s
+src/rendering_layers/Pipelines/PipelineBuilder.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/Pipelines/PipelineBuilder.cpp.s
+.PHONY : src/rendering_layers/Pipelines/PipelineBuilder.cpp.s
+
+src/rendering_layers/Pipelines/ShaderLoader.o: src/rendering_layers/Pipelines/ShaderLoader.cpp.o
+.PHONY : src/rendering_layers/Pipelines/ShaderLoader.o
+
+# target to build an object file
+src/rendering_layers/Pipelines/ShaderLoader.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/Pipelines/ShaderLoader.cpp.o
+.PHONY : src/rendering_layers/Pipelines/ShaderLoader.cpp.o
+
+src/rendering_layers/Pipelines/ShaderLoader.i: src/rendering_layers/Pipelines/ShaderLoader.cpp.i
+.PHONY : src/rendering_layers/Pipelines/ShaderLoader.i
+
+# target to preprocess a source file
+src/rendering_layers/Pipelines/ShaderLoader.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/Pipelines/ShaderLoader.cpp.i
+.PHONY : src/rendering_layers/Pipelines/ShaderLoader.cpp.i
+
+src/rendering_layers/Pipelines/ShaderLoader.s: src/rendering_layers/Pipelines/ShaderLoader.cpp.s
+.PHONY : src/rendering_layers/Pipelines/ShaderLoader.s
+
+# target to generate assembly for a file
+src/rendering_layers/Pipelines/ShaderLoader.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/Pipelines/ShaderLoader.cpp.s
+.PHONY : src/rendering_layers/Pipelines/ShaderLoader.cpp.s
 
 src/rendering_layers/RenderGraph.o: src/rendering_layers/RenderGraph.cpp.o
 .PHONY : src/rendering_layers/RenderGraph.o
@@ -1462,30 +1510,6 @@ src/rendering_layers/SceneDataManager.s: src/rendering_layers/SceneDataManager.c
 src/rendering_layers/SceneDataManager.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.s
 .PHONY : src/rendering_layers/SceneDataManager.cpp.s
-
-src/rendering_layers/ShaderLoader.o: src/rendering_layers/ShaderLoader.cpp.o
-.PHONY : src/rendering_layers/ShaderLoader.o
-
-# target to build an object file
-src/rendering_layers/ShaderLoader.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.o
-.PHONY : src/rendering_layers/ShaderLoader.cpp.o
-
-src/rendering_layers/ShaderLoader.i: src/rendering_layers/ShaderLoader.cpp.i
-.PHONY : src/rendering_layers/ShaderLoader.i
-
-# target to preprocess a source file
-src/rendering_layers/ShaderLoader.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.i
-.PHONY : src/rendering_layers/ShaderLoader.cpp.i
-
-src/rendering_layers/ShaderLoader.s: src/rendering_layers/ShaderLoader.cpp.s
-.PHONY : src/rendering_layers/ShaderLoader.s
-
-# target to generate assembly for a file
-src/rendering_layers/ShaderLoader.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VulkanEngine.dir/build.make CMakeFiles/VulkanEngine.dir/src/rendering_layers/ShaderLoader.cpp.s
-.PHONY : src/rendering_layers/ShaderLoader.cpp.s
 
 src/rendering_layers/swapchain/Swapchain.o: src/rendering_layers/swapchain/Swapchain.cpp.o
 .PHONY : src/rendering_layers/swapchain/Swapchain.o
@@ -1621,6 +1645,9 @@ help:
 	@echo "... src/ResourceLayer/GltfImporter.o"
 	@echo "... src/ResourceLayer/GltfImporter.i"
 	@echo "... src/ResourceLayer/GltfImporter.s"
+	@echo "... src/ResourceLayer/IblLoader.o"
+	@echo "... src/ResourceLayer/IblLoader.i"
+	@echo "... src/ResourceLayer/IblLoader.s"
 	@echo "... src/application_layer/App.o"
 	@echo "... src/application_layer/App.i"
 	@echo "... src/application_layer/App.s"
@@ -1669,9 +1696,12 @@ help:
 	@echo "... src/rendering_layers/GpuAssets/GpuAssetManager.o"
 	@echo "... src/rendering_layers/GpuAssets/GpuAssetManager.i"
 	@echo "... src/rendering_layers/GpuAssets/GpuAssetManager.s"
-	@echo "... src/rendering_layers/PipelineBuilder.o"
-	@echo "... src/rendering_layers/PipelineBuilder.i"
-	@echo "... src/rendering_layers/PipelineBuilder.s"
+	@echo "... src/rendering_layers/Pipelines/PipelineBuilder.o"
+	@echo "... src/rendering_layers/Pipelines/PipelineBuilder.i"
+	@echo "... src/rendering_layers/Pipelines/PipelineBuilder.s"
+	@echo "... src/rendering_layers/Pipelines/ShaderLoader.o"
+	@echo "... src/rendering_layers/Pipelines/ShaderLoader.i"
+	@echo "... src/rendering_layers/Pipelines/ShaderLoader.s"
 	@echo "... src/rendering_layers/RenderGraph.o"
 	@echo "... src/rendering_layers/RenderGraph.i"
 	@echo "... src/rendering_layers/RenderGraph.s"
@@ -1681,9 +1711,6 @@ help:
 	@echo "... src/rendering_layers/SceneDataManager.o"
 	@echo "... src/rendering_layers/SceneDataManager.i"
 	@echo "... src/rendering_layers/SceneDataManager.s"
-	@echo "... src/rendering_layers/ShaderLoader.o"
-	@echo "... src/rendering_layers/ShaderLoader.i"
-	@echo "... src/rendering_layers/ShaderLoader.s"
 	@echo "... src/rendering_layers/swapchain/Swapchain.o"
 	@echo "... src/rendering_layers/swapchain/Swapchain.i"
 	@echo "... src/rendering_layers/swapchain/Swapchain.s"

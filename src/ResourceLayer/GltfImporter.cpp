@@ -365,18 +365,6 @@ if (prim.indicesAccessor.has_value()) {
             out.indices[i] += static_cast<uint32_t>(sub.baseVertex);
         }
     }
-    // DEBUG: Verificar integridad
-// Después del for que hace los índices globales
-if (!out.submeshes.empty()) {
-    const auto& sub = out.submeshes[0];
-    spdlog::info("Mesh debug - first submesh:");
-    spdlog::info("  baseVertex = {}", sub.baseVertex);
-    spdlog::info("  firstIndex = {}, indexCount = {}", sub.firstIndex, sub.indexCount);
-    
-    for (uint32_t i = 0; i < std::min(8u, sub.indexCount); ++i) {
-        spdlog::info("  index[{}] = {}", sub.firstIndex + i, out.indices[sub.firstIndex + i]);
-    }
-}
     return out;
 }
 

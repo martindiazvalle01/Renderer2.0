@@ -6,6 +6,7 @@
 #include <AssetNodeManager.hpp>
 #include <QueueSubmitter.hpp>
 #include <cstdint>
+#include <structTypes.hpp>
 #include "AssetNodeManager.hpp"
 
 class GpuAssetManager{
@@ -22,9 +23,9 @@ class GpuAssetManager{
             meshManager.destroyMesh(index);
         }
 
-        void UploadTexture(Texture &texture){
+        void UploadTexture(RawImageData &textureData){
             
-            textureManager.StoreTexture(texture,queueSubmitter);
+            textureManager.StoreTexture(textureData,queueSubmitter);
             
         }
 
