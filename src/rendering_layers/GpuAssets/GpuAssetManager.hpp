@@ -24,9 +24,22 @@ class GpuAssetManager{
         }
 
         void UploadTexture(RawImageData &textureData){
-            
             textureManager.StoreTexture(textureData,queueSubmitter);
             
+        }
+
+        void UploadIblTexture(RawImageData& textureData) {
+            textureManager.StoreIblTexture(textureData, queueSubmitter);
+        }
+
+        uint32_t CreateEnvironment(uint32_t hdrIndex = 0, uint32_t size = 512, uint32_t cubemapSlot = 0) {
+            return textureManager.CreateEnvironment(hdrIndex, size, queueSubmitter, cubemapSlot);
+        }
+
+        // Opcional: sube la textura ibl y crea el enviroment
+        uint32_t UploadEnvironment(RawImageData& hdrData, uint32_t size = 512, uint32_t cubemapSlot = 0) {
+            textureManager.StoreIblTexture(hdrData, queueSubmitter);
+            return textureManager.CreateEnvironment(0, size, queueSubmitter, cubemapSlot);
         }
 
         void UnloadTexture(uint32_t index){
@@ -48,6 +61,7 @@ class GpuAssetManager{
             nodeManager.unloadNode(index);
         }
 
+        
         AssetMaterialManager&       GetMaterialManager()       { return materialManager; }
         const AssetMaterialManager& GetMaterialManager() const { return materialManager; }
 
@@ -63,6 +77,7 @@ class GpuAssetManager{
         QueueSubmitter&             GetQueueSubmitter()        { return queueSubmitter; }
         const QueueSubmitter&       GetQueueSubmitter()  const { return queueSubmitter; }
 
+        
         
         
 

@@ -4,6 +4,7 @@
 #include <DescriptorManager.hpp>
 #include <GpuImage.hpp>
 
+
 #include <algorithm>
 #include <cassert>
 #include <cstdint>
@@ -27,6 +28,7 @@ void AssetTexutureManager::init(VmaAllocator allocator,const vk::raii::Device& d
 
     // Colocamos como el maximo de texturas Max_textures
     textures.resize(Max_Textures);
+    iblBaker.init(device, descriptorManager.GetLayout(), descriptorManager.GetDescriptorSet(), allocator);
     
 }
 
@@ -61,49 +63,25 @@ void AssetTexutureManager::imageBarrier(vk::raii::CommandBuffer& cmd,
 uint32_t AssetTexutureManager::StoreTexture(RawImageData& textureData,
                                             QueueSubmitter& submitter,
                                             vk::SamplerAddressMode addressMode) {
-    if (textureData.format == vk::Format::eUndefined) {
-        throw std::runtime_error("StoreTexture: Formato Vulkan indefinido en el RawImageData");
-    }
+    ImageCreateOptions options{};
+    options.format      = textureData.format;
+    options.extent      = vk::Extent2D{ textureData.width, textureData.height };
+    options.mipLevels   = textureData.mipLevels;
+    options.arrayLayers = 1;
+    options.usage       = vk::ImageUsageFlagBits::eTransferDst | vk::ImageUsageFlagBits::eSampled;
+    options.type        = vk::ImageViewType::e2D;
+    options.aspectMask  = vk::ImageAspectFlagBits::eColor;
+    options.samplerMode = addressMode;
 
-    GpuImage image        = CreateImage(allocator, &textureData);
+    auto texData          = GpuTexture::CreateGpuTexture(allocator, *device, options);
     StagingBuffer staging = createBuffer(allocator, &textureData);
     auto regions          = buildCopyRegions(textureData, 1);
 
-    uploadToGpu(image.get(), staging.stagingBuffer, textureData.mipLevels, 1, regions, submitter);
+    uploadToGpu(texData.image.get(), staging.stagingBuffer, textureData.mipLevels, 1, regions, submitter);
 
-    auto view    = createImageView(image.get(), textureData.format, vk::ImageViewType::e2D, textureData.mipLevels, 1);
-    auto sampler = createSampler(addressMode);
-
-    uint32_t index = storeInSlot(std::move(image), std::move(view), std::move(sampler), textureData);
+    uint32_t index = storeInSlot(std::move(texData.image), std::move(texData.view), std::move(texData.sampler), textureData);
     descriptorManager.storeTexture(index, *textures[index].view, textures[index].sampler);
     return index;
-}
-
-GpuImage AssetTexutureManager::CreateImage(VmaAllocator allocator,
-                                           const RawImageData* textureData,
-                                           const ImageCreateOptions& options) {
-    if (textureData == nullptr) {
-        throw std::runtime_error("textureData llego vacio al AssetTextureManager");
-    }
-
-    VkImageCreateInfo imageInfo{};
-    imageInfo.sType         = VK_STRUCTURE_TYPE_IMAGE_CREATE_INFO;
-    imageInfo.flags         = options.flags;
-    imageInfo.imageType     = VK_IMAGE_TYPE_2D;
-    imageInfo.extent        = { textureData->width, textureData->height, 1 };
-    imageInfo.mipLevels     = textureData->mipLevels;
-    imageInfo.arrayLayers   = options.arrayLayers;
-    imageInfo.format        = static_cast<VkFormat>(textureData->format);
-    imageInfo.tiling        = VK_IMAGE_TILING_OPTIMAL;
-    imageInfo.initialLayout = VK_IMAGE_LAYOUT_UNDEFINED;
-    imageInfo.usage         = options.usage;
-    imageInfo.samples       = VK_SAMPLE_COUNT_1_BIT;
-
-    VmaAllocationCreateInfo imgAllocInfo{};
-    imgAllocInfo.usage = VMA_MEMORY_USAGE_AUTO;
-
-    return GpuImage(allocator, imageInfo, imgAllocInfo);
-
 }
 
 AssetTexutureManager::StagingBuffer AssetTexutureManager::createBuffer(VmaAllocator allocator,const RawImageData* textureData){
@@ -147,7 +125,7 @@ AssetTexutureManager::StagingBuffer AssetTexutureManager::createBuffer(VmaAlloca
 
 void AssetTexutureManager::UnloadTexture(uint32_t index){
     assert(index < Max_Textures);
-    GpuTexture& t = textures[index];
+    GpuTextureData& t = textures[index];
     if(!t.image.get()) return; // el slot ya esta vacio
 
     device->waitIdle();
@@ -164,34 +142,24 @@ void AssetTexutureManager::UnloadTexture(uint32_t index){
 }
 
 void AssetTexutureManager::StoreIblTexture(RawImageData& textureData, QueueSubmitter& submitter) {
-    constexpr uint32_t kCubeFaces = 6;
-    if (textureData.format == vk::Format::eUndefined) {
-        throw std::runtime_error("StoreIblTexture: Formato Vulkan indefinido en el RawImageData");
-    }
+    ImageCreateOptions options{};
+    options.format      = textureData.format;
+    options.extent      = vk::Extent2D{ textureData.width, textureData.height };
+    options.mipLevels   = textureData.mipLevels;
+    options.arrayLayers = 1;
+    options.usage       = vk::ImageUsageFlagBits::eTransferDst | vk::ImageUsageFlagBits::eSampled;
+    options.type        = vk::ImageViewType::e2D;
+    options.aspectMask  = vk::ImageAspectFlagBits::eColor;
+    options.samplerMode = vk::SamplerAddressMode::eClampToEdge;
 
-    ImageCreateOptions cubeOptions{};
-    cubeOptions.arrayLayers = kCubeFaces;
-    cubeOptions.flags       = VK_IMAGE_CREATE_CUBE_COMPATIBLE_BIT;
-
-    GpuImage image        = CreateImage(allocator, &textureData, cubeOptions);
+    auto texData          = GpuTexture::CreateGpuTexture(allocator, *device, options);
     StagingBuffer staging = createBuffer(allocator, &textureData);
-    auto regions          = buildCopyRegions(textureData, kCubeFaces);
+    auto regions          = buildCopyRegions(textureData, 1);
 
-    uploadToGpu(image.get(), staging.stagingBuffer, textureData.mipLevels, kCubeFaces, regions, submitter);
+    uploadToGpu(texData.image.get(), staging.stagingBuffer, textureData.mipLevels, 1, regions, submitter);
 
-    auto view    = createImageView(image.get(), textureData.format, vk::ImageViewType::eCube, textureData.mipLevels, kCubeFaces);
-    auto sampler = createSampler(vk::SamplerAddressMode::eClampToEdge);
-
-    // Guardarlo en su miembro dedicado hdrTexture en vez del array 2D
-    hdrTexture.image     = std::move(image);
-    hdrTexture.view      = std::move(view);
-    hdrTexture.sampler   = std::move(sampler);
-    hdrTexture.format    = textureData.format;
-    hdrTexture.extent    = vk::Extent2D{ textureData.width, textureData.height };
-    hdrTexture.mipLevels = textureData.mipLevels;
-
-    // Aquí llama al método de descriptorManager que actualice el binding samplerCube (si aplica)
-    // descriptorManager.storeIblTexture(*hdrTexture.view, hdrTexture.sampler);
+    hdrTexture = std::move(texData);
+    descriptorManager.storeIblTexture(0, *hdrTexture.view, *hdrTexture.sampler);
 }
 
 std::vector<vk::BufferImageCopy> AssetTexutureManager::buildCopyRegions(const RawImageData& textureData,
@@ -227,8 +195,7 @@ void AssetTexutureManager::uploadToGpu(vk::Image dstImage,
                                        uint32_t arrayLayers,
                                        vk::ArrayProxy<const vk::BufferImageCopy> regions,
                                        QueueSubmitter& submitter) {
-    // Si necesitas pasar cantidad variable de semáforos al submitter,
-    // agrégalos como parámetro opcional aquí y pásalos a submitAndWait.
+
     submitter.submitAndWait(uploadPool, [&](vk::raii::CommandBuffer& cmd) {
         imageBarrier(cmd, dstImage, mipLevels,
                      vk::ImageLayout::eUndefined, vk::ImageLayout::eTransferDstOptimal,
@@ -251,34 +218,7 @@ void AssetTexutureManager::uploadToGpu(vk::Image dstImage,
     });
 }
 
-vk::raii::ImageView AssetTexutureManager::createImageView(vk::Image image,
-                                                          vk::Format format,
-                                                          vk::ImageViewType viewType,
-                                                          uint32_t mipLevels,
-                                                          uint32_t arrayLayers) {
-    vk::ImageViewCreateInfo viewInfo{};
-    viewInfo.setImage(image);
-    viewInfo.setViewType(viewType);
-    viewInfo.setFormat(format);
-    viewInfo.setSubresourceRange({ vk::ImageAspectFlagBits::eColor, 0, mipLevels, 0, arrayLayers });
 
-    return vk::raii::ImageView(*device, viewInfo);
-}
-
-vk::raii::Sampler AssetTexutureManager::createSampler(vk::SamplerAddressMode addressMode) {
-    vk::SamplerCreateInfo samplerInfo{};
-    samplerInfo.setMagFilter(vk::Filter::eLinear);
-    samplerInfo.setMinFilter(vk::Filter::eLinear);
-    samplerInfo.setMipmapMode(vk::SamplerMipmapMode::eLinear);
-    samplerInfo.setAddressModeU(addressMode);
-    samplerInfo.setAddressModeV(addressMode);
-    samplerInfo.setAddressModeW(addressMode);
-    samplerInfo.setMinLod(0.0f);
-    samplerInfo.setMaxLod(VK_LOD_CLAMP_NONE);
-    samplerInfo.setBorderColor(vk::BorderColor::eIntOpaqueBlack);
-
-    return vk::raii::Sampler(*device, samplerInfo);
-}
 
 uint32_t AssetTexutureManager::storeInSlot(GpuImage&& image,
                                            vk::raii::ImageView&& view,
@@ -295,7 +235,7 @@ uint32_t AssetTexutureManager::storeInSlot(GpuImage&& image,
         index = nextSlot++;
     }
 
-    GpuTexture& slot = textures[index];
+    GpuTextureData& slot = textures[index];
     slot.image     = std::move(image);
     slot.view      = std::move(view);
     slot.sampler   = std::move(sampler);
@@ -304,4 +244,20 @@ uint32_t AssetTexutureManager::storeInSlot(GpuImage&& image,
     slot.mipLevels = textureData.mipLevels;
 
     return index;
+}
+
+uint32_t AssetTexutureManager::CreateEnvironment(uint32_t hdrIndex,
+                                                   uint32_t size,
+                                                   QueueSubmitter& submitter,
+                                                   uint32_t cubemapSlot) {
+    if (envTexture.image.get()) {
+        device->waitIdle(); // por si se recarga un skybox mientras la GPU usa el anterior
+    }
+
+    // bakeEnvironment deja la imagen (todos sus mips y 6 caras) en eShaderReadOnlyOptimal
+    envTexture = iblBaker.bakeEnvironment(hdrIndex, size, submitter, uploadPool);
+
+    // Sube view y sampler a cubemaps[cubemapSlot] (binding 2)
+    descriptorManager.storeCubemap(cubemapSlot, *envTexture.view, *envTexture.sampler);
+    return cubemapSlot;
 }

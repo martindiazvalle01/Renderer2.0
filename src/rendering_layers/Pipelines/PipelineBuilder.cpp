@@ -84,9 +84,7 @@ vk::raii::Pipeline PipelineBuilder::buildPipeline(const vk::raii::Device& device
     
 }
 
-// TODO: Creo que esto se podria mejorar teniendo un struct y una funcion que rellene el struct con el archivo de ambos shader,
-//  para que asi se les pueda colocar nombres diferentes a cada shader, servira para debuggear
-// PipelineBuilder.cpp
+
 void PipelineBuilder::setShaders(vk::ShaderModule vertexShader, vk::ShaderModule fragmentShader,
                                  const char* vertexEntry, const char* fragmentEntry)
 {

@@ -97,3 +97,17 @@ void DescriptorManager::storeIblTexture(uint32_t index,vk::ImageView imageView, 
     
 }
 
+void DescriptorManager::storeCubemap(uint32_t index, vk::ImageView imageView, vk::Sampler sampler) {
+    vk::DescriptorImageInfo imageInfo{};
+    imageInfo.setSampler(sampler);
+    imageInfo.setImageView(imageView);
+    imageInfo.setImageLayout(vk::ImageLayout::eShaderReadOnlyOptimal);
+
+    vk::WriteDescriptorSet write{};
+    write.setDstSet(bindlessDescriptorSet);
+    write.setDstBinding(2);
+    write.setDstArrayElement(index);
+    write.setDescriptorType(vk::DescriptorType::eCombinedImageSampler);
+    write.setImageInfo(imageInfo);
+    device->updateDescriptorSets(write, nullptr);
+}

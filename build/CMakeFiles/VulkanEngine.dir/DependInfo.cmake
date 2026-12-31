@@ -27,6 +27,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.cpp" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o" "gcc" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/AssetTextureManager.cpp.o.d"
   "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.cpp" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o" "gcc" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o.d"
   "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/GpuAssetManager.cpp" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o" "gcc" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o.d"
+  "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/IblBaker.cpp" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/IblBaker.cpp.o" "gcc" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/IblBaker.cpp.o.d"
   "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/Pipelines/PipelineBuilder.cpp" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/Pipelines/PipelineBuilder.cpp.o" "gcc" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/Pipelines/PipelineBuilder.cpp.o.d"
   "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/Pipelines/ShaderLoader.cpp" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/Pipelines/ShaderLoader.cpp.o" "gcc" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/Pipelines/ShaderLoader.cpp.o.d"
   "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/RenderGraph.cpp" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.o" "gcc" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/RenderGraph.cpp.o.d"
@@ -34,6 +35,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/SceneDataManager.cpp" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o" "gcc" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/SceneDataManager.cpp.o.d"
   "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/swapchain/Swapchain.cpp" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.o" "gcc" "CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.o.d"
   "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/scene_management_layer/Camera.cpp" "CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o" "gcc" "CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o.d"
+  "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/scene_management_layer/SceneManager.cpp" "CMakeFiles/VulkanEngine.dir/src/scene_management_layer/SceneManager.cpp.o" "gcc" "CMakeFiles/VulkanEngine.dir/src/scene_management_layer/SceneManager.cpp.o.d"
   "" "VulkanEngine" "gcc" "CMakeFiles/VulkanEngine.dir/link.d"
   )
 

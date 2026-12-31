@@ -11,6 +11,8 @@
 
 
 set(CPACK_APP_VALUE_LEN "1")
+set(CPACK_ARCHIVE_GID "-1")
+set(CPACK_ARCHIVE_UID "-1")
 set(CPACK_BUILD_SOURCE_DIRS "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0;/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/build")
 set(CPACK_CMAKE_GENERATOR "Unix Makefiles")
 set(CPACK_COMPONENTS_ALL "library;dev")

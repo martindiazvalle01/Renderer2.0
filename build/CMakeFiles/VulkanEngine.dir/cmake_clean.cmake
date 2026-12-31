@@ -38,6 +38,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/DescriptorManager.cpp.o.d"
   "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o"
   "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/GpuAssetManager.cpp.o.d"
+  "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/IblBaker.cpp.o"
+  "CMakeFiles/VulkanEngine.dir/src/rendering_layers/GpuAssets/IblBaker.cpp.o.d"
   "CMakeFiles/VulkanEngine.dir/src/rendering_layers/Pipelines/PipelineBuilder.cpp.o"
   "CMakeFiles/VulkanEngine.dir/src/rendering_layers/Pipelines/PipelineBuilder.cpp.o.d"
   "CMakeFiles/VulkanEngine.dir/src/rendering_layers/Pipelines/ShaderLoader.cpp.o"
@@ -52,6 +54,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/VulkanEngine.dir/src/rendering_layers/swapchain/Swapchain.cpp.o.d"
   "CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o"
   "CMakeFiles/VulkanEngine.dir/src/scene_management_layer/Camera.cpp.o.d"
+  "CMakeFiles/VulkanEngine.dir/src/scene_management_layer/SceneManager.cpp.o"
+  "CMakeFiles/VulkanEngine.dir/src/scene_management_layer/SceneManager.cpp.o.d"
   "VulkanEngine"
   "VulkanEngine.pdb"
 )

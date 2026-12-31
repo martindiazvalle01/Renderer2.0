@@ -101,7 +101,7 @@ struct RawImageData {
     vk::Format   format;
     uint32_t     width, height;
     uint32_t     mipLevels = 1;
-    std::vector<uint64_t> mipOffsets; // uno por mip, {0} si hay un solo nivel
+    std::vector<uint64_t> mipOffsets = {0}; // uno por mip, {0} si hay un solo nivel
     std::string filepath;
 };
 

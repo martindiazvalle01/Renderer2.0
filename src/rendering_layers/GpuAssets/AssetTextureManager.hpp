@@ -3,35 +3,21 @@
 #include "GpuImage.hpp"
 #include "vulkan/vulkan.hpp"
 #include <Allocator.hpp>
+#include <GpuAssetsStructs.hpp>
 #include <GpuImage.hpp>
+#include <IblBaker.hpp>
 #include <QueueSubmitter.hpp>
 #include <cstdint>
 #include <structTypes.hpp>
 #include <vector>
 #include <vulkan/vulkan_core.h>
 #include <vulkan/vulkan_raii.hpp>
-
-
-struct ImageCreateOptions {
-            uint32_t arrayLayers    = 1;
-            VkImageCreateFlags flags = 0;
-            VkImageUsageFlags usage  = VK_IMAGE_USAGE_TRANSFER_DST_BIT | VK_IMAGE_USAGE_SAMPLED_BIT;
-        };
-
+#include <GpuTexture.hpp>
 
 // Clase que sube las texturas de los assets (KTX2 en RAM) a la GPU y las registra en el descriptor set bindless
 
 class AssetTexutureManager{
     public:
-
-        struct GpuTexture{
-            GpuImage image;
-            vk::raii::ImageView view = nullptr;
-            vk::raii::Sampler sampler = nullptr;
-            vk::Format format = vk::Format::eUndefined;
-            vk::Extent2D extent{};
-            uint32_t mipLevels = 0;
-        };
 
         struct StagingBuffer{
             VmaAllocator allocator = nullptr;    
@@ -51,6 +37,20 @@ class AssetTexutureManager{
                       
         void UnloadTexture(uint32_t index);
         void StoreIblTexture(RawImageData& textureData, QueueSubmitter& submitter);
+
+        void StoreIblView(uint32_t index, vk::ImageView view, vk::Sampler sampler) {
+            descriptorManager.storeIblTexture(index, view, sampler);
+        }
+
+        
+        
+        uint32_t CreateEnvironment(uint32_t hdrIndex,
+                           uint32_t size,
+                           QueueSubmitter& submitter,
+                           uint32_t cubemapSlot = 0);
+        bool HasEnvironment() const { return static_cast<bool>(envTexture.image.get()); }
+        vk::Buffer GetCubeVertexBuffer() const { return iblBaker.getCubeVertexBuffer(); }
+                           
         const vk::raii::DescriptorSetLayout& GetLayout() const { return descriptorManager.GetLayout(); }
         const vk::raii::DescriptorSet& GetDescriptorSet() const { return descriptorManager.GetDescriptorSet(); }
 
@@ -61,6 +61,7 @@ class AssetTexutureManager{
                 texture.format = vk::Format::eUndefined;
                 texture.extent = vk::Extent2D{};
             }
+            
         }
 
     private:
@@ -98,6 +99,7 @@ class AssetTexutureManager{
 
         vk::raii::Sampler createSampler(vk::SamplerAddressMode addressMode = vk::SamplerAddressMode::eRepeat);
 
+        
         uint32_t storeInSlot(GpuImage&& image,
                      vk::raii::ImageView&& view,
                      vk::raii::Sampler&& sampler,
@@ -105,12 +107,14 @@ class AssetTexutureManager{
 
         VmaAllocator allocator = nullptr;
         const vk::raii::Device* device;
-        std::vector<GpuTexture> textures;
+        std::vector<GpuTextureData> textures;
         std::vector<uint32_t> freeSlots;
         vk::raii::CommandPool uploadPool = nullptr;
         uint32_t nextSlot = 0;
+        IblBaker iblBaker;
         DescriptorManager descriptorManager;
 
-        GpuTexture hdrTexture;
+        GpuTextureData hdrTexture;
+        GpuTextureData envTexture;
         
 };

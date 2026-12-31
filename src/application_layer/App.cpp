@@ -1,6 +1,7 @@
 #include "App.hpp"
 #include <Renderer.hpp>
 #include <SDL3/SDL_events.h>
+#include <cstdint>
 #include <structTypes.hpp>
 #include "RendererConfig.hpp"
 #include "vulkan/vulkan.hpp"
@@ -45,6 +46,12 @@ void App::init(SDL_Window* window){
         NodeInstance* instance = resourceManager.GetAssetManager().GetNodeInstancePool().Get(hNode);
         renderer.UploadNodeInstance(*instance);
     }
+
+    resourceManager.loadEnvironmentMap("assets/models/enviroments/main_sponza/textures/kloppenheim_05_4k.hdr");
+    RawImageData hdr = resourceManager.getEnviromentMap("assets/models/enviroments/main_sponza/textures/kloppenheim_05_4k.hdr");
+    uint32_t id = renderer.UploadEnvironment(hdr);
+
+    
     
 
     

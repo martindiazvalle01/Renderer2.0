@@ -1,6 +1,7 @@
 #pragma once
 #include "vulkan/vulkan.hpp"
 #include <Allocator.hpp>
+#include <stdexcept>
 
 //Clase que es para el buffer que se usara en el mesh y en materials
 class GpuBuffer {

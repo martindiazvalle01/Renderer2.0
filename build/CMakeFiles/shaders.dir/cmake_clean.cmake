@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
   "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/Color.spv"
+  "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/IBL/CubeMapToSkyBox.spv"
   "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/IBL/EquirectangularToCubemap.spv"
+  "/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/assets/shaders/core/IBL/Tonemap.spv"
   "CMakeFiles/shaders"
 )
 

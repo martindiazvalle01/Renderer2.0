@@ -10,7 +10,7 @@ vk::raii::PhysicalDevice PhysicalDeviceSelector::pick(const Instance& instance, 
     if (devices.empty()) {
         throw std::runtime_error("No hay GPUs que soporte Vulkan.");
     }
-
+    
     std::multimap<uint32_t, vk::raii::PhysicalDevice> candidates;
     for (auto const& device : devices) {
         uint32_t score = scoreDevice(device,surface);
@@ -44,7 +44,7 @@ uint32_t PhysicalDeviceSelector::scoreDevice(vk::raii::PhysicalDevice const& phy
 
     // --- Requisitos de vkguide / How to Vulkan ---
 
-    // 1. Swapchain
+    // Swapchain
     auto extensions = physicalDevice.enumerateDeviceExtensionProperties();
     bool hasSwapchain = std::any_of(extensions.begin(), extensions.end(),
         [](auto const& ext) {
@@ -54,7 +54,7 @@ uint32_t PhysicalDeviceSelector::scoreDevice(vk::raii::PhysicalDevice const& phy
         return 0;
     }
 
-    // 2. Queue de gráficos + present
+    // Queue de gráficos + present
     auto queueProps = physicalDevice.getQueueFamilyProperties();
     bool hasGraphicsAndPresent = false;
     for (uint32_t i = 0; i < queueProps.size(); ++i) {
@@ -69,7 +69,7 @@ uint32_t PhysicalDeviceSelector::scoreDevice(vk::raii::PhysicalDevice const& phy
         return 0;
     }
 
-    // 3. Features requeridas por vkguide
+    // Features requeridas por vkguide
     auto features = physicalDevice.getFeatures2<
         vk::PhysicalDeviceFeatures2,
         vk::PhysicalDeviceVulkan12Features,

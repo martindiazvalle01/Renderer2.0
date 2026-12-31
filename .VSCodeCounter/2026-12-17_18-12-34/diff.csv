@@ -1,0 +1,8 @@
+"filename", "language", "C++", "comment", "blank", "total"
+"/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/AssetTextureManager.cpp", "C++", 2, -2, 0, 0
+"/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/GpuAssets/DescriptorManager.hpp", "C++", 1, 0, 0, 1
+"/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/Pipelines/PipelineManager.hpp", "C++", 34, 1, 4, 39
+"/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/rendering_layers/Pipelines/PushConstants.hpp", "C++", 0, 2, 0, 2
+"/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/scene_management_layer/SceneManager.cpp", "C++", 0, 0, 1, 1
+"/home/martindiaz/Documentos/ProyectosVulkan/Renderer2.0/src/scene_management_layer/SceneManager.hpp", "C++", 6, 0, 8, 14
+"Total", "-", 43, 1, 13, 57

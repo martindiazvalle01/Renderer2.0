@@ -59,7 +59,11 @@ class Renderer{
     void updatePushConstants(glm::mat4 viewProj,glm::vec4 camPos){
         SceneDataManager::SceneData data = sceneDataManager.makeScenedata(viewProj,camPos);
         sceneDataManager.setSceneData(data, currentIndex);
+
     }
+
+    uint32_t UploadEnvironment(RawImageData& hdrData, uint32_t size = 512, uint32_t cubemapSlot = 0);
+
 
     void     UploadTexture(RawImageData& textureData);
     void     UnloadTexture(uint32_t index);
@@ -73,6 +77,16 @@ class Renderer{
         // Variable de prueba, despues hay que cambiar y borrar
         vk::raii::Pipeline colorPipeline{nullptr};
         vk::raii::PipelineLayout layout{nullptr};
+        vk::raii::Pipeline skyboxPipeline{nullptr};
+        vk::raii::PipelineLayout skyboxLayout{nullptr};
+        vk::raii::Pipeline tonemapPipeline{nullptr};
+        vk::raii::PipelineLayout tonemapLayout{nullptr};
+        vk::raii::Sampler tonemapSampler{nullptr};
+
+        
+        glm::mat4 currentSkyViewProj{1.0f};
+
+
         GpuAssetManager gpuAssetManager;
         SceneDataManager sceneDataManager;
         uint32_t currentIndex = 0;
